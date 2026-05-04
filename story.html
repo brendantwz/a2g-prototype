@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story — Art2Gether</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ═══ NAV ══════════════════════════════════════════════════ -->
+<nav class="nav scrolled" id="mainNav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">
+      <img src="assets/logo.png" alt="Art2Gether">
+    </a>
+    <div class="nav-links">
+      <a href="story.html" class="active">About</a>
+      <a href="solution.html">Solution</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html" class="btn btn-red nav-cta">Send Inquiry →</a>
+    </div>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="nav-mobile" id="mobileNav">
+  <a href="story.html">About</a>
+  <a href="solution.html">Solution</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="contact.html" class="btn btn-red">Send Inquiry →</a>
+</div>
+
+<!-- ═══ HERO ══════════════════════════════════════════════════ -->
+<section class="hero" style="min-height:65vh;">
+  <!-- Flowing lines motif (brand signature) -->
+  <svg class="hero-motif" viewBox="0 0 1440 400" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="top:0;left:0;right:0;bottom:0;width:100%;height:100%;transform:none;opacity:0.5;">
+    <path d="M-100 320 C200 120 500 80 800 200 C1100 320 1300 280 1600 160" stroke="white" stroke-width="1.2" fill="none"/>
+    <path d="M-100 380 C150 200 450 140 750 260 C1050 380 1280 320 1600 220" stroke="white" stroke-width="1" fill="none" opacity="0.7"/>
+    <path d="M-100 260 C220 80 520 50 820 170 C1120 290 1320 240 1600 100" stroke="white" stroke-width="0.8" fill="none" opacity="0.5"/>
+    <path d="M-100 440 C180 280 480 220 780 340 C1080 460 1300 380 1600 300" stroke="white" stroke-width="1" fill="none" opacity="0.4"/>
+    <path d="M-100 200 C250 40 560 20 860 140 C1160 260 1340 200 1600 60" stroke="white" stroke-width="0.7" fill="none" opacity="0.3"/>
+  </svg>
+  <div class="container" style="width:100%;">
+    <div class="hero-content">
+      <div class="hero-eyebrow-row">
+        <span class="t-label hero-eyebrow" style="margin-bottom:0;">About Us</span>
+      </div>
+      <h1 class="t-hero hero-title">We Are<br>Art2Gether</h1>
+      <p class="hero-sub">艺伙 Yi Huo — Art Companions. We exist at the intersection where brand strategy meets artistic mastery.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ BRIDGE STRIP ══════════════════════════════════════════ -->
+<div class="story-bridge">
+  <svg class="story-bridge-motif" viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="none">
+    <path d="M0 60 C240 20 480 100 720 60 C960 20 1200 100 1440 60" stroke="white" stroke-width="1.5" fill="none"/>
+    <path d="M0 80 C200 40 440 110 720 80 C1000 50 1240 110 1440 80" stroke="white" stroke-width="1" fill="none" opacity="0.6"/>
+    <path d="M0 40 C280 10 520 90 720 40 C920 -10 1160 90 1440 40" stroke="white" stroke-width="0.8" fill="none" opacity="0.4"/>
+  </svg>
+  <div class="story-bridge-inner">
+    <p class="story-bridge-text">
+      <span>艺伙</span> Yi Huo &nbsp;·&nbsp; Art Companions &nbsp;·&nbsp; <span>Strategy Meets Aesthetics</span>
+    </p>
+  </div>
+</div>
+
+<!-- ═══ OUR JOURNEY — INTERACTIVE TIMELINE ═══════════════════ -->
+<section class="section section-dark">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:64px;">
+      <span class="t-label" style="color:var(--red);display:block;margin-bottom:16px;">Our Journey</span>
+      <h2 class="t-h1" style="color:var(--white);">15 Years in the Making</h2>
+    </div>
+
+    <div class="timeline-interactive">
+      <!-- Node row -->
+      <div class="tl-nodes">
+        <div class="tl-node active" data-panel="tl2010">
+          <div class="tl-dot">2010</div>
+          <span class="tl-year-label">The Gallery</span>
+        </div>
+        <div class="tl-connector"></div>
+        <div class="tl-node" data-panel="tl2016">
+          <div class="tl-dot">2016</div>
+          <span class="tl-year-label">Art2Gether</span>
+        </div>
+        <div class="tl-connector"></div>
+        <div class="tl-node" data-panel="tlnow">
+          <div class="tl-dot">今</div>
+          <span class="tl-year-label">Global</span>
+        </div>
+      </div>
+
+      <!-- Panels -->
+      <div class="tl-panels">
+        <div class="tl-panel active" id="tl2010">
+          <div class="tl-stamp">2010</div>
+          <div class="tl-content">
+            <h3>THE GALLERY Founded</h3>
+            <p>Established in Shanghai as a curated art gallery, building the first network of emerging Chinese and international artists. From the start, the mission was singular — create genuine dialogue between art and the people who experience it. Over six years, we built one of Shanghai's most respected artist rosters and laid the curatorial foundation for everything A2G would become.</p>
+          </div>
+        </div>
+        <div class="tl-panel" id="tl2016">
+          <div class="tl-stamp">2016</div>
+          <div class="tl-content">
+            <h3>Art2Gether Launched</h3>
+            <p>Recognising the gap between galleries and agencies, A2G was born to serve brands that want art as a commercial solution. Traditional galleries represent artists. Ad agencies drive brand strategy. Neither speaks both languages fluently. With backgrounds spanning Wieden+Kennedy, Saatchi &amp; Saatchi, JWT, Leo Burnett, and McCann-Erickson, our founders built the only studio that brings advertising intelligence and fine art fluency into one room.</p>
+          </div>
+        </div>
+        <div class="tl-panel" id="tlnow">
+          <div class="tl-stamp">今</div>
+          <div class="tl-content">
+            <div class="tl-quote">"Art isn't decoration. It's the strategy."</div>
+            <h3>Going International</h3>
+            <p>2025 marks A2G's expansion into the US and France, bringing brand-art collaboration to global markets. Over 100 curated creators across every discipline. A decade-and-a-half of proof that when strategy and aesthetics operate as one, brands don't just stand out — they stand for something.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOUNDERS ═════════════════════════════════════════════ -->
+<section class="section section-charcoal" style="padding:0;">
+  <div class="founders-panel">
+    <!-- Full-bleed photo -->
+    <img class="founders-photo" src="assets/founders-molly-sk.jpg" alt="SK Loke and Molly Lee — Co-Founders of Art2Gether">
+    <!-- Right-to-left fade gradient -->
+    <div class="founders-gradient"></div>
+    <!-- Leadership header — overlaid on top of photo -->
+    <div class="founders-header">
+      <span class="t-label">Leadership</span>
+      <h2 class="t-h1">The Founders</h2>
+    </div>
+    <!-- Profile content — sits over the right (empty grey) area of the photo -->
+    <div class="founders-content-overlay">
+      <div class="founder-profile">
+        <h3>SK Loke</h3>
+        <p class="founder-title">Creative Director &amp; Co-Founder</p>
+        <p class="founder-bio">20+ years in design across Malaysia and China. Ex-W+K Shanghai, Saatchi, Bozell. An avid mountain climber and BodyCombat instructor who brings the same precision to creative direction as he does to the peak.</p>
+        <div class="founder-badge">
+          <span class="badge">Wieden+Kennedy</span>
+          <span class="badge">Saatchi &amp; Saatchi</span>
+          <span class="badge">Bozell</span>
+        </div>
+      </div>
+      <div class="founder-profile">
+        <h3>Molly Lee</h3>
+        <p class="founder-title">Business Director &amp; Co-Founder</p>
+        <p class="founder-bio">20+ years in advertising across Malaysia, Thailand, and China. Ex-Leo Burnett, McCann-Erickson, JWT, W+K Shanghai. A tastemaker and operator who turns client briefs into cultural moments.</p>
+        <div class="founder-badge">
+          <span class="badge">Leo Burnett</span>
+          <span class="badge">JWT</span>
+          <span class="badge">McCann</span>
+          <span class="badge">W+K</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ THE TEAM — flip cards ═════════════════════════════════ -->
+<section class="section section-charcoal" id="teamFlipSection">
+  <div class="container">
+
+    <div class="team-section-header">
+      <span class="t-label">The Team</span>
+      <h2 class="t-h1">Partners &amp; People</h2>
+    </div>
+
+    <p class="team-tap-strip">Tap a card to flip and see contact details.</p>
+
+    <div class="team-partner-wrap">
+      <div class="flip-card flip-card--partner js-flip-card" tabindex="0" aria-label="Emily Van Den Berg-Chan, Partner — tap or press Enter to show contact details">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <div class="flip-photo flip-photo--emily" role="img" aria-label="Emily Van Den Berg-Chan"></div>
+            <span class="flip-partner-badge">Partner</span>
+            <span class="flip-hint" aria-hidden="true">Tap for contact</span>
+            <div class="flip-nameplate">
+              <p class="flip-role">Partner</p>
+              <h3>Emily Van Den Berg-Chan</h3>
+            </div>
+          </div>
+          <div class="flip-back flip-back--partner" aria-hidden="true">
+            <svg class="flip-motif" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M-40 420 C80 300 200 280 380 360" stroke="white" stroke-width="1.2"/>
+              <path d="M-40 460 C100 340 220 320 420 400" stroke="white" stroke-width="1" opacity="0.65"/>
+              <path d="M-40 200 C120 80 240 120 400 60" stroke="white" stroke-width="0.9" opacity="0.5"/>
+            </svg>
+            <p class="flip-partner-bio">Emily has a Masters degree in Business Administration and is also a graphic designer by training. She spent 13 years in the advertising industry working with a number of high profile global agencies and brands in Singapore, US and China before embarking on a client side general management role where she also oversaw marketing as part of her portfolio. In the last 12 years of her career, Emily provided marketing consultancy to brands including Samsung, Unilever, Colgate and Sony, as well as mergers and acquisitions for agency holding groups.</p>
+            <div class="flip-contact flip-contact--partner">
+              <h3>Emily Van Den Berg-Chan</h3>
+              <p class="flip-role-back">Partner</p>
+              <a href="mailto:hello@art2gether.cn"><span class="flip-link-k">Email</span>hello@art2gether.cn</a>
+              <a href="contact.html"><span class="flip-link-k">Inquiry</span>Contact form</a>
+              <a href="mailto:hello@art2gether.cn?subject=WeChat%20connect"><span class="flip-link-k">WeChat</span>Request via email</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="team-grid-header">
+      <h3>The Team</h3>
+    </div>
+
+    <div class="team-flip-grid">
+
+      <div class="flip-card js-flip-card" tabindex="0" aria-label="Kiwi Shen, Account Director — tap or press Enter to show contact details">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <div class="flip-photo flip-photo--kiwi" role="img" aria-label="Kiwi Shen"></div>
+            <span class="flip-hint" aria-hidden="true">Tap for contact</span>
+            <div class="flip-nameplate">
+              <p class="flip-role">Account Director</p>
+              <h3>Kiwi Shen</h3>
+            </div>
+          </div>
+          <div class="flip-back" aria-hidden="true">
+            <svg class="flip-motif" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M-40 420 C80 300 200 280 380 360" stroke="white" stroke-width="1.2"/>
+              <path d="M-40 460 C100 340 220 320 420 400" stroke="white" stroke-width="1" opacity="0.65"/>
+              <path d="M-40 200 C120 80 240 120 400 60" stroke="white" stroke-width="0.9" opacity="0.5"/>
+            </svg>
+            <div class="flip-contact">
+              <h3>Kiwi Shen</h3>
+              <p class="flip-role-back">Account Director</p>
+              <a href="mailto:wei.shen@art2gether.cn?subject=WeChat%20connect"><span class="flip-link-k">WeChat</span>wei.shen@art2gether.cn</a>
+              <a href="tel:+8613764273235"><span class="flip-link-k">Mobile</span>+86 137 6427 3235</a>
+              <a href="mailto:wei.shen@art2gether.cn"><span class="flip-link-k">Email</span>wei.shen@art2gether.cn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card js-flip-card" tabindex="0" aria-label="Sam Shen, Production Manager — tap or press Enter to show contact details">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <div class="flip-photo flip-photo--sam" role="img" aria-label="Sam Shen"></div>
+            <span class="flip-hint" aria-hidden="true">Tap for contact</span>
+            <div class="flip-nameplate">
+              <p class="flip-role">Production Manager</p>
+              <h3>Sam Shen</h3>
+            </div>
+          </div>
+          <div class="flip-back" aria-hidden="true">
+            <svg class="flip-motif" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M-40 420 C80 300 200 280 380 360" stroke="white" stroke-width="1.2"/>
+              <path d="M-40 460 C100 340 220 320 420 400" stroke="white" stroke-width="1" opacity="0.65"/>
+              <path d="M-40 200 C120 80 240 120 400 60" stroke="white" stroke-width="0.9" opacity="0.5"/>
+            </svg>
+            <div class="flip-contact">
+              <h3>Sam Shen</h3>
+              <p class="flip-role-back">Production Manager</p>
+              <a href="mailto:sam.shen@art2gether.cn?subject=WeChat%20connect"><span class="flip-link-k">WeChat</span>sam.shen@art2gether.cn</a>
+              <a href="tel:+8613601996488"><span class="flip-link-k">Mobile</span>+86 136 0199 6488</a>
+              <a href="mailto:sam.shen@art2gether.cn"><span class="flip-link-k">Email</span>sam.shen@art2gether.cn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card js-flip-card" tabindex="0" aria-label="Aries Ling, Account Manager — tap or press Enter to show contact details">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <div class="flip-photo flip-photo--aries" role="img" aria-label="Aries Ling"></div>
+            <span class="flip-hint" aria-hidden="true">Tap for contact</span>
+            <div class="flip-nameplate">
+              <p class="flip-role">Account Manager</p>
+              <h3>Aries Ling</h3>
+            </div>
+          </div>
+          <div class="flip-back" aria-hidden="true">
+            <svg class="flip-motif" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M-40 420 C80 300 200 280 380 360" stroke="white" stroke-width="1.2"/>
+              <path d="M-40 460 C100 340 220 320 420 400" stroke="white" stroke-width="1" opacity="0.65"/>
+              <path d="M-40 200 C120 80 240 120 400 60" stroke="white" stroke-width="0.9" opacity="0.5"/>
+            </svg>
+            <div class="flip-contact">
+              <h3>Aries Ling</h3>
+              <p class="flip-role-back">Account Manager</p>
+              <a href="mailto:aries.ling@art2gether.cn?subject=WeChat%20connect"><span class="flip-link-k">WeChat</span>aries.ling@art2gether.cn</a>
+              <a href="tel:+8613588285468"><span class="flip-link-k">Mobile</span>+86 135 8828 5468</a>
+              <a href="mailto:aries.ling@art2gether.cn"><span class="flip-link-k">Email</span>aries.ling@art2gether.cn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card js-flip-card" tabindex="0" aria-label="Kathy Jing, Account Manager — tap or press Enter to show contact details">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <div class="flip-photo flip-photo--initials" aria-hidden="true">KJ</div>
+            <span class="flip-hint" aria-hidden="true">Tap for contact</span>
+            <div class="flip-nameplate">
+              <p class="flip-role">Account Manager</p>
+              <h3>Kathy Jing</h3>
+            </div>
+          </div>
+          <div class="flip-back" aria-hidden="true">
+            <svg class="flip-motif" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M-40 420 C80 300 200 280 380 360" stroke="white" stroke-width="1.2"/>
+              <path d="M-40 460 C100 340 220 320 420 400" stroke="white" stroke-width="1" opacity="0.65"/>
+              <path d="M-40 200 C120 80 240 120 400 60" stroke="white" stroke-width="0.9" opacity="0.5"/>
+            </svg>
+            <div class="flip-contact">
+              <h3>Kathy Jing</h3>
+              <p class="flip-role-back">Account Manager</p>
+              <a href="mailto:kathy.jing@art2gether.cn?subject=WeChat%20connect"><span class="flip-link-k">WeChat</span>kathy.jing@art2gether.cn</a>
+              <a href="tel:+8615821080839"><span class="flip-link-k">Mobile</span>+86 158 2108 0839</a>
+              <a href="mailto:kathy.jing@art2gether.cn"><span class="flip-link-k">Email</span>kathy.jing@art2gether.cn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card js-flip-card" tabindex="0" aria-label="Christine Tang, Account Executive — tap or press Enter to show contact details">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <div class="flip-photo flip-photo--initials" aria-hidden="true">CT</div>
+            <span class="flip-hint" aria-hidden="true">Tap for contact</span>
+            <div class="flip-nameplate">
+              <p class="flip-role">Account Executive</p>
+              <h3>Christine Tang</h3>
+            </div>
+          </div>
+          <div class="flip-back" aria-hidden="true">
+            <svg class="flip-motif" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M-40 420 C80 300 200 280 380 360" stroke="white" stroke-width="1.2"/>
+              <path d="M-40 460 C100 340 220 320 420 400" stroke="white" stroke-width="1" opacity="0.65"/>
+              <path d="M-40 200 C120 80 240 120 400 60" stroke="white" stroke-width="0.9" opacity="0.5"/>
+            </svg>
+            <div class="flip-contact">
+              <h3>Christine Tang</h3>
+              <p class="flip-role-back">Account Executive</p>
+              <a href="mailto:christine.tang@art2gether.cn?subject=WeChat%20connect"><span class="flip-link-k">WeChat</span>christine.tang@art2gether.cn</a>
+              <a href="tel:+8615921401613"><span class="flip-link-k">Mobile</span>+86 159 2140 1613</a>
+              <a href="mailto:christine.tang@art2gether.cn"><span class="flip-link-k">Email</span>christine.tang@art2gether.cn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PHILOSOPHY ═══════════════════════════════════════════ -->
+<section class="section section-dark">
+  <div class="container" style="text-align:center;">
+    <p class="pullquote">"Art isn't decoration.<br><em>It's the strategy.</em>"</p>
+    <p style="color:rgba(255,255,255,0.4);margin-top:32px;font-size:15px;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;">— A2G Philosophy</p>
+  </div>
+</section>
+
+<!-- ═══ NETWORK / ECOSYSTEM ═══════════════════════════════════ -->
+<section class="section section-light">
+  <div class="container">
+    <div class="section-header section-header-center">
+      <span class="t-label" style="color:var(--red);display:block;margin-bottom:16px;">The Network</span>
+      <h2 class="t-h1">100+ Creators Across<br>Every Discipline</h2>
+      <p style="color:var(--grey-mid);max-width:520px;margin:20px auto 0;font-size:17px;">We don't just know artists. We understand how they think — which means we can match the right creative energy to the right brand brief.</p>
+    </div>
+  </div>
+
+  <!-- Marquee — full bleed -->
+  <!-- Each set = 8 tiles @ 260px + 7×12px gap = 2164px > any standard viewport -->
+  <!-- Track = Set A + Set A copy → translateX(-50%) = exactly one set width -->
+  <div class="marquee-wrap">
+    <!-- Row 1: left → right -->
+    <div class="marquee-row marquee-row--ltr">
+      <div class="marquee-track">
+        <!-- Set A: 8 tiles (5 unique + 3 repeats) -->
+        <div class="mq-tile mq-tile--1"><div class="mq-art">✏️</div><span class="mq-label">Illustration</span></div>
+        <div class="mq-tile mq-tile--2"><div class="mq-art">🎨</div><span class="mq-label">Graffiti &amp; Mural</span></div>
+        <div class="mq-tile mq-tile--3"><div class="mq-art">🗿</div><span class="mq-label">Sculpture</span></div>
+        <div class="mq-tile mq-tile--4"><div class="mq-art">⚡</div><span class="mq-label">Interactive Art</span></div>
+        <div class="mq-tile mq-tile--5"><div class="mq-art">✦</div><span class="mq-label">Trendy IP</span></div>
+        <div class="mq-tile mq-tile--1"><div class="mq-art">✏️</div><span class="mq-label">Illustration</span></div>
+        <div class="mq-tile mq-tile--2"><div class="mq-art">🎨</div><span class="mq-label">Graffiti &amp; Mural</span></div>
+        <div class="mq-tile mq-tile--3"><div class="mq-art">🗿</div><span class="mq-label">Sculpture</span></div>
+        <!-- Set A copy: identical 8 tiles for seamless loop -->
+        <div class="mq-tile mq-tile--1"><div class="mq-art">✏️</div><span class="mq-label">Illustration</span></div>
+        <div class="mq-tile mq-tile--2"><div class="mq-art">🎨</div><span class="mq-label">Graffiti &amp; Mural</span></div>
+        <div class="mq-tile mq-tile--3"><div class="mq-art">🗿</div><span class="mq-label">Sculpture</span></div>
+        <div class="mq-tile mq-tile--4"><div class="mq-art">⚡</div><span class="mq-label">Interactive Art</span></div>
+        <div class="mq-tile mq-tile--5"><div class="mq-art">✦</div><span class="mq-label">Trendy IP</span></div>
+        <div class="mq-tile mq-tile--1"><div class="mq-art">✏️</div><span class="mq-label">Illustration</span></div>
+        <div class="mq-tile mq-tile--2"><div class="mq-art">🎨</div><span class="mq-label">Graffiti &amp; Mural</span></div>
+        <div class="mq-tile mq-tile--3"><div class="mq-art">🗿</div><span class="mq-label">Sculpture</span></div>
+      </div>
+    </div>
+    <!-- Row 2: right → left -->
+    <div class="marquee-row marquee-row--rtl">
+      <div class="marquee-track">
+        <!-- Set A: 8 tiles (5 unique + 3 repeats) -->
+        <div class="mq-tile mq-tile--6"><div class="mq-art">📷</div><span class="mq-label">Photography</span></div>
+        <div class="mq-tile mq-tile--7"><div class="mq-art">◈</div><span class="mq-label">Digital Art</span></div>
+        <div class="mq-tile mq-tile--8"><div class="mq-art">🏛</div><span class="mq-label">Installation</span></div>
+        <div class="mq-tile mq-tile--9"><div class="mq-art">○</div><span class="mq-label">Performance</span></div>
+        <div class="mq-tile mq-tile--10"><div class="mq-art">✿</div><span class="mq-label">Craft &amp; Material</span></div>
+        <div class="mq-tile mq-tile--6"><div class="mq-art">📷</div><span class="mq-label">Photography</span></div>
+        <div class="mq-tile mq-tile--7"><div class="mq-art">◈</div><span class="mq-label">Digital Art</span></div>
+        <div class="mq-tile mq-tile--8"><div class="mq-art">🏛</div><span class="mq-label">Installation</span></div>
+        <!-- Set A copy: identical 8 tiles for seamless loop -->
+        <div class="mq-tile mq-tile--6"><div class="mq-art">📷</div><span class="mq-label">Photography</span></div>
+        <div class="mq-tile mq-tile--7"><div class="mq-art">◈</div><span class="mq-label">Digital Art</span></div>
+        <div class="mq-tile mq-tile--8"><div class="mq-art">🏛</div><span class="mq-label">Installation</span></div>
+        <div class="mq-tile mq-tile--9"><div class="mq-art">○</div><span class="mq-label">Performance</span></div>
+        <div class="mq-tile mq-tile--10"><div class="mq-art">✿</div><span class="mq-label">Craft &amp; Material</span></div>
+        <div class="mq-tile mq-tile--6"><div class="mq-art">📷</div><span class="mq-label">Photography</span></div>
+        <div class="mq-tile mq-tile--7"><div class="mq-art">◈</div><span class="mq-label">Digital Art</span></div>
+        <div class="mq-tile mq-tile--8"><div class="mq-art">🏛</div><span class="mq-label">Installation</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA BANNER ═══════════════════════════════════════════ -->
+<div class="cta-banner">
+  <!-- Flowing lines motif -->
+  <svg class="cta-banner-motif" viewBox="0 0 1440 280" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="none">
+    <path d="M-100 200 C250 60 550 40 850 160 C1150 280 1350 220 1600 80" stroke="white" stroke-width="1.5" fill="none"/>
+    <path d="M-100 250 C200 120 500 90 800 210 C1100 330 1320 250 1600 140" stroke="white" stroke-width="1" fill="none" opacity="0.7"/>
+    <path d="M-100 150 C280 30 580 10 880 130 C1180 250 1360 180 1600 40" stroke="white" stroke-width="0.9" fill="none" opacity="0.5"/>
+    <path d="M-100 300 C220 180 520 150 820 270 C1120 390 1330 300 1600 200" stroke="white" stroke-width="1" fill="none" opacity="0.4"/>
+    <path d="M-100 100 C300 -20 600 -40 900 80 C1200 200 1380 120 1600 0" stroke="white" stroke-width="0.7" fill="none" opacity="0.3"/>
+  </svg>
+  <!-- Watermark -->
+  <div class="cta-banner-watermark" aria-hidden="true">艺伙</div>
+  <!-- Content -->
+  <div class="cta-banner-content container">
+    <h2>See How We Work</h2>
+    <p>Discover our one-stop process from brief to installation.</p>
+    <a href="solution.html" class="btn btn-outline-white btn-lg">Our Solution</a>
+  </div>
+</div>
+
+<!-- ═══ FOOTER ═══════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img class="footer-logo-img" src="assets/logo.png" alt="Art2Gether">
+        <p class="footer-tagline">Where Strategy Meets Aesthetics.<br>Art as a Solution — end to end, brand to installation.</p>
+        <div class="footer-chinese">艺伙 Yi Huo</div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="story.html">About</a></li>
+          <li><a href="solution.html">Solution</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Send Inquiry →</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <address>
+          Room B158, No. 228 Wending Road<br>
+          Xuhui District, Shanghai 200030<br><br>
+          <a href="http://art2gether.cn" style="color:rgba(255,255,255,0.5);">art2gether.cn</a>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Art2Gether by THE GALLERY (Asia) PTE. LTD. All rights reserved.</p>
+      <p style="color:rgba(255,255,255,0.15);">Prototype · Not for distribution</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Art2Gether</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ═══ PORTFOLIO POPUP (D11) ════════════════════════════════ -->
+<div class="popup-overlay" id="d11Popup">
+  <div class="popup-inner">
+    <button class="popup-close" id="popupClose">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      Back to Portfolio
+    </button>
+
+    <div class="popup-header">
+      <p class="popup-category">Brands · Packaging · Key Visual · BTS</p>
+      <h1>Club D11 × Chan13<br>Remy Martin Limited Edition</h1>
+      <p>A brand-art crossover between Remy Martin and rising Chinese artist Chan13. A2G curated the collaboration, managed concept development, packaging design, key visual production, and full launch activation — from brief to market.</p>
+    </div>
+
+    <div class="popup-tabs">
+      <button class="popup-tab active" data-tab="packaging">Packaging Design</button>
+      <button class="popup-tab" data-tab="kv">Key Visual (KV)</button>
+      <button class="popup-tab" data-tab="bts">BTS Video</button>
+      <button class="popup-tab" data-tab="product">Product Video</button>
+    </div>
+
+    <!-- Packaging Design -->
+    <div class="popup-section active" id="tab-packaging">
+      <div class="popup-img-grid">
+        <img class="popup-img-full" src="assets/product-pack-35cl.jpg" alt="CLUB 35CL Packaging">
+        <img class="popup-img-full" src="assets/product-packbottle-35cl.jpg" alt="CLUB 35CL Pack + Bottle">
+      </div>
+      <p class="popup-caption">Limited edition packaging for Remy Martin CLUB 35CL — artwork by Chan13. The design integrates Chinese New Year symbolism through Chan13's signature line style.</p>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px;">
+        <img class="popup-img-full" src="assets/product-insitu-35cl.jpg" alt="Product in-situ 35CL">
+        <img class="popup-img-full" src="assets/product-insitu-50cl.jpg" alt="Product in-situ 50CL">
+      </div>
+      <p class="popup-caption">In-situ product photography — both 35CL and 50CL variants.</p>
+    </div>
+
+    <!-- KV -->
+    <div class="popup-section" id="tab-kv">
+      <img class="popup-img-full" src="assets/kv-35cl.png" alt="CLUB 35CL Key Visual" style="width:100%;margin-bottom:8px;">
+      <img class="popup-img-full" src="assets/kv-50cl.png" alt="CLUB 50CL Key Visual" style="width:100%;margin-top:8px;">
+      <p class="popup-caption">Campaign key visuals for both variants — designed for digital, OOH, and print placement across China.</p>
+      <div style="margin-top:32px;">
+        <img class="popup-img-full" src="assets/artist-artwork.jpg" alt="Artist Chan13 with artwork" style="width:100%;max-width:640px;">
+        <p class="popup-caption">Artist Chan13 with original artwork commissioned for the collaboration.</p>
+      </div>
+    </div>
+
+    <!-- BTS Video -->
+    <div class="popup-section" id="tab-bts">
+      <video class="popup-video" controls muted playsinline poster="assets/artist-35cl.jpg">
+        <source src="assets/bts-video.mp4" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+      <p class="popup-caption">Behind-the-scenes footage of Chan13's creative process and the brand collaboration shoot.</p>
+      <div style="margin-top:32px;">
+        <img src="assets/artist-35cl.jpg" alt="Artist with product" style="width:100%;max-width:640px;">
+        <p class="popup-caption">Chan13 with the finished CLUB 35CL limited edition.</p>
+      </div>
+    </div>
+
+    <!-- Product Video -->
+    <div class="popup-section" id="tab-product">
+      <video class="popup-video" controls muted playsinline>
+        <source src="assets/product-video-35cl.mp4" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+      <p class="popup-caption">16:9 product launch video for Remy Martin CLUB 35CL × Chan13. Produced and delivered by A2G for digital campaign use.</p>
+    </div>
+
+    <!-- Project details strip -->
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,0.06);margin-top:64px;">
+      <div style="background:#1a1a1a;padding:28px 24px;">
+        <p style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:8px;">Client</p>
+        <p style="font-size:16px;font-weight:600;color:var(--white);">Rémy Martin</p>
+      </div>
+      <div style="background:#1a1a1a;padding:28px 24px;">
+        <p style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:8px;">Artist</p>
+        <p style="font-size:16px;font-weight:600;color:var(--white);">Chan13</p>
+      </div>
+      <div style="background:#1a1a1a;padding:28px 24px;">
+        <p style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:8px;">Year</p>
+        <p style="font-size:16px;font-weight:600;color:var(--white);">2025</p>
+      </div>
+      <div style="background:#1a1a1a;padding:28px 24px;">
+        <p style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:8px;">Scope</p>
+        <p style="font-size:16px;font-weight:600;color:var(--white);">End-to-end</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══ NAV ══════════════════════════════════════════════════ -->
+<nav class="nav scrolled" id="mainNav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">
+      <img src="assets/logo.png" alt="Art2Gether">
+    </a>
+    <div class="nav-links">
+      <a href="story.html">About</a>
+      <a href="solution.html">Solution</a>
+      <a href="portfolio.html" class="active">Portfolio</a>
+      <a href="contact.html" class="btn btn-red nav-cta">Send Inquiry →</a>
+    </div>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="nav-mobile" id="mobileNav">
+  <a href="story.html">About</a>
+  <a href="solution.html">Solution</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="contact.html" class="btn btn-red">Send Inquiry →</a>
+</div>
+
+<!-- ═══ HERO ══════════════════════════════════════════════════ -->
+<section class="hero-minimal">
+  <div class="container">
+    <span class="t-label" style="color:var(--red);display:block;margin-bottom:16px;">Selected Work</span>
+    <h1 class="t-hero" style="color:var(--white);">Our Work</h1>
+    <p style="color:rgba(255,255,255,0.5);font-size:18px;margin-top:16px;max-width:480px;">30+ projects across brands, spaces, public art, and cultural curation.</p>
+  </div>
+</section>
+
+<!-- ═══ PORTFOLIO GRID ════════════════════════════════════════ -->
+<section class="section section-dark" style="padding-top:48px;">
+  <div class="container">
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <button class="filter-pill active" data-filter="all">All</button>
+      <button class="filter-pill" data-filter="brands">Brands</button>
+      <button class="filter-pill" data-filter="commercial-spaces">Commercial Spaces</button>
+      <button class="filter-pill" data-filter="public">Public</button>
+      <button class="filter-pill" data-filter="art">Art</button>
+      <button class="filter-pill" data-filter="hotel">Hotel</button>
+      <button class="filter-pill" data-filter="art-curation">Art Curation</button>
+    </div>
+
+    <!-- Grid -->
+    <div class="portfolio-grid" id="portfolioGrid">
+
+      <!-- REAL card: D11 -->
+      <div class="portfolio-card" data-category="brands" id="d11" onclick="openPopup()">
+        <img class="portfolio-card-img" src="assets/kv-35cl.png" alt="Club D11 x Chan13 — Remy Martin">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Brands</span>
+            <h3>Club D11 × Chan13<br>Remy Martin</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Placeholder cards -->
+      <div class="portfolio-card" data-category="brands">
+        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#1a1a2e,#252538);">
+          <div></div>
+        </div>
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Brands</span>
+            <h3>Johnnie Walker × [Artist]<br>Limited Edition</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-category="commercial-spaces">
+        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#1a2a1a,#1e321e);">
+          <div></div>
+        </div>
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Commercial Spaces</span>
+            <h3>Starbucks Flagship<br>Shanghai Mural</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-category="hotel">
+        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#2a1a20,#38181f);">
+          <div></div>
+        </div>
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Hotel</span>
+            <h3>Regalia Group<br>Art Installation</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-category="art-curation">
+        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#1a1a2a,#1f1f38);">
+          <div></div>
+        </div>
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Art Curation</span>
+            <h3>Tiffany &amp; Co.<br>Group Exhibition</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-category="public">
+        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#2a1a1a,#382020);">
+          <div></div>
+        </div>
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Public</span>
+            <h3>Nike Shanghai<br>Street Mural</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-category="brands">
+        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#1e2a2a,#1a3232);">
+          <div></div>
+        </div>
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Brands</span>
+            <h3>Luxury Brand<br>Packaging Series</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-category="art">
+        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#2a2a1a,#383818);">
+          <div></div>
+        </div>
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Art</span>
+            <h3>Mixed-Media<br>Installation Series</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-category="commercial-spaces">
+        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#1a201a,#1e2a1e);">
+          <div></div>
+        </div>
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Commercial Spaces</span>
+            <h3>Retail Brand<br>Space Curation</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-category="hotel">
+        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#201a20,#2a1a2a);">
+          <div></div>
+        </div>
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Hotel</span>
+            <h3>Boutique Hotel<br>Lobby Art Direction</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-category="public">
+        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#2a2020,#342020);">
+          <div></div>
+        </div>
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Public</span>
+            <h3>City Art Project<br>Beijing District</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="portfolio-card" data-category="art-curation">
+        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#1e1a20,#2a1a2e);">
+          <div></div>
+        </div>
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Art Curation</span>
+            <h3>Brand × Artist<br>Pop-up Exhibition</h3>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <!-- / portfolio grid -->
+
+  </div>
+</section>
+
+<!-- ═══ CTA BANNER ═══════════════════════════════════════════ -->
+<div class="cta-banner">
+  <!-- Flowing lines motif -->
+  <svg class="cta-banner-motif" viewBox="0 0 1440 280" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="none">
+    <path d="M-100 200 C250 60 550 40 850 160 C1150 280 1350 220 1600 80" stroke="white" stroke-width="1.5" fill="none"/>
+    <path d="M-100 250 C200 120 500 90 800 210 C1100 330 1320 250 1600 140" stroke="white" stroke-width="1" fill="none" opacity="0.7"/>
+    <path d="M-100 150 C280 30 580 10 880 130 C1180 250 1360 180 1600 40" stroke="white" stroke-width="0.9" fill="none" opacity="0.5"/>
+    <path d="M-100 300 C220 180 520 150 820 270 C1120 390 1330 300 1600 200" stroke="white" stroke-width="1" fill="none" opacity="0.4"/>
+    <path d="M-100 100 C300 -20 600 -40 900 80 C1200 200 1380 120 1600 0" stroke="white" stroke-width="0.7" fill="none" opacity="0.3"/>
+  </svg>
+  <!-- Watermark -->
+  <div class="cta-banner-watermark" aria-hidden="true">艺伙</div>
+  <!-- Content -->
+  <div class="cta-banner-content container">
+    <h2>Your project could be next.</h2>
+    <p>Tell us your brief and we'll show you what's possible.</p>
+    <a href="contact.html" class="btn btn-outline-white btn-lg">Work With Us</a>
+  </div>
+</div>
+
+<!-- ═══ FOOTER ═══════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img class="footer-logo-img" src="assets/logo.png" alt="Art2Gether">
+        <p class="footer-tagline">Where Strategy Meets Aesthetics.<br>Art as a Solution — end to end, brand to installation.</p>
+        <div class="footer-chinese">艺伙 Yi Huo</div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="story.html">About</a></li>
+          <li><a href="solution.html">Solution</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Send Inquiry →</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <address>
+          Room B158, No. 228 Wending Road<br>
+          Xuhui District, Shanghai 200030<br><br>
+          <a href="http://art2gether.cn" style="color:rgba(255,255,255,0.5);">art2gether.cn</a>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Art2Gether by THE GALLERY (Asia) PTE. LTD. All rights reserved.</p>
+      <p style="color:rgba(255,255,255,0.15);">Prototype · Not for distribution</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  function openPopup() {
+    document.getElementById('d11Popup').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work With Us — Art2Gether</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ═══ NAV ══════════════════════════════════════════════════ -->
+<nav class="nav scrolled" id="mainNav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">
+      <img src="assets/logo.png" alt="Art2Gether">
+    </a>
+    <div class="nav-links">
+      <a href="story.html">About</a>
+      <a href="solution.html">Solution</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html" class="btn btn-red nav-cta">Send Inquiry →</a>
+    </div>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="nav-mobile" id="mobileNav">
+  <a href="story.html">About</a>
+  <a href="solution.html">Solution</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="contact.html" class="btn btn-red">Send Inquiry →</a>
+</div>
+
+<!-- ═══ HERO ══════════════════════════════════════════════════ -->
+<section class="hero" style="min-height:45vh;">
+  <svg class="hero-motif" viewBox="0 0 700 700" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M100 350 C100 150 300 50 500 100 C700 150 750 300 650 450 C550 600 350 680 200 600 C50 520 100 550 100 350Z" stroke="white" stroke-width="1.5" fill="none"/>
+    <path d="M150 350 C150 180 330 90 510 135 C690 180 730 320 640 460 C550 600 370 670 230 595 C90 520 150 520 150 350Z" stroke="white" stroke-width="1" fill="none" opacity="0.4"/>
+  </svg>
+  <div class="container">
+    <div class="hero-content">
+      <span class="t-label hero-eyebrow">Let's Talk</span>
+      <h1 class="t-hero hero-title">Work With Us</h1>
+      <p class="hero-sub">Tell us about your project. We'll respond within 48 hours.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FORM + INFO ══════════════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- Form -->
+      <div>
+        <form id="contactForm" onsubmit="handleSubmit(event)">
+
+          <!-- Area of Interest -->
+          <div class="form-group">
+            <label class="form-label">Area of Interest <span style="color:var(--red);">*</span></label>
+            <p style="font-size:13px;color:var(--grey-mid);margin-bottom:16px;">Select all that apply</p>
+            <div class="interest-pills">
+              <label class="interest-pill">
+                <input type="checkbox" class="pill-cb" name="interest" value="brand-art-crossover">
+                Brand-art crossover
+              </label>
+              <label class="interest-pill">
+                <input type="checkbox" class="pill-cb" name="interest" value="commercial-space-curation">
+                Commercial space curation
+              </label>
+              <label class="interest-pill">
+                <input type="checkbox" class="pill-cb" name="interest" value="public-space-planning">
+                Public space planning
+              </label>
+              <label class="interest-pill">
+                <input type="checkbox" class="pill-cb" name="interest" value="hospitality">
+                Hospitality
+              </label>
+              <label class="interest-pill">
+                <input type="checkbox" class="pill-cb" name="interest" value="art-consulting">
+                Art consulting
+              </label>
+              <label class="interest-pill">
+                <input type="checkbox" class="pill-cb" name="interest" value="other">
+                Other
+              </label>
+            </div>
+          </div>
+
+          <!-- Location -->
+          <div class="form-group">
+            <label class="form-label" for="location">Your Location <span style="color:var(--red);">*</span></label>
+            <input class="form-input" type="text" id="location" name="location" placeholder="City, Country" required>
+          </div>
+
+          <!-- Email -->
+          <div class="form-group">
+            <label class="form-label" for="email">Email Address <span style="color:var(--red);">*</span></label>
+            <input class="form-input" type="email" id="email" name="email" placeholder="you@company.com" required>
+          </div>
+
+          <!-- Message -->
+          <div class="form-group">
+            <label class="form-label" for="message">Tell Us About Your Project</label>
+            <textarea class="form-input form-textarea" id="message" name="message" placeholder="Brief description of what you're looking to create..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-red btn-lg" style="width:100%;justify-content:center;">
+            Send Enquiry &nbsp;→
+          </button>
+
+          <p style="font-size:13px;color:var(--grey-mid);margin-top:16px;text-align:center;">We respond to all enquiries within 48 hours.</p>
+        </form>
+
+        <!-- Success state (hidden by default) -->
+        <div id="formSuccess" style="display:none;text-align:center;padding:64px 0;">
+          <div style="font-size:48px;margin-bottom:24px;">✓</div>
+          <h2 style="font-family:'Nunito Sans',sans-serif;font-size:28px;font-weight:800;margin-bottom:12px;">Enquiry Sent</h2>
+          <p style="color:var(--grey-mid);font-size:16px;">We'll be in touch within 48 hours.</p>
+        </div>
+      </div>
+
+      <!-- Info -->
+      <div>
+        <div class="contact-info">
+          <h3>Get in Touch</h3>
+
+          <div class="contact-detail">
+            <p class="contact-detail-label">Headquarters</p>
+            <p class="contact-detail-value">Room B158, No. 228 Wending Road<br>Xuhui District<br>Shanghai 200030, China</p>
+          </div>
+
+          <div class="contact-detail">
+            <p class="contact-detail-label">Website</p>
+            <p class="contact-detail-value"><a href="http://art2gether.cn" style="color:var(--red);">art2gether.cn</a></p>
+          </div>
+
+          <div class="contact-detail">
+            <p class="contact-detail-label">WeChat</p>
+            <p class="contact-detail-value" style="color:#bbb;">[TBC — to be added]</p>
+          </div>
+
+          <div class="contact-detail">
+            <p class="contact-detail-label">Also Active On</p>
+            <p class="contact-detail-value">小红书 Xiaohongshu (RedNote)</p>
+          </div>
+        </div>
+
+        <div style="margin-top:24px;padding:32px;background:var(--black);color:var(--white);">
+          <p class="t-label" style="color:var(--red);margin-bottom:12px;">艺伙 Yi Huo</p>
+          <p class="pullquote" style="font-size:22px;text-align:left;">"Art isn't decoration.<br><em>It's the strategy.</em>"</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img class="footer-logo-img" src="assets/logo.png" alt="Art2Gether">
+        <p class="footer-tagline">Where Strategy Meets Aesthetics.<br>Art as a Solution — end to end, brand to installation.</p>
+        <div class="footer-chinese">艺伙 Yi Huo</div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="story.html">About</a></li>
+          <li><a href="solution.html">Solution</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Send Inquiry →</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <address>
+          Room B158, No. 228 Wending Road<br>
+          Xuhui District, Shanghai 200030<br><br>
+          <a href="http://art2gether.cn" style="color:rgba(255,255,255,0.5);">art2gether.cn</a>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Art2Gether by THE GALLERY (Asia) PTE. LTD. All rights reserved.</p>
+      <p style="color:rgba(255,255,255,0.15);">Prototype · Not for distribution</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  function handleSubmit(e) {
+    e.preventDefault();
+    document.getElementById('contactForm').style.display = 'none';
+    document.getElementById('formSuccess').style.display = 'block';
+    window.scrollTo({ top: document.getElementById('formSuccess').offsetTop - 120, behavior: 'smooth' });
+  }
+</script>
+</body>
+</html>
