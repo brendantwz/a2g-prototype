@@ -59,10 +59,8 @@
     setCookie(COOKIE_KEY, '1', COOKIE_DAYS);
   }
 
-  // Show after 1.5s if not seen in last 30 days
-  if (!getCookie(COOKIE_KEY)) {
-    setTimeout(openModal, 1500);
-  }
+  // Show after 1.5s on every visit (temporary — client preview)
+  setTimeout(openModal, 1500);
 
   // Close handlers
   var closeX = document.getElementById('modalCloseX');
