@@ -9,10 +9,11 @@
 <body>
 
 <!-- ═══ NAV ══════════════════════════════════════════════════ -->
-<nav class="nav scrolled" id="mainNav">
+<nav class="nav" id="mainNav">
   <div class="nav-inner">
     <a class="nav-logo" href="index.html">
-      <img src="assets/A2G Logo-White.png" alt="ART2GETHER">
+      <img class="logo-white" src="assets/A2G Logo-White.png" alt="ART2GETHER">
+      <img class="logo-dark" src="assets/logo.png" alt="ART2GETHER">
     </a>
     <div class="nav-links">
       <a href="story.html">About</a>
@@ -33,14 +34,20 @@
 </div>
 
 <!-- ═══ HERO ══════════════════════════════════════════════════ -->
-<section class="hero" style="min-height:45vh;">
-  <svg class="hero-motif" viewBox="0 0 700 700" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <path d="M100 350 C100 150 300 50 500 100 C700 150 750 300 650 450 C550 600 350 680 200 600 C50 520 100 550 100 350Z" stroke="white" stroke-width="1.5" fill="none"/>
-    <path d="M150 350 C150 180 330 90 510 135 C690 180 730 320 640 460 C550 600 370 670 230 595 C90 520 150 520 150 350Z" stroke="white" stroke-width="1" fill="none" opacity="0.4"/>
+<section class="hero contact-hero hero-bg-standard" style="min-height:70vh;">
+  <!-- Flowing lines motif (brand signature) -->
+  <svg class="hero-motif" viewBox="0 0 1440 400" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="top:0;left:0;right:0;bottom:0;width:100%;height:100%;transform:none;opacity:0.5;">
+    <path d="M-100 320 C200 120 500 80 800 200 C1100 320 1300 280 1600 160" stroke="white" stroke-width="1.2" fill="none"/>
+    <path d="M-100 380 C150 200 450 140 750 260 C1050 380 1280 320 1600 220" stroke="white" stroke-width="1" fill="none" opacity="0.7"/>
+    <path d="M-100 260 C220 80 520 50 820 170 C1120 290 1320 240 1600 100" stroke="white" stroke-width="0.8" fill="none" opacity="0.5"/>
+    <path d="M-100 440 C180 280 480 220 780 340 C1080 460 1300 380 1600 300" stroke="white" stroke-width="1" fill="none" opacity="0.4"/>
+    <path d="M-100 200 C250 40 560 20 860 140 C1160 260 1340 200 1600 60" stroke="white" stroke-width="0.7" fill="none" opacity="0.3"/>
   </svg>
-  <div class="container">
+  <div class="container" style="width:100%;">
     <div class="hero-content">
-      <span class="t-label hero-eyebrow">Let's Talk</span>
+      <div class="hero-eyebrow-row">
+        <span class="t-label hero-eyebrow" style="margin-bottom:0;">Let's Talk</span>
+      </div>
       <h1 class="t-hero hero-title">Work With Us</h1>
       <p class="hero-sub">Tell us about your project. We'll respond within 48 hours.</p>
     </div>

@@ -126,7 +126,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   align-items: center;
   justify-content: space-between;
 }
-.nav-logo img { height: 82px; width: auto; }
+.nav-logo { position: relative; display: flex; align-items: center; }
+.nav-logo img { height: 82px; width: auto; transition: opacity 0.4s var(--ease); }
+.nav-logo .logo-dark { position: absolute; top: 50%; left: 0; transform: translateY(-50%); opacity: 0; }
+.nav.scrolled .nav-logo .logo-white { opacity: 0; }
+.nav.scrolled .nav-logo .logo-dark { opacity: 1; }
 .nav-links {
   display: flex;
   align-items: center;
@@ -659,10 +663,10 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .popup-section.active { display: block; }
 
 .popup-img-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
-.popup-img-full { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+.popup-img-full { width: 100%; object-fit: cover; }
 .popup-img-half { width: 100%; aspect-ratio: 1/1; object-fit: cover; }
 .popup-video { width: 100%; border-radius: 2px; }
-.popup-caption { margin-top: 16px; font-size: 13px; color: rgba(255,255,255,0.35); }
+.popup-caption { margin-top: 16px; font-size: 13px; color: rgba(255,255,255); }
 
 /* ─── STORY PAGE ─────────────────────────────────────────── */
 

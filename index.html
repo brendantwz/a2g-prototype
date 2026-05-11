@@ -35,7 +35,8 @@
 <nav class="nav" id="mainNav">
   <div class="nav-inner">
     <a class="nav-logo" href="index.html">
-      <img src="assets/A2G Logo-White.png" alt="ART2GETHER">
+      <img class="logo-white" src="assets/A2G Logo-White.png" alt="ART2GETHER">
+      <img class="logo-dark" src="assets/logo.png" alt="ART2GETHER">
     </a>
     <div class="nav-links">
       <a href="story.html">About</a>
@@ -104,15 +105,16 @@
 </div>
 
 <!-- ═══ WHAT WE DO ══════════════════════════════════════════ -->
-<section class="section section-charcoal">
-  <div class="container">
+<section class="section section-charcoal" style="position:relative;overflow:hidden;">
+  <div style="position:absolute;inset:0;background:url('assets/bg-placeholder-1.png') center/cover no-repeat;opacity:0.06;pointer-events:none;z-index:0;"></div>
+  <div class="container" style="position:relative;z-index:1;">
     <div class="section-header">
       <span class="t-label section-eyebrow">What We Do</span>
       <h2 class="t-h1">Art as a Solution</h2>
       <p style="color:var(--grey-mid);max-width:560px;margin-top:16px;font-size:17px;">From brand packaging to public installations — we treat art as a commercial tool, not decoration.</p>
     </div>
   </div>
-  <div class="services-grid">
+  <div class="services-grid" style="position:relative;z-index:1;">
     <div class="service-card">
       <img class="service-card-img" src="assets/kv-35cl.png" alt="Products & Brands">
       <div class="service-card-content">
@@ -152,7 +154,7 @@
 </section>
 
 <!-- ═══ FEATURED PROJECTS ═══════════════════════════════════ -->
-<section class="section section-dark">
+<section class="section">
   <div class="container">
     <div class="section-header">
       <span class="t-label section-eyebrow">Selected Work</span>
@@ -220,15 +222,16 @@
 </section>
 
 <!-- ═══ OUR ARTISTS ══════════════════════════════════════════ -->
-<section class="section section-charcoal">
-  <div class="container">
+<section class="section section-charcoal" style="position:relative;overflow:hidden;">
+  <div style="position:absolute;inset:0;background:url('assets/bg-placeholder-2.png') center/cover no-repeat;opacity:0.06;pointer-events:none;z-index:0;"></div>
+  <div class="container" style="position:relative;z-index:1;">
     <div class="section-header">
       <span class="t-label section-eyebrow">Creative Disciplines</span>
       <h2 class="t-h1">Our Art</h2>
       <p style="color:var(--grey-mid);max-width:480px;margin-top:16px;font-size:17px;">100+ creators across every visual discipline — curated for strategy, not just aesthetics.</p>
     </div>
   </div>
-  <div class="artists-grid">
+  <div class="artists-grid" style="position:relative;z-index:1;">
     <div class="artist-tile">
       <div class="artist-tile-bg">
         <img src="assets/artist-artwork.jpg" alt="Illustration" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
