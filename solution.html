@@ -5,11 +5,83 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Solution — ART2GETHER</title>
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Strength cards on white bg */
+    .advantage-white .strength-card {
+      background: rgba(0,0,0,0.03);
+      border: 1px solid rgba(0,0,0,0.08);
+      padding-top: 0;
+      overflow: hidden;
+    }
+    .advantage-white .strength-card h3 { color: var(--black); }
+    .advantage-white .strength-card p { color: var(--grey-mid); }
+    .advantage-white .strength-icon { color: var(--red); }
+    .strength-card-img { margin: 0 -32px 20px; width: calc(100% + 64px); height: 250px; overflow: hidden; }
+    .strength-card-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* Process — overlapping bubble timeline */
+    .steps-bubbles {
+      display: flex;
+      align-items: flex-start;
+      margin-top: 48px;
+      padding: 16px 0 72px;
+      overflow-x: auto;
+    }
+    .step-bubble {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px 18px;
+      margin-left: -28px;
+      position: relative;
+      z-index: 1;
+      transition: transform 0.25s, z-index 0s;
+    }
+    .step-bubble:first-child { margin-left: 0; }
+    .step-bubble:nth-child(even) { margin-top: 64px; }
+    .step-bubble:hover { transform: scale(1.06) translateY(-4px); z-index: 10; }
+    .step-bubble-num {
+      position: absolute;
+      top: 26px;
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 800;
+      color: rgba(255,255,255,0.5);
+      letter-spacing: 0.1em;
+    }
+    .step-bubble h4 {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.25;
+      margin-top: 6px;
+      margin-bottom: 6px;
+    }
+    .step-bubble p { font-size: 13px; color: rgba(255,255,255,0.8); line-height: 1.4; }
+    /* Dark text variant for light-coloured bubbles (e.g. yellow) */
+    .step-bubble--dark .step-bubble-num { color: rgba(0,0,0,0.4); }
+    .step-bubble--dark h4 { color: #1a1a1a; }
+    .step-bubble--dark p { color: rgba(0,0,0,0.6); }
+    @media (max-width: 900px) {
+      .steps-bubbles { flex-wrap: wrap; justify-content: center; padding-bottom: 24px; }
+      .step-bubble { width: 158px; height: 158px; margin-left: 8px; margin-top: 8px !important; padding: 20px 14px; }
+      .step-bubble-num { top: 22px; font-size: 10px; }
+      .step-bubble h4 { font-size: 13px; }
+      .step-bubble p { font-size: 11px; }
+    }
+  </style>
 </head>
 <body>
 
 <!-- ═══ NAV ══════════════════════════════════════════════════ -->
-<nav class="nav scrolled" id="mainNav">
+<nav class="nav" id="mainNav">
   <div class="nav-inner">
     <a class="nav-logo" href="index.html">
       <img src="assets/A2G Logo-White.png" alt="ART2GETHER">
@@ -33,30 +105,24 @@
 </div>
 
 <!-- ═══ HERO ══════════════════════════════════════════════════ -->
-<section class="hero hero--solution">
-  <!-- Concentric ring blob motif -->
-  <svg class="hero-motif" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <circle cx="300" cy="300" r="260" stroke="white" stroke-width="1.5" opacity="0.35"/>
-    <circle cx="300" cy="300" r="200" stroke="white" stroke-width="1.2" opacity="0.28"/>
-    <circle cx="300" cy="300" r="140" stroke="white" stroke-width="1" opacity="0.2"/>
-    <circle cx="300" cy="300" r="80" stroke="white" stroke-width="0.8" opacity="0.15"/>
-    <circle cx="360" cy="240" r="200" stroke="white" stroke-width="0.8" opacity="0.14"/>
-    <circle cx="240" cy="360" r="200" stroke="white" stroke-width="0.6" opacity="0.1"/>
-    <line x1="60" y1="300" x2="540" y2="300" stroke="white" stroke-width="0.7" opacity="0.1"/>
-    <line x1="300" y1="60" x2="300" y2="540" stroke="white" stroke-width="0.7" opacity="0.1"/>
-    <line x1="115" y1="115" x2="485" y2="485" stroke="white" stroke-width="0.5" opacity="0.08"/>
-    <line x1="485" y1="115" x2="115" y2="485" stroke="white" stroke-width="0.5" opacity="0.08"/>
-    <circle cx="300" cy="300" r="32" stroke="rgba(232,37,26,1)" stroke-width="1.5" opacity="0.55"/>
-    <circle cx="300" cy="300" r="10" fill="rgba(232,37,26,0.6)" opacity="0.7"/>
+<section class="hero story-hero hero-bg-standard" style="min-height:84vh;">
+  <svg class="hero-motif" viewBox="0 0 1440 400" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="top:0;left:0;right:0;bottom:0;width:100%;height:100%;transform:none;opacity:0.5;">
+    <path d="M-100 320 C200 120 500 80 800 200 C1100 320 1300 280 1600 160" stroke="white" stroke-width="1.2" fill="none"/>
+    <path d="M-100 380 C150 200 450 140 750 260 C1050 380 1280 320 1600 220" stroke="white" stroke-width="1" fill="none" opacity="0.7"/>
+    <path d="M-100 260 C220 80 520 50 820 170 C1120 290 1320 240 1600 100" stroke="white" stroke-width="0.8" fill="none" opacity="0.5"/>
+    <path d="M-100 440 C180 280 480 220 780 340 C1080 460 1300 380 1600 300" stroke="white" stroke-width="1" fill="none" opacity="0.4"/>
+    <path d="M-100 200 C250 40 560 20 860 140 C1160 260 1340 200 1600 60" stroke="white" stroke-width="0.7" fill="none" opacity="0.3"/>
   </svg>
   <div class="container" style="width:100%;">
     <div class="hero-content">
-      <span class="t-label hero-eyebrow">How We Work</span>
-      <h1 class="t-hero hero-title">One-stop<br>Service</h1>
+      <div class="hero-eyebrow-row">
+        <span class="t-label hero-eyebrow" style="margin-bottom:0;">How We Work</span>
+      </div>
+      <h1 class="t-hero hero-title">One-<em class="hero-strategy">stop</em><br>Service</h1>
       <p class="hero-sub">From initial brief to final installation. Strategy, curation, production, and launch — one partner, one vision, zero gaps.</p>
       <div class="hero-actions">
-        <a href="#process" class="btn btn-red btn-lg">See the Process</a>
-        <a href="contact.html" class="btn btn-outline-white btn-lg">Work With Us</a>
+        <a href="#process" class="btn btn-white">See the Process</a>
+        <a href="contact.html" class="btn btn-outline-white">Work With Us</a>
       </div>
     </div>
   </div>
@@ -77,122 +143,146 @@
 </div>
 
 <!-- ═══ THE A2G ADVANTAGE ══════════════════════════════════════ -->
-<section class="section section-dark">
-  <div class="container">
+<section class="section advantage-white" style="background:#ffffff;position:relative;overflow:hidden;">
+  <div style="position:absolute;inset:0;background:url('assets/bg-placeholder-2.png') center/cover no-repeat;opacity:0.06;pointer-events:none;z-index:0;"></div>
+  <div class="container" style="position:relative;z-index:1;">
     <div class="section-header">
-      <span class="t-label section-eyebrow">The ART2GETHER Advantage</span>
-      <h2 class="t-h1" style="color:var(--white);">Our Strength<br>Highlight</h2>
-      <p style="color:rgba(255,255,255,0.6);max-width:560px;margin-top:20px;font-size:16px;line-height:1.7;">Where traditional galleries and ad agencies fall short, ART2GETHER combines the best of both worlds — in a single, end-to-end partnership.</p>
+      <span class="t-label section-eyebrow" style="color:var(--red);">The ART2GETHER Advantage</span>
+      <h2 class="t-h1" style="color:var(--black);">Our Strength<br>Highlight</h2>
+      <p style="color:var(--grey-mid);max-width:560px;margin-top:20px;font-size:16px;line-height:1.7;">Where traditional galleries and ad agencies fall short, ART2GETHER combines the best of both worlds — in a single, end-to-end partnership.</p>
     </div>
     <div class="strengths-grid">
       <div class="strength-card">
+        <div class="strength-card-img">
+          <img src="assets/artist-artwork.jpg" alt="">
+        </div>
         <div class="strength-icon">○</div>
         <h3>Access to China &amp; Asia Artist Network</h3>
-        <p>Connected with a curating network spanning China and Asia, we maintain direct relationships with artists and designers across disciplines. We also have the skills to communicate and execute projects with artists based in different countries.</p>
+        <p>100+ direct artist relationships across China and Asia — we bridge language, culture, and execution.</p>
       </div>
       <div class="strength-card">
+        <div class="strength-card-img">
+          <img src="assets/bg-placeholder-1.png" alt="">
+        </div>
         <div class="strength-icon">◈</div>
         <h3>Curation to Execution</h3>
-        <p>Unlike traditional agencies with no artist connections, or curators who only curate, ART2GETHER combines both. We provide a full one-stop service: artist curation, creative co-concept development, artist fee negotiation, design execution, activation, and complete project management.</p>
+        <p>Full one-stop service: curation, concept development, artist fees, production, and project management — end to end.</p>
       </div>
       <div class="strength-card">
+        <div class="strength-card-img">
+          <img src="assets/bg-placeholder-1.png" alt="">
+        </div>
         <div class="strength-icon">✦</div>
         <h3>Understands Brand DNA</h3>
-        <p>Our founders are ex-agency executives with 20+ years in advertising. We leverage branding experience to pinpoint optimal creative partners — matching not just style, but temperament, cultural fit, and commercial track record to your brief.</p>
+        <p>Ex-agency executives with 20+ years match artists by temperament, culture, and commercial track record to your brief.</p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ═══ THE PROCESS ════════════════════════════════════════════ -->
-<section class="section section-charcoal" id="process">
-  <div class="container">
+<section class="section" id="process" style="background:#ffffff;position:relative;overflow:hidden;">
+  <div style="position:absolute;inset:0;background:url('assets/bg-placeholder-1.png') center/cover no-repeat;opacity:0.06;pointer-events:none;z-index:0;"></div>
+  <div class="container" style="position:relative;z-index:1;">
     <div class="section-header">
-      <span class="t-label section-eyebrow">The Process</span>
-      <h2 class="t-h1" style="color:var(--white);">The ART2GETHER Method<br>in 7 Steps</h2>
-      <p style="color:rgba(255,255,255,0.6);max-width:520px;margin-top:16px;font-size:16px;line-height:1.7;">From initial brief to final installation — a complete one-stop service.</p>
+      <span class="t-label section-eyebrow" style="color:var(--red);">The Process</span>
+      <h2 class="t-h1" style="color:var(--black);">The ART2GETHER Method<br>in 7 Steps</h2>
+      <p style="color:var(--grey-mid);max-width:520px;margin-top:16px;font-size:16px;line-height:1.7;">From initial brief to final installation — a complete one-stop service.</p>
     </div>
-    <div class="process-grid">
-      <div class="process-step">
-        <span class="process-num">01</span>
+    <div class="steps-bubbles">
+      <div class="step-bubble" style="background:linear-gradient(145deg,#F6881F,#e07818);">
+        <span class="step-bubble-num">01</span>
         <h4>Discovery &amp; Brief</h4>
-        <p>We immerse in your brand world — understanding objectives, audience, and the commercial outcome you need art to drive.</p>
+        <p>Brand objectives, audience &amp; commercial goals.</p>
       </div>
-      <div class="process-step">
-        <span class="process-num">02</span>
+      <div class="step-bubble" style="background:linear-gradient(145deg,#4BB2E5,#3a9fd0);">
+        <span class="step-bubble-num">02</span>
         <h4>Artist Curation</h4>
-        <p>We match your brief to the right artist from our 100+ network — by temperament, cultural fit, and commercial track record.</p>
+        <p>Match your brief to the right creator.</p>
       </div>
-      <div class="process-step">
-        <span class="process-num">03</span>
+      <div class="step-bubble" style="background:linear-gradient(145deg,#6FAC44,#5a9038);">
+        <span class="step-bubble-num">03</span>
         <h4>Concept Development</h4>
-        <p>Artist and brand co-create the concept direction. We translate brand language into artist language — and back again.</p>
+        <p>Co-create the creative direction together.</p>
       </div>
-      <div class="process-step">
-        <span class="process-num">04</span>
+      <div class="step-bubble step-bubble--dark" style="background:linear-gradient(145deg,#FFF200,#e8dc00);">
+        <span class="step-bubble-num">04</span>
         <h4>Production</h4>
-        <p>We manage the full production pipeline — suppliers, timelines, quality control, and brand compliance at every stage.</p>
+        <p>Suppliers, timelines &amp; quality control.</p>
       </div>
-      <div class="process-step">
-        <span class="process-num">05</span>
+      <div class="step-bubble" style="background:linear-gradient(145deg,#F6881F,#e07818);">
+        <span class="step-bubble-num">05</span>
         <h4>Installation &amp; Delivery</h4>
-        <p>Physical delivery, installation, or digital handover — managed end-to-end so nothing is lost between production and launch.</p>
+        <p>Physical or digital handover, end to end.</p>
       </div>
-      <div class="process-step">
-        <span class="process-num">06</span>
+      <div class="step-bubble" style="background:linear-gradient(145deg,#4BB2E5,#3a9fd0);">
+        <span class="step-bubble-num">06</span>
         <h4>Review &amp; Refinement</h4>
-        <p>Structured feedback rounds with brand and artist. Nothing ships that doesn't meet the commercial and creative brief.</p>
+        <p>Feedback rounds until the brief is met.</p>
       </div>
-      <div class="process-step">
-        <span class="process-num">07</span>
+      <div class="step-bubble" style="background:linear-gradient(145deg,#6FAC44,#5a9038);">
+        <span class="step-bubble-num">07</span>
         <h4>Launch &amp; Activation</h4>
-        <p>We support the go-to-market moment — launch planning, media asset preparation, and documentation for brand archives.</p>
+        <p>Go-to-market support &amp; media asset prep.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══ SERVICE CATEGORIES (BENTO) ════════════════════════════ -->
-<section class="services-section">
-  <div class="container">
+<!-- ═══ OUR ART ══════════════════════════════════════════════ -->
+<section class="section" style="position:relative;overflow:hidden;">
+  <!-- <div style="position:absolute;inset:0;background:url('assets/bg-placeholder-1.png') center/cover no-repeat;opacity:0.07;pointer-events:none;z-index:0;"></div> -->
+  <div class="container" style="position:relative;z-index:1;">
     <div class="section-header">
-      <span class="t-label section-eyebrow" style="color:var(--red);">Service Categories</span>
-      <h2 class="t-h1" style="color:var(--white);">What We Build<br>Together</h2>
-      <p style="color:rgba(255,255,255,0.6);max-width:480px;margin-top:16px;font-size:16px;line-height:1.7;">Five service disciplines. One hundred artists. One promise: art that earns its place.</p>
+      <span class="t-label section-eyebrow">Creative Disciplines</span>
+      <h2 class="t-h1">Our Art</h2>
+      <p style="color:var(--grey-mid);max-width:480px;margin-top:16px;font-size:17px;">100+ creators across every visual discipline — curated for strategy, not just aesthetics.</p>
     </div>
-    <div class="services-bento">
-      <div class="svc-card svc-1">
-        <img class="svc-img" src="assets/kv-35cl.png" alt="">
-        <span class="svc-card-num">01</span>
-        <span class="svc-card-tag">Brands</span>
-        <h3>Products &amp; Brands</h3>
-        <p>Limited editions, packaging design, brand-art crossovers. Art that moves product — literally.</p>
+  </div>
+  <div class="artists-grid" style="position:relative;z-index:1;">
+    <div class="artist-tile">
+      <div class="artist-tile-bg">
+        <img src="assets/artist-artwork.jpg" alt="Illustration" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
       </div>
-      <div class="svc-card svc-2">
-        <img class="svc-img" src="assets/product-insitu-50cl.jpg" alt="">
-        <span class="svc-card-num">02</span>
-        <span class="svc-card-tag">Spaces</span>
-        <h3>Retail &amp; Hospitality</h3>
-        <p>Commercial spaces transformed through curated art installations, murals, and spatial design that turns a room into a destination.</p>
+      <div class="artist-tile-label">
+        <h3>Illustration</h3>
+        <span>2D · Character · Pattern</span>
       </div>
-      <div class="svc-card svc-3">
-        <img class="svc-img" src="assets/artist-artwork.jpg" alt="">
-        <span class="svc-card-num">03</span>
-        <span class="svc-card-tag">Public</span>
-        <h3>Public Spaces</h3>
-        <p>Large-scale commissions that build cultural presence and community identity for brands.</p>
+    </div>
+    <div class="artist-tile">
+      <div class="artist-tile-bg" style="background:linear-gradient(160deg,#1f1a2e,#2d1f3d);">
+        <span class="artist-tile-pattern">🎨</span>
       </div>
-      <div class="svc-card svc-4">
-        <span class="svc-card-num">04</span>
-        <span class="svc-card-tag">Collaboration</span>
-        <h3>X-Genre</h3>
-        <p>Cross-discipline artist partnerships matched to your brief — illustration, graffiti, sculpture, interactive, IP.</p>
+      <div class="artist-tile-label">
+        <h3>Graffiti &amp; Mural</h3>
+        <span>Street · Large-scale · Public</span>
       </div>
-      <div class="svc-card svc-5">
-        <span class="svc-card-num">05</span>
-        <span class="svc-card-tag">Curation</span>
-        <h3>Art Exhibition</h3>
-        <p>Branded exhibitions and pop-ups that position your company as a cultural stakeholder.</p>
+    </div>
+    <div class="artist-tile">
+      <div class="artist-tile-bg" style="background:linear-gradient(160deg,#1a1f2e,#1a2a3d);">
+        <span class="artist-tile-pattern">🗿</span>
+      </div>
+      <div class="artist-tile-label">
+        <h3>Sculpture</h3>
+        <span>3D · Installation · Mixed Media</span>
+      </div>
+    </div>
+    <div class="artist-tile">
+      <div class="artist-tile-bg" style="background:linear-gradient(160deg,#1a2a1a,#1a3a1a);">
+        <span class="artist-tile-pattern">⚡</span>
+      </div>
+      <div class="artist-tile-label">
+        <h3>Interactive Art</h3>
+        <span>Digital · Experiential · Tech</span>
+      </div>
+    </div>
+    <div class="artist-tile">
+      <div class="artist-tile-bg" style="background:linear-gradient(160deg,#2a1a1a,#3a1a1a);">
+        <span class="artist-tile-pattern">✦</span>
+      </div>
+      <div class="artist-tile-label">
+        <h3>Trendy IP</h3>
+        <span>Character · Brand IP · Collaboration</span>
       </div>
     </div>
   </div>

@@ -5,6 +5,54 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfolio — ART2GETHER</title>
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* ── Portfolio section light-mode overrides ── */
+    .portfolio-light .filter-pill {
+      color: rgba(0,0,0,0.5);
+      border-color: rgba(0,0,0,0.15);
+      background: transparent;
+    }
+    .portfolio-light .filter-pill:hover {
+      color: var(--black);
+      border-color: rgba(0,0,0,0.4);
+      background: transparent;
+    }
+    .portfolio-light .filter-pill.active {
+      background: var(--red);
+      border-color: var(--red);
+      color: var(--white);
+    }
+    .filter-counter {
+      margin-left: auto;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: rgba(0,0,0,0.35);
+      align-self: center;
+      white-space: nowrap;
+    }
+    /* ── Pagination ── */
+    .portfolio-pagination {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+      margin-top: 56px;
+    }
+    .pag-btn {
+      width: 44px;
+      height: 44px;
+      border: 1px solid rgba(0,0,0,0.15);
+      background: transparent;
+      font-size: 14px;
+      font-weight: 600;
+      color: rgba(0,0,0,0.45);
+      cursor: pointer;
+      border-radius: 2px;
+      transition: all var(--trans);
+    }
+    .pag-btn:hover { border-color: rgba(0,0,0,0.4); color: var(--black); }
+    .pag-btn.active { background: var(--red); border-color: var(--red); color: var(--white); }
+  </style>
 </head>
 <body>
 
@@ -100,7 +148,7 @@
 </div>
 
 <!-- ═══ NAV ══════════════════════════════════════════════════ -->
-<nav class="nav scrolled" id="mainNav">
+<nav class="nav" id="mainNav">
   <div class="nav-inner">
     <a class="nav-logo" href="index.html">
       <img src="assets/A2G Logo-White.png" alt="ART2GETHER">
@@ -124,17 +172,28 @@
 </div>
 
 <!-- ═══ HERO ══════════════════════════════════════════════════ -->
-<section class="hero-minimal">
-  <div class="container">
-    <span class="t-label" style="color:var(--red);display:block;margin-bottom:16px;">Selected Work</span>
-    <h1 class="t-hero" style="color:var(--white);">Our Work</h1>
-    <p style="color:rgba(255,255,255,0.5);font-size:18px;margin-top:16px;max-width:480px;">30+ projects across brands, spaces, public art, and cultural curation.</p>
+<section class="hero story-hero hero-bg-standard" style="min-height:50vh;">
+  <svg class="hero-motif" viewBox="0 0 1440 400" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="top:0;left:0;right:0;bottom:0;width:100%;height:100%;transform:none;opacity:0.45;">
+    <path d="M-100 320 C200 120 500 80 800 200 C1100 320 1300 280 1600 160" stroke="white" stroke-width="1.2" fill="none"/>
+    <path d="M-100 380 C150 200 450 140 750 260 C1050 380 1280 320 1600 220" stroke="white" stroke-width="1" fill="none" opacity="0.7"/>
+    <path d="M-100 260 C220 80 520 40 820 160 C1120 280 1310 220 1600 100" stroke="white" stroke-width="0.9" fill="none" opacity="0.5"/>
+    <path d="M-100 420 C180 240 480 200 780 320 C1080 440 1290 360 1600 280" stroke="white" stroke-width="0.8" fill="none" opacity="0.35"/>
+  </svg>
+  <div class="container" style="width:100%;">
+    <div class="hero-content">
+      <div class="hero-eyebrow-row">
+        <span class="t-label hero-eyebrow" style="margin-bottom:0;">Selected Work</span>
+      </div>
+      <h1 class="t-hero hero-title">Our <em class="hero-strategy">Work</em></h1>
+      <p class="hero-sub">30+ projects across brands, spaces, public art, and cultural curation.</p>
+    </div>
   </div>
 </section>
 
 <!-- ═══ PORTFOLIO GRID ════════════════════════════════════════ -->
-<section class="section section-dark" style="padding-top:48px;">
-  <div class="container">
+<section class="section portfolio-light" style="background:#ffffff;position:relative;overflow:hidden;padding-top:56px;">
+  <div style="position:absolute;inset:0;background:url('assets/bg-placeholder-1.png') center/cover no-repeat;opacity:0.05;pointer-events:none;z-index:0;"></div>
+  <div class="container" style="position:relative;z-index:1;">
 
     <!-- Filter Bar -->
     <div class="filter-bar">
@@ -145,13 +204,16 @@
       <button class="filter-pill" data-filter="art">Art</button>
       <button class="filter-pill" data-filter="hotel">Hotel</button>
       <button class="filter-pill" data-filter="art-curation">Art Curation</button>
+      <span id="filterCounter" class="filter-counter">12 / 30</span>
     </div>
 
     <!-- Grid -->
     <div class="portfolio-grid" id="portfolioGrid">
 
-      <!-- REAL card: D11 -->
-      <div class="portfolio-card" data-category="brands" id="d11" onclick="openPopup()">
+      <!-- ── PAGE 1 (1–12) ── -->
+
+      <!-- 1 · brands · REAL card -->
+      <div class="portfolio-card page-card" data-page="1" data-category="brands" id="d11" onclick="openPopup()">
         <img class="portfolio-card-img" src="assets/kv-35cl.png" alt="Club D11 x Chan13 — Remy Martin">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -161,11 +223,9 @@
         </div>
       </div>
 
-      <!-- Placeholder cards -->
-      <div class="portfolio-card" data-category="brands">
-        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#1a1a2e,#252538);">
-          <div></div>
-        </div>
+      <!-- 2 · brands -->
+      <div class="portfolio-card page-card" data-page="1" data-category="brands">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Brands</span>
@@ -174,10 +234,9 @@
         </div>
       </div>
 
-      <div class="portfolio-card" data-category="commercial-spaces">
-        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#1a2a1a,#1e321e);">
-          <div></div>
-        </div>
+      <!-- 3 · commercial-spaces -->
+      <div class="portfolio-card page-card" data-page="1" data-category="commercial-spaces">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Commercial Spaces</span>
@@ -186,10 +245,9 @@
         </div>
       </div>
 
-      <div class="portfolio-card" data-category="hotel">
-        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#2a1a20,#38181f);">
-          <div></div>
-        </div>
+      <!-- 4 · hotel -->
+      <div class="portfolio-card page-card" data-page="1" data-category="hotel">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Hotel</span>
@@ -198,10 +256,9 @@
         </div>
       </div>
 
-      <div class="portfolio-card" data-category="art-curation">
-        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#1a1a2a,#1f1f38);">
-          <div></div>
-        </div>
+      <!-- 5 · art-curation -->
+      <div class="portfolio-card page-card" data-page="1" data-category="art-curation">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Art Curation</span>
@@ -210,10 +267,9 @@
         </div>
       </div>
 
-      <div class="portfolio-card" data-category="public">
-        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#2a1a1a,#382020);">
-          <div></div>
-        </div>
+      <!-- 6 · public -->
+      <div class="portfolio-card page-card" data-page="1" data-category="public">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Public</span>
@@ -222,10 +278,9 @@
         </div>
       </div>
 
-      <div class="portfolio-card" data-category="brands">
-        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#1e2a2a,#1a3232);">
-          <div></div>
-        </div>
+      <!-- 7 · brands -->
+      <div class="portfolio-card page-card" data-page="1" data-category="brands">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Brands</span>
@@ -234,10 +289,9 @@
         </div>
       </div>
 
-      <div class="portfolio-card" data-category="art">
-        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#2a2a1a,#383818);">
-          <div></div>
-        </div>
+      <!-- 8 · art -->
+      <div class="portfolio-card page-card" data-page="1" data-category="art">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Art</span>
@@ -246,10 +300,9 @@
         </div>
       </div>
 
-      <div class="portfolio-card" data-category="commercial-spaces">
-        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#1a201a,#1e2a1e);">
-          <div></div>
-        </div>
+      <!-- 9 · commercial-spaces -->
+      <div class="portfolio-card page-card" data-page="1" data-category="commercial-spaces">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Commercial Spaces</span>
@@ -258,10 +311,9 @@
         </div>
       </div>
 
-      <div class="portfolio-card" data-category="hotel">
-        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#201a20,#2a1a2a);">
-          <div></div>
-        </div>
+      <!-- 10 · hotel -->
+      <div class="portfolio-card page-card" data-page="1" data-category="hotel">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Hotel</span>
@@ -270,10 +322,9 @@
         </div>
       </div>
 
-      <div class="portfolio-card" data-category="public">
-        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#2a2020,#342020);">
-          <div></div>
-        </div>
+      <!-- 11 · public -->
+      <div class="portfolio-card page-card" data-page="1" data-category="public">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Public</span>
@@ -282,10 +333,9 @@
         </div>
       </div>
 
-      <div class="portfolio-card" data-category="art-curation">
-        <div class="portfolio-card-bg" style="background:linear-gradient(160deg,#1e1a20,#2a1a2e);">
-          <div></div>
-        </div>
+      <!-- 12 · art-curation -->
+      <div class="portfolio-card page-card" data-page="1" data-category="art-curation">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Art Curation</span>
@@ -294,15 +344,223 @@
         </div>
       </div>
 
+      <!-- ── PAGE 2 (13–24) ── -->
+
+      <!-- 13 · brands -->
+      <div class="portfolio-card page-card" data-page="2" data-category="brands">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Brands</span>
+            <h3>LVMH × Emerging Artist<br>Collab Series</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 14 · art-curation -->
+      <div class="portfolio-card page-card" data-page="2" data-category="art-curation">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Art Curation</span>
+            <h3>Contemporary Art Fair<br>Shanghai Edition</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 15 · public -->
+      <div class="portfolio-card page-card" data-page="2" data-category="public">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Public</span>
+            <h3>Airport Terminal<br>Public Art Commission</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 16 · hotel -->
+      <div class="portfolio-card page-card" data-page="2" data-category="hotel">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Hotel</span>
+            <h3>Luxury Residential<br>Art Programme</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 17 · commercial-spaces -->
+      <div class="portfolio-card page-card" data-page="2" data-category="commercial-spaces">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Commercial Spaces</span>
+            <h3>Café Brand<br>Space Refresh</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 18 · art -->
+      <div class="portfolio-card page-card" data-page="2" data-category="art">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Art</span>
+            <h3>Sculpture Garden<br>Installation Series</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 19 · brands -->
+      <div class="portfolio-card page-card" data-page="2" data-category="brands">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Brands</span>
+            <h3>Tech Brand<br>× Street Artist</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 20 · art-curation -->
+      <div class="portfolio-card page-card" data-page="2" data-category="art-curation">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Art Curation</span>
+            <h3>Museum Corporate<br>Collection Curation</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 21 · public -->
+      <div class="portfolio-card page-card" data-page="2" data-category="public">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Public</span>
+            <h3>Urban Mural<br>Initiative Beijing</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 22 · hotel -->
+      <div class="portfolio-card page-card" data-page="2" data-category="hotel">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Hotel</span>
+            <h3>Heritage Hotel<br>Art Direction</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 23 · commercial-spaces -->
+      <div class="portfolio-card page-card" data-page="2" data-category="commercial-spaces">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Commercial Spaces</span>
+            <h3>Flagship Experience<br>Design</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 24 · art -->
+      <div class="portfolio-card page-card" data-page="2" data-category="art">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Art</span>
+            <h3>Limited Print<br>Edition Series</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── PAGE 3 (25–30) ── -->
+
+      <!-- 25 · brands -->
+      <div class="portfolio-card page-card" data-page="3" data-category="brands">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Brands</span>
+            <h3>Premium Spirit Brand<br>Artist Collab</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 26 · public -->
+      <div class="portfolio-card page-card" data-page="3" data-category="public">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Public</span>
+            <h3>City Landmark<br>Mural Project</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 27 · hotel -->
+      <div class="portfolio-card page-card" data-page="3" data-category="hotel">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Hotel</span>
+            <h3>Hospitality<br>Art Programme</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 28 · commercial-spaces -->
+      <div class="portfolio-card page-card" data-page="3" data-category="commercial-spaces">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Commercial Spaces</span>
+            <h3>Concept Store<br>Curation</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 29 · art-curation -->
+      <div class="portfolio-card page-card" data-page="3" data-category="art-curation">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Art Curation</span>
+            <h3>Group Exhibition<br>Curation Series</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 30 · art -->
+      <div class="portfolio-card page-card" data-page="3" data-category="art">
+        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Art</span>
+            <h3>Sculptural Space<br>Installation</h3>
+          </div>
+        </div>
+      </div>
+
     </div>
     <!-- / portfolio grid -->
+
+    <!-- Pagination -->
+    <div class="portfolio-pagination">
+      <button class="pag-btn active" data-page="1">1</button>
+      <button class="pag-btn" data-page="2">2</button>
+      <button class="pag-btn" data-page="3">3</button>
+    </div>
 
   </div>
 </section>
 
 <!-- ═══ CTA BANNER ═══════════════════════════════════════════ -->
 <div class="cta-banner">
-  <!-- Flowing lines motif -->
   <svg class="cta-banner-motif" viewBox="0 0 1440 280" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="none">
     <path d="M-100 200 C250 60 550 40 850 160 C1150 280 1350 220 1600 80" stroke="white" stroke-width="1.5" fill="none"/>
     <path d="M-100 250 C200 120 500 90 800 210 C1100 330 1320 250 1600 140" stroke="white" stroke-width="1" fill="none" opacity="0.7"/>
@@ -310,8 +568,6 @@
     <path d="M-100 300 C220 180 520 150 820 270 C1120 390 1330 300 1600 200" stroke="white" stroke-width="1" fill="none" opacity="0.4"/>
     <path d="M-100 100 C300 -20 600 -40 900 80 C1200 200 1380 120 1600 0" stroke="white" stroke-width="0.7" fill="none" opacity="0.3"/>
   </svg>
-  <!-- Watermark -->
-  <!-- Content -->
   <div class="cta-banner-content container">
     <h2>Your project could be next.</h2>
     <p>Tell us your brief and we'll show you what's possible.</p>
@@ -354,10 +610,55 @@
 
 <script src="js/main.js"></script>
 <script>
+  // ── Popup ──
   function openPopup() {
     document.getElementById('d11Popup').classList.add('open');
     document.body.style.overflow = 'hidden';
   }
+
+  // ── Portfolio: pagination + filter + counter ──
+  (function() {
+    var TOTAL = 30;
+    var currentPage = 1;
+    var currentFilter = 'all';
+
+    var cards = Array.from(document.querySelectorAll('.page-card'));
+    var counter = document.getElementById('filterCounter');
+
+    function update() {
+      cards.forEach(function(c) {
+        var onPage = parseInt(c.dataset.page) === currentPage;
+        var matchesFilter = currentFilter === 'all' || c.dataset.category === currentFilter;
+        c.classList.toggle('hidden', !(onPage && matchesFilter));
+      });
+
+      document.querySelectorAll('.pag-btn').forEach(function(btn) {
+        btn.classList.toggle('active', parseInt(btn.dataset.page) === currentPage);
+      });
+
+      var visible = cards.filter(function(c) { return !c.classList.contains('hidden'); }).length;
+      counter.textContent = visible + ' / ' + TOTAL;
+    }
+
+    document.querySelectorAll('.filter-pill').forEach(function(pill) {
+      pill.addEventListener('click', function() {
+        document.querySelectorAll('.filter-pill').forEach(function(p) { p.classList.remove('active'); });
+        this.classList.add('active');
+        currentFilter = this.dataset.filter;
+        currentPage = 1;
+        update();
+      });
+    });
+
+    document.querySelectorAll('.pag-btn').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        currentPage = parseInt(this.dataset.page);
+        update();
+      });
+    });
+
+    update();
+  })();
 </script>
 </body>
 </html>

@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@700;800;900&family=Inter:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&display=swap');
 
 /* ─── TOKENS ─────────────────────────────────────────────── */
 :root {
@@ -210,6 +211,22 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 .hero-actions { display: flex; gap: 16px; }
 
+/* Shared hero background (index + story + any inner page using hero-background.png) */
+.hero-bg-standard {
+  background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.2)),
+              url('../assets/hero-background.png') center/cover no-repeat;
+}
+.hero-bg-standard .hero-eyebrow { color: rgba(255,255,255,0.75); }
+.hero-bg-standard .hero-motif { display: none; }
+
+/* Serif italic emphasis in hero titles (Playfair Display) */
+.hero-title .hero-strategy {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
 /* Curved SVG motif */
 @keyframes blobFloat {
   0%, 100% { transform: translateY(-50%) rotate(0deg) scale(1); }
@@ -231,9 +248,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 /* ─── STAT STRIP ─────────────────────────────────────────── */
 .stat-strip {
   background: var(--charcoal);
-  padding: 28px 0;
-  border-top: 1px solid rgba(255,255,255,0.06);
-  border-bottom: 1px solid rgba(255,255,255,0.06);
+  padding: 50px 0;
 }
 .stat-strip-inner {
   display: flex;
@@ -1673,7 +1688,7 @@ input[type="checkbox"].pill-cb { display: none; }
   .founders-grid { grid-template-columns: 1fr; }
   .solutions-grid { grid-template-columns: repeat(2, 1fr); }
   .stat-strip-inner { flex-wrap: wrap; }
-  .stat-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.08); padding: 20px 40px; width: 50%; }
+  .stat-item { border-right: none; padding: 20px 40px; width: 50%; }
   .popup-img-grid { grid-template-columns: 1fr; }
   .popup-inner { margin: 20px auto; }
   .modal-card { margin: 0 16px; }
