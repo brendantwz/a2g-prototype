@@ -825,6 +825,83 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 /* Art form tiles — clickable indicator */
 .mq-tile { cursor: pointer; transition: opacity 0.2s, transform 0.2s; }
 .mq-tile:hover { opacity: 0.8; transform: translateY(-3px); }
+
+/* ─── STRENGTHS GRID (solution page) ────────────────────────── */
+.strengths-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 48px;
+}
+.strength-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 4px;
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.strength-icon {
+  font-size: 28px;
+  color: var(--red);
+  line-height: 1;
+}
+.strength-card h3 {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.2;
+}
+.strength-card p {
+  font-size: 15px;
+  color: rgba(255,255,255,0.65);
+  line-height: 1.7;
+}
+
+/* ─── PROCESS GRID (solution page) ──────────────────────────── */
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: rgba(255,255,255,0.08);
+  margin-top: 48px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+.process-step {
+  background: var(--charcoal);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.process-num {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--red);
+  letter-spacing: 0.1em;
+}
+.process-step h4 {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--white);
+  line-height: 1.3;
+}
+.process-step p {
+  font-size: 14px;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.65;
+}
+@media (max-width: 1024px) {
+  .strengths-grid { grid-template-columns: 1fr; }
+  .process-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .process-grid { grid-template-columns: 1fr; }
+}
 .founders-photo {
   position: absolute;
   inset: 0;
