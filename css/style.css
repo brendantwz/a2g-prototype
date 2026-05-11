@@ -804,10 +804,27 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 /* Founders panel — full bleed with overlay */
 .founders-panel {
   position: relative;
-  min-height: 1024px;
+  min-height: 560px;
   overflow: hidden;
   width: 100%;
 }
+
+/* Journey prose — replaces interactive timeline */
+.journey-prose {
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.journey-prose p {
+  color: rgba(255,255,255,0.75);
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+/* Art form tiles — clickable indicator */
+.mq-tile { cursor: pointer; transition: opacity 0.2s, transform 0.2s; }
+.mq-tile:hover { opacity: 0.8; transform: translateY(-3px); }
 .founders-photo {
   position: absolute;
   inset: 0;
