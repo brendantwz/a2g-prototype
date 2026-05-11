@@ -1,3 +1,13 @@
+// ─── IMAGE / VIDEO PROTECTION ─────────────────────────────────
+(function () {
+  document.addEventListener('contextmenu', function (e) {
+    if (e.target.tagName === 'IMG' || e.target.tagName === 'VIDEO') e.preventDefault();
+  });
+  document.addEventListener('dragstart', function (e) {
+    if (e.target.tagName === 'IMG') e.preventDefault();
+  });
+})();
+
 // ─── NAV: scroll solidify + hamburger ────────────────────────
 (function () {
   var nav = document.getElementById('mainNav');
