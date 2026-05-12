@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scroll-Driven Steps — ART2GETHER Component</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* ─── TOKENS ────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --red:      #E8251A;
+      --red-h:    #C41E14;
+      --black:    #111111;
+      --charcoal: #1A1A1A;
+      --grey-mid: #6B6B6B;
+      --grey-lt:  #F2F2F2;
+      --white:    #FFFFFF;
+      --font-display: 'Nunito Sans', sans-serif;
+      --font-body:    'Inter', sans-serif;
+      --ease: ease-in-out;
+      --trans: 0.3s ease-in-out;
+      --max-w: 1280px;
+      --nav-h: 80px;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-body);
+      font-size: 16px;
+      color: var(--white);
+      background: var(--charcoal);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: var(--max-w); margin: 0 auto; padding: 0 40px; }
+
+    /* ─── DEMO HEADER ───────────────────────────────────────── */
+    .demo-header {
+      background: var(--black);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .demo-header-label {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--red);
+    }
+    .demo-header-title {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      color: rgba(255,255,255,0.6);
+    }
+    .demo-header-back {
+      font-size: 13px;
+      font-weight: 600;
+      color: rgba(255,255,255,0.35);
+      letter-spacing: 0.05em;
+      transition: color 0.2s;
+    }
+    .demo-header-back:hover { color: var(--white); }
+
+    /* ─── STEPS SECTION ─────────────────────────────────────── */
+    .steps-section {
+      background: var(--charcoal);
+      position: relative;
+    }
+    .steps-inner {
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 40px;
+      align-items: start;
+    }
+
+    /* Sticky sidebar */
+    .steps-sticky {
+      position: sticky;
+      top: var(--nav-h);
+      height: calc(100vh - var(--nav-h));
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 48px 48px 48px 0;
+      border-right: 1px solid rgba(255,255,255,0.08);
+    }
+    .steps-sticky-eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 20px;
+      display: block;
+    }
+    .steps-sticky-title {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 3vw, 44px);
+      font-weight: 800;
+      line-height: 1.1;
+      color: var(--white);
+      margin-bottom: 32px;
+    }
+    .steps-sticky-title em { font-style: normal; color: var(--red); }
+
+    /* Progress track */
+    .steps-progress-track {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      isolation: isolate;
+    }
+    .steps-progress-line {
+      position: absolute;
+      left: 16px; top: 26px; bottom: 26px;
+      width: 2px;
+      background: rgba(255,255,255,0.1);
+      z-index: -1;
+    }
+    .steps-progress-fill {
+      position: absolute;
+      left: 16px; top: 26px;
+      width: 2px;
+      background: var(--red);
+      transition: height 0.15s linear;
+      height: 0%;
+      z-index: -1;
+    }
+    .step-dot-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      position: relative;
+      z-index: 1;
+      padding: 12px 0;
+      cursor: pointer;
+    }
+    .step-dot {
+      width: 32px; height: 32px;
+      border-radius: 50%;
+      border: 2px solid rgba(255,255,255,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 800;
+      color: rgba(255,255,255,0.3);
+      transition: all 0.3s var(--ease);
+      background: var(--charcoal);
+      flex-shrink: 0;
+    }
+    .step-dot-row.active .step-dot {
+      background: var(--red);
+      border-color: var(--red);
+      color: var(--white);
+      box-shadow: 0 0 0 5px rgba(232,37,26,0.2);
+    }
+    .step-dot-row.done .step-dot {
+      background: #2a0d0d;
+      border-color: rgba(232,37,26,0.45);
+      color: var(--red);
+    }
+    .step-dot-label {
+      font-size: 15px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.35);
+      transition: color 0.3s;
+      white-space: nowrap;
+    }
+    .step-dot-row.active .step-dot-label { color: var(--white); }
+    .step-dot-row.done .step-dot-label { color: rgba(255,255,255,0.5); }
+
+    /* Panels */
+    .steps-panels {
+      padding: 80px 0 80px 64px;
+      display: flex;
+      flex-direction: column;
+    }
+    .step-panel {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 80px 0;
+      opacity: 0.25;
+      transition: opacity 0.5s var(--ease);
+    }
+    .step-panel.active { opacity: 1; }
+    .step-panel-number {
+      font-family: var(--font-display);
+      font-size: 120px;
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      color: rgba(232,37,26,0.12);
+      margin-bottom: -24px;
+      user-select: none;
+      position: relative;
+      z-index: 0;
+    }
+    .step-panel-content {
+      position: relative;
+      z-index: 1;
+    }
+    .step-panel-tag {
+      display: inline-block;
+      padding: 4px 12px;
+      background: rgba(232,37,26,0.15);
+      color: var(--red);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      border-radius: 2px;
+    }
+    .step-panel-title {
+      font-family: var(--font-display);
+      font-size: clamp(26px, 3vw, 40px);
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 20px;
+      line-height: 1.15;
+    }
+    .step-panel-body {
+      font-size: 17px;
+      color: rgba(255,255,255,0.65);
+      line-height: 1.75;
+      max-width: 520px;
+      margin-bottom: 32px;
+    }
+    .step-panel-visual {
+      margin-top: 40px;
+      border-radius: 4px;
+      overflow: hidden;
+      max-width: 560px;
+    }
+    .step-panel-visual-placeholder {
+      aspect-ratio: 16/9;
+      background: linear-gradient(135deg, rgba(255,255,255,0.04), rgba(255,255,255,0.08));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px dashed rgba(255,255,255,0.1);
+    }
+    .step-panel-visual-placeholder span {
+      font-size: 12px;
+      color: rgba(255,255,255,0.2);
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .step-detail-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      max-width: 520px;
+    }
+    .step-detail {
+      padding: 20px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 3px;
+    }
+    .step-detail h5 {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--red);
+      margin-bottom: 6px;
+    }
+    .step-detail p {
+      font-size: 13px;
+      color: rgba(255,255,255,0.55);
+      line-height: 1.5;
+    }
+
+    /* ─── RESPONSIVE ────────────────────────────────────────── */
+    @media (max-width: 900px) {
+      .steps-inner { grid-template-columns: 1fr; padding: 0 24px; }
+      .steps-sticky {
+        position: static;
+        height: auto;
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,0.08);
+        padding: 48px 0 32px;
+      }
+      .steps-panels { padding: 40px 0; }
+      .step-panel { min-height: auto; padding: 48px 0; }
+      .step-detail-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .container { padding: 0 20px; }
+      .demo-header { padding: 16px 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══ DEMO HEADER ══════════════════════════════════════════ -->
+<header class="demo-header">
+  <span class="demo-header-label">Component Demo</span>
+  <span class="demo-header-title">Scroll-Driven 7-Step Process</span>
+  <a class="demo-header-back" href="solution.html">← Back to Solution</a>
+</header>
+
+<!-- ═══ SCROLL-DRIVEN STEPS ══════════════════════════════════ -->
+<section class="steps-section" id="steps">
+  <div class="steps-inner">
+
+    <!-- Sticky left: progress tracker -->
+    <div class="steps-sticky">
+      <span class="steps-sticky-eyebrow">The Process</span>
+      <h2 class="steps-sticky-title">The ART2GETHER<br>Method in <em>7 Steps</em></h2>
+
+      <div class="steps-progress-track" id="progressTrack">
+        <div class="steps-progress-line"></div>
+        <div class="steps-progress-fill" id="progressFill"></div>
+
+        <div class="step-dot-row active" data-step="0">
+          <div class="step-dot">01</div>
+          <span class="step-dot-label">Discovery &amp; Brief</span>
+        </div>
+        <div class="step-dot-row" data-step="1">
+          <div class="step-dot">02</div>
+          <span class="step-dot-label">Artist Curation</span>
+        </div>
+        <div class="step-dot-row" data-step="2">
+          <div class="step-dot">03</div>
+          <span class="step-dot-label">Concept Development</span>
+        </div>
+        <div class="step-dot-row" data-step="3">
+          <div class="step-dot">04</div>
+          <span class="step-dot-label">Production</span>
+        </div>
+        <div class="step-dot-row" data-step="4">
+          <div class="step-dot">05</div>
+          <span class="step-dot-label">Installation &amp; Delivery</span>
+        </div>
+        <div class="step-dot-row" data-step="5">
+          <div class="step-dot">06</div>
+          <span class="step-dot-label">Review &amp; Refinement</span>
+        </div>
+        <div class="step-dot-row" data-step="6">
+          <div class="step-dot">07</div>
+          <span class="step-dot-label">Launch &amp; Activation</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: scrollable panels -->
+    <div class="steps-panels" id="stepsPanels">
+
+      <!-- Step 01 -->
+      <div class="step-panel active" data-panel="0">
+        <div class="step-panel-number">01</div>
+        <div class="step-panel-content">
+          <span class="step-panel-tag">Intake</span>
+          <h3 class="step-panel-title">Discovery &amp; Brief</h3>
+          <p class="step-panel-body">We immerse in your brand world — understanding your objectives, audience, and the commercial outcome you need art to drive. No templates. Every brief is treated as singular.</p>
+          <div class="step-detail-grid">
+            <div class="step-detail">
+              <h5>Brand Immersion</h5>
+              <p>Deep-dive into brand DNA, existing assets, target audience, and campaign objectives.</p>
+            </div>
+            <div class="step-detail">
+              <h5>Commercial Clarity</h5>
+              <p>We define what success looks like before a single artist is contacted.</p>
+            </div>
+          </div>
+          <div class="step-panel-visual">
+            <div class="step-panel-visual-placeholder">
+              <span>Brief Workshop Visual</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 02 -->
+      <div class="step-panel" data-panel="1">
+        <div class="step-panel-number">02</div>
+        <div class="step-panel-content">
+          <span class="step-panel-tag">Matching</span>
+          <h3 class="step-panel-title">Artist Curation</h3>
+          <p class="step-panel-body">We match your brief to the right artist from our 100+ network — by temperament, cultural fit, and commercial track record. Not just style. The right energy for your specific brand moment.</p>
+          <div class="step-detail-grid">
+            <div class="step-detail">
+              <h5>100+ Network</h5>
+              <p>Artists across illustration, graffiti, sculpture, interactive, IP, and more.</p>
+            </div>
+            <div class="step-detail">
+              <h5>Commercial Fit</h5>
+              <p>We match on brand compatibility and delivery capability — not just aesthetics.</p>
+            </div>
+          </div>
+          <div class="step-panel-visual">
+            <div class="step-panel-visual-placeholder">
+              <span>Artist Selection Visual</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 03 -->
+      <div class="step-panel" data-panel="2">
+        <div class="step-panel-number">03</div>
+        <div class="step-panel-content">
+          <span class="step-panel-tag">Creativity</span>
+          <h3 class="step-panel-title">Concept Development</h3>
+          <p class="step-panel-body">Artist and brand co-create the concept direction. We translate brand language into artist language — and back again. Bridging the gap so nothing is lost in creative translation.</p>
+          <div class="step-detail-grid">
+            <div class="step-detail">
+              <h5>Co-Creation</h5>
+              <p>Structured workshops pairing brand thinking with artistic instinct.</p>
+            </div>
+            <div class="step-detail">
+              <h5>Direction Rounds</h5>
+              <p>Concept sketches, mood boards, and directional sign-offs before production begins.</p>
+            </div>
+          </div>
+          <div class="step-panel-visual">
+            <div class="step-panel-visual-placeholder">
+              <span>Concept Mood Board Visual</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 04 -->
+      <div class="step-panel" data-panel="3">
+        <div class="step-panel-number">04</div>
+        <div class="step-panel-content">
+          <span class="step-panel-tag">Execution</span>
+          <h3 class="step-panel-title">Production</h3>
+          <p class="step-panel-body">We manage the full production pipeline — suppliers, timelines, quality control, and brand compliance at every stage. You have one contact. We handle the rest.</p>
+          <div class="step-detail-grid">
+            <div class="step-detail">
+              <h5>End-to-End PM</h5>
+              <p>Single point of accountability across artists, fabricators, and suppliers.</p>
+            </div>
+            <div class="step-detail">
+              <h5>Quality Gates</h5>
+              <p>Defined checkpoints ensure brand compliance before each production milestone.</p>
+            </div>
+          </div>
+          <div class="step-panel-visual">
+            <div class="step-panel-visual-placeholder">
+              <span>Production Process Visual</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 05 -->
+      <div class="step-panel" data-panel="4">
+        <div class="step-panel-number">05</div>
+        <div class="step-panel-content">
+          <span class="step-panel-tag">Delivery</span>
+          <h3 class="step-panel-title">Installation &amp; Delivery</h3>
+          <p class="step-panel-body">Physical delivery, installation, or digital handover — managed end-to-end so nothing is lost between production and launch. What was conceived is what gets installed.</p>
+          <div class="step-detail-grid">
+            <div class="step-detail">
+              <h5>On-Site Management</h5>
+              <p>We oversee physical installations — logistics, rigging, and site compliance.</p>
+            </div>
+            <div class="step-detail">
+              <h5>Digital Handover</h5>
+              <p>Full asset packs, usage rights documentation, and archive-ready files.</p>
+            </div>
+          </div>
+          <div class="step-panel-visual">
+            <div class="step-panel-visual-placeholder">
+              <span>Installation Visual</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 06 -->
+      <div class="step-panel" data-panel="5">
+        <div class="step-panel-number">06</div>
+        <div class="step-panel-content">
+          <span class="step-panel-tag">Iteration</span>
+          <h3 class="step-panel-title">Review &amp; Refinement</h3>
+          <p class="step-panel-body">Structured feedback rounds with brand and artist. Nothing ships that doesn't meet the commercial and creative brief. We manage the tension between brand direction and artistic integrity so you don't have to.</p>
+          <div class="step-detail-grid">
+            <div class="step-detail">
+              <h5>Structured Rounds</h5>
+              <p>Defined review cycles with clear revision scope — no scope creep.</p>
+            </div>
+            <div class="step-detail">
+              <h5>Brand Compliance</h5>
+              <p>Final sign-off aligns with both the creative vision and the commercial brief.</p>
+            </div>
+          </div>
+          <div class="step-panel-visual">
+            <div class="step-panel-visual-placeholder">
+              <span>Review Session Visual</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 07 -->
+      <div class="step-panel" data-panel="6">
+        <div class="step-panel-number">07</div>
+        <div class="step-panel-content">
+          <span class="step-panel-tag">Go Live</span>
+          <h3 class="step-panel-title">Launch &amp; Activation</h3>
+          <p class="step-panel-body">We support the go-to-market moment — launch planning, media asset preparation, and documentation for brand archives. The work earns its place in culture, not just a campaign.</p>
+          <div class="step-detail-grid">
+            <div class="step-detail">
+              <h5>Launch Planning</h5>
+              <p>Rollout sequencing, press materials, and social campaign asset preparation.</p>
+            </div>
+            <div class="step-detail">
+              <h5>Brand Archive</h5>
+              <p>Full documentation, high-res imagery, and project case study materials.</p>
+            </div>
+          </div>
+          <div class="step-panel-visual">
+            <div class="step-panel-visual-placeholder">
+              <span>Launch Activation Visual</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /.steps-panels -->
+  </div><!-- /.steps-inner -->
+</section>
+
+<script>
+(function () {
+  var panels = document.querySelectorAll('.step-panel');
+  var dotRows = document.querySelectorAll('.step-dot-row');
+  var progressFill = document.getElementById('progressFill');
+
+  if (!panels.length) return;
+
+  var currentActive = 0;
+
+  function setActive(index) {
+    if (index === currentActive) return;
+    currentActive = index;
+
+    panels.forEach(function (p, i) {
+      p.classList.toggle('active', i === index);
+    });
+    dotRows.forEach(function (d, i) {
+      d.classList.toggle('active', i === index);
+      d.classList.toggle('done', i < index);
+    });
+
+    if (progressFill && panels.length > 1) {
+      var pct = (index / (panels.length - 1)) * 100;
+      progressFill.style.height = pct + '%';
+    }
+  }
+
+  // Scroll: find which panel's center is closest to viewport center
+  function onScroll() {
+    var viewportCenter = window.innerHeight / 2;
+    var closest = 0;
+    var closestDist = Infinity;
+
+    panels.forEach(function (panel, i) {
+      var rect = panel.getBoundingClientRect();
+      var panelCenter = rect.top + rect.height / 2;
+      var dist = Math.abs(panelCenter - viewportCenter);
+      if (dist < closestDist) {
+        closestDist = dist;
+        closest = i;
+      }
+    });
+
+    setActive(closest);
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll(); // run once on load
+
+  // Click dot → scroll panel into view
+  dotRows.forEach(function (row, i) {
+    row.addEventListener('click', function () {
+      panels[i].scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  });
+})();
+</script>
+</body>
+</html>
