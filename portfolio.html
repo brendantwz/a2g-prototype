@@ -56,8 +56,8 @@
 </head>
 <body>
 
-<!-- ═══ PORTFOLIO POPUP (D11) ════════════════════════════════ -->
-<div class="popup-overlay" id="d11Popup">
+<!-- ═══ PORTFOLIO POPUP (shared) ════════════════════════════ -->
+<div class="popup-overlay" id="portfolioPopup" role="dialog" aria-modal="true">
   <div class="popup-inner">
     <button class="popup-close" id="popupClose">
       <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
@@ -65,82 +65,36 @@
     </button>
 
     <div class="popup-header">
-      <p class="popup-category">Brands · Packaging · Key Visual · BTS</p>
-      <h1>Club D11 × Chan13<br>Remy Martin Limited Edition</h1>
-      <p>A brand-art crossover between Remy Martin and rising Chinese artist Chan13. ART2GETHER curated the collaboration, managed concept development, packaging design, key visual production, and full launch activation — from brief to market.</p>
+      <p class="popup-category" id="popup-category"></p>
+      <h1 id="popup-title"></h1>
+      <p id="popup-desc"></p>
     </div>
 
-    <div class="popup-tabs">
-      <button class="popup-tab active" data-tab="packaging">Packaging Design</button>
-      <button class="popup-tab" data-tab="kv">Key Visual (KV)</button>
-      <button class="popup-tab" data-tab="bts">BTS Video</button>
-      <button class="popup-tab" data-tab="product">Product Video</button>
+    <div class="popup-tabs" id="popup-tabs"></div>
+    <div id="popup-sections"></div>
+
+    <div id="popup-coming-soon" style="display:none;padding:80px 0;text-align:center;">
+      <p style="font-size:13px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.25);margin-bottom:16px;">Case Study</p>
+      <p style="font-size:24px;font-weight:700;color:rgba(255,255,255,0.4);">Coming Soon</p>
+      <p style="font-size:15px;color:rgba(255,255,255,0.25);margin-top:12px;max-width:320px;margin-left:auto;margin-right:auto;">We're preparing the full case study for this project. Check back soon.</p>
     </div>
 
-    <!-- Packaging Design -->
-    <div class="popup-section active" id="tab-packaging">
-      <div class="popup-img-grid">
-        <img class="popup-img-full" src="assets/product-pack-35cl.jpg" alt="CLUB 35CL Packaging">
-        <img class="popup-img-full" src="assets/product-packbottle-35cl.jpg" alt="CLUB 35CL Pack + Bottle">
-      </div>
-      <p class="popup-caption">Limited edition packaging for Remy Martin CLUB 35CL — artwork by Chan13. The design integrates Chinese New Year symbolism through Chan13's signature line style.</p>
-      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px;">
-        <img class="popup-img-full" src="assets/product-insitu-35cl.jpg" alt="Product in-situ 35CL">
-        <img class="popup-img-full" src="assets/product-insitu-50cl.jpg" alt="Product in-situ 50CL">
-      </div>
-      <p class="popup-caption">In-situ product photography — both 35CL and 50CL variants.</p>
-    </div>
-
-    <!-- KV -->
-    <div class="popup-section" id="tab-kv">
-      <img class="popup-img-full" src="assets/kv-35cl.png" alt="CLUB 35CL Key Visual" style="width:100%;margin-bottom:8px;">
-      <img class="popup-img-full" src="assets/kv-50cl.png" alt="CLUB 50CL Key Visual" style="width:100%;margin-top:8px;">
-      <p class="popup-caption">Campaign key visuals for both variants — designed for digital, OOH, and print placement across China.</p>
-      <div style="margin-top:32px;">
-        <img class="popup-img-full" src="assets/artist-artwork.jpg" alt="Artist Chan13 with artwork" style="width:100%;max-width:640px;">
-        <p class="popup-caption">Artist Chan13 with original artwork commissioned for the collaboration.</p>
-      </div>
-    </div>
-
-    <!-- BTS Video -->
-    <div class="popup-section" id="tab-bts">
-      <video class="popup-video" controls muted playsinline poster="assets/artist-35cl.jpg">
-        <source src="assets/bts-video.mp4" type="video/mp4">
-        Your browser does not support video playback.
-      </video>
-      <p class="popup-caption">Behind-the-scenes footage of Chan13's creative process and the brand collaboration shoot.</p>
-      <div style="margin-top:32px;">
-        <img src="assets/artist-35cl.jpg" alt="Artist with product" style="width:100%;max-width:640px;">
-        <p class="popup-caption">Chan13 with the finished CLUB 35CL limited edition.</p>
-      </div>
-    </div>
-
-    <!-- Product Video -->
-    <div class="popup-section" id="tab-product">
-      <video class="popup-video" controls muted playsinline>
-        <source src="assets/product-video-35cl.mp4" type="video/mp4">
-        Your browser does not support video playback.
-      </video>
-      <p class="popup-caption">16:9 product launch video for Remy Martin CLUB 35CL × Chan13. Produced and delivered by ART2GETHER for digital campaign use.</p>
-    </div>
-
-    <!-- Project details strip -->
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,0.06);margin-top:64px;">
+    <div id="popup-details" style="display:none;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,0.06);margin-top:64px;">
       <div style="background:#1a1a1a;padding:28px 24px;">
         <p style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:8px;">Client</p>
-        <p style="font-size:16px;font-weight:600;color:var(--white);">Rémy Martin</p>
+        <p id="popup-client" style="font-size:16px;font-weight:600;color:var(--white);"></p>
       </div>
       <div style="background:#1a1a1a;padding:28px 24px;">
         <p style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:8px;">Artist</p>
-        <p style="font-size:16px;font-weight:600;color:var(--white);">Chan13</p>
+        <p id="popup-artist" style="font-size:16px;font-weight:600;color:var(--white);"></p>
       </div>
       <div style="background:#1a1a1a;padding:28px 24px;">
         <p style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:8px;">Year</p>
-        <p style="font-size:16px;font-weight:600;color:var(--white);">2025</p>
+        <p id="popup-year" style="font-size:16px;font-weight:600;color:var(--white);"></p>
       </div>
       <div style="background:#1a1a1a;padding:28px 24px;">
         <p style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:8px;">Scope</p>
-        <p style="font-size:16px;font-weight:600;color:var(--white);">End-to-end</p>
+        <p id="popup-scope" style="font-size:16px;font-weight:600;color:var(--white);"></p>
       </div>
     </div>
 
@@ -214,7 +168,17 @@
       <!-- ── PAGE 1 (1–12) ── -->
 
       <!-- 1 · brands · REAL card -->
-      <div class="portfolio-card page-card" data-page="1" data-category="brands" id="d11" onclick="openPopup()">
+      <div class="portfolio-card page-card" data-page="1" data-category="brands"
+           id="d11"
+           data-id="d11"
+           data-title="Club D11 × Chan13&#10;Remy Martin Limited Edition"
+           data-category-label="Brands · Packaging · Key Visual · BTS"
+           data-desc="A brand-art crossover between Remy Martin and rising Chinese artist Chan13. ART2GETHER curated the collaboration, managed concept development, packaging design, key visual production, and full launch activation — from brief to market."
+           data-client="Rémy Martin"
+           data-artist="Chan13"
+           data-year="2025"
+           data-scope="End-to-end"
+           data-has-content="true">
         <img class="portfolio-card-img" src="assets/kv-35cl.png" alt="Club D11 x Chan13 — Remy Martin">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -225,7 +189,9 @@
       </div>
 
       <!-- 2 · brands -->
-      <div class="portfolio-card page-card" data-page="1" data-category="brands">
+      <div class="portfolio-card page-card" data-page="1" data-category="brands"
+           data-id="card-02" data-title="Johnnie Walker × [Artist]&#10;Limited Edition"
+           data-category-label="Brands" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -236,7 +202,9 @@
       </div>
 
       <!-- 3 · commercial-spaces -->
-      <div class="portfolio-card page-card" data-page="1" data-category="commercial-spaces">
+      <div class="portfolio-card page-card" data-page="1" data-category="commercial-spaces"
+           data-id="card-03" data-title="Starbucks Flagship&#10;Shanghai Mural"
+           data-category-label="Commercial Spaces" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -247,7 +215,9 @@
       </div>
 
       <!-- 4 · hotel -->
-      <div class="portfolio-card page-card" data-page="1" data-category="hotel">
+      <div class="portfolio-card page-card" data-page="1" data-category="hotel"
+           data-id="card-04" data-title="Regalia Group&#10;Art Installation"
+           data-category-label="Hotel" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -258,7 +228,9 @@
       </div>
 
       <!-- 5 · art-curation -->
-      <div class="portfolio-card page-card" data-page="1" data-category="art-curation">
+      <div class="portfolio-card page-card" data-page="1" data-category="art-curation"
+           data-id="card-05" data-title="Tiffany &amp; Co.&#10;Group Exhibition"
+           data-category-label="Art Curation" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -269,7 +241,9 @@
       </div>
 
       <!-- 6 · public -->
-      <div class="portfolio-card page-card" data-page="1" data-category="public">
+      <div class="portfolio-card page-card" data-page="1" data-category="public"
+           data-id="card-06" data-title="Nike Shanghai&#10;Street Mural"
+           data-category-label="Public" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -280,7 +254,9 @@
       </div>
 
       <!-- 7 · brands -->
-      <div class="portfolio-card page-card" data-page="1" data-category="brands">
+      <div class="portfolio-card page-card" data-page="1" data-category="brands"
+           data-id="card-07" data-title="Luxury Brand&#10;Packaging Series"
+           data-category-label="Brands" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -291,7 +267,9 @@
       </div>
 
       <!-- 8 · art -->
-      <div class="portfolio-card page-card" data-page="1" data-category="art">
+      <div class="portfolio-card page-card" data-page="1" data-category="art"
+           data-id="card-08" data-title="Mixed-Media&#10;Installation Series"
+           data-category-label="Art" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -302,7 +280,9 @@
       </div>
 
       <!-- 9 · commercial-spaces -->
-      <div class="portfolio-card page-card" data-page="1" data-category="commercial-spaces">
+      <div class="portfolio-card page-card" data-page="1" data-category="commercial-spaces"
+           data-id="card-09" data-title="Retail Brand&#10;Space Curation"
+           data-category-label="Commercial Spaces" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -313,7 +293,9 @@
       </div>
 
       <!-- 10 · hotel -->
-      <div class="portfolio-card page-card" data-page="1" data-category="hotel">
+      <div class="portfolio-card page-card" data-page="1" data-category="hotel"
+           data-id="card-10" data-title="Boutique Hotel&#10;Lobby Art Direction"
+           data-category-label="Hotel" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -324,7 +306,9 @@
       </div>
 
       <!-- 11 · public -->
-      <div class="portfolio-card page-card" data-page="1" data-category="public">
+      <div class="portfolio-card page-card" data-page="1" data-category="public"
+           data-id="card-11" data-title="City Art Project&#10;Beijing District"
+           data-category-label="Public" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -335,7 +319,9 @@
       </div>
 
       <!-- 12 · art-curation -->
-      <div class="portfolio-card page-card" data-page="1" data-category="art-curation">
+      <div class="portfolio-card page-card" data-page="1" data-category="art-curation"
+           data-id="card-12" data-title="Brand × Artist&#10;Pop-up Exhibition"
+           data-category-label="Art Curation" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -348,7 +334,9 @@
       <!-- ── PAGE 2 (13–24) ── -->
 
       <!-- 13 · brands -->
-      <div class="portfolio-card page-card" data-page="2" data-category="brands">
+      <div class="portfolio-card page-card" data-page="2" data-category="brands"
+           data-id="card-13" data-title="LVMH × Emerging Artist&#10;Collab Series"
+           data-category-label="Brands" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -359,7 +347,9 @@
       </div>
 
       <!-- 14 · art-curation -->
-      <div class="portfolio-card page-card" data-page="2" data-category="art-curation">
+      <div class="portfolio-card page-card" data-page="2" data-category="art-curation"
+           data-id="card-14" data-title="Contemporary Art Fair&#10;Shanghai Edition"
+           data-category-label="Art Curation" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -370,7 +360,9 @@
       </div>
 
       <!-- 15 · public -->
-      <div class="portfolio-card page-card" data-page="2" data-category="public">
+      <div class="portfolio-card page-card" data-page="2" data-category="public"
+           data-id="card-15" data-title="Airport Terminal&#10;Public Art Commission"
+           data-category-label="Public" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -381,7 +373,9 @@
       </div>
 
       <!-- 16 · hotel -->
-      <div class="portfolio-card page-card" data-page="2" data-category="hotel">
+      <div class="portfolio-card page-card" data-page="2" data-category="hotel"
+           data-id="card-16" data-title="Luxury Residential&#10;Art Programme"
+           data-category-label="Hotel" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -392,7 +386,9 @@
       </div>
 
       <!-- 17 · commercial-spaces -->
-      <div class="portfolio-card page-card" data-page="2" data-category="commercial-spaces">
+      <div class="portfolio-card page-card" data-page="2" data-category="commercial-spaces"
+           data-id="card-17" data-title="Café Brand&#10;Space Refresh"
+           data-category-label="Commercial Spaces" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -403,7 +399,9 @@
       </div>
 
       <!-- 18 · art -->
-      <div class="portfolio-card page-card" data-page="2" data-category="art">
+      <div class="portfolio-card page-card" data-page="2" data-category="art"
+           data-id="card-18" data-title="Sculpture Garden&#10;Installation Series"
+           data-category-label="Art" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -414,7 +412,9 @@
       </div>
 
       <!-- 19 · brands -->
-      <div class="portfolio-card page-card" data-page="2" data-category="brands">
+      <div class="portfolio-card page-card" data-page="2" data-category="brands"
+           data-id="card-19" data-title="Tech Brand&#10;× Street Artist"
+           data-category-label="Brands" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -425,7 +425,9 @@
       </div>
 
       <!-- 20 · art-curation -->
-      <div class="portfolio-card page-card" data-page="2" data-category="art-curation">
+      <div class="portfolio-card page-card" data-page="2" data-category="art-curation"
+           data-id="card-20" data-title="Museum Corporate&#10;Collection Curation"
+           data-category-label="Art Curation" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -436,7 +438,9 @@
       </div>
 
       <!-- 21 · public -->
-      <div class="portfolio-card page-card" data-page="2" data-category="public">
+      <div class="portfolio-card page-card" data-page="2" data-category="public"
+           data-id="card-21" data-title="Urban Mural&#10;Initiative Beijing"
+           data-category-label="Public" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -447,7 +451,9 @@
       </div>
 
       <!-- 22 · hotel -->
-      <div class="portfolio-card page-card" data-page="2" data-category="hotel">
+      <div class="portfolio-card page-card" data-page="2" data-category="hotel"
+           data-id="card-22" data-title="Heritage Hotel&#10;Art Direction"
+           data-category-label="Hotel" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -458,7 +464,9 @@
       </div>
 
       <!-- 23 · commercial-spaces -->
-      <div class="portfolio-card page-card" data-page="2" data-category="commercial-spaces">
+      <div class="portfolio-card page-card" data-page="2" data-category="commercial-spaces"
+           data-id="card-23" data-title="Flagship Experience&#10;Design"
+           data-category-label="Commercial Spaces" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -469,7 +477,9 @@
       </div>
 
       <!-- 24 · art -->
-      <div class="portfolio-card page-card" data-page="2" data-category="art">
+      <div class="portfolio-card page-card" data-page="2" data-category="art"
+           data-id="card-24" data-title="Limited Print&#10;Edition Series"
+           data-category-label="Art" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -482,7 +492,9 @@
       <!-- ── PAGE 3 (25–30) ── -->
 
       <!-- 25 · brands -->
-      <div class="portfolio-card page-card" data-page="3" data-category="brands">
+      <div class="portfolio-card page-card" data-page="3" data-category="brands"
+           data-id="card-25" data-title="Premium Spirit Brand&#10;Artist Collab"
+           data-category-label="Brands" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -493,7 +505,9 @@
       </div>
 
       <!-- 26 · public -->
-      <div class="portfolio-card page-card" data-page="3" data-category="public">
+      <div class="portfolio-card page-card" data-page="3" data-category="public"
+           data-id="card-26" data-title="City Landmark&#10;Mural Project"
+           data-category-label="Public" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -504,7 +518,9 @@
       </div>
 
       <!-- 27 · hotel -->
-      <div class="portfolio-card page-card" data-page="3" data-category="hotel">
+      <div class="portfolio-card page-card" data-page="3" data-category="hotel"
+           data-id="card-27" data-title="Hospitality&#10;Art Programme"
+           data-category-label="Hotel" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -515,7 +531,9 @@
       </div>
 
       <!-- 28 · commercial-spaces -->
-      <div class="portfolio-card page-card" data-page="3" data-category="commercial-spaces">
+      <div class="portfolio-card page-card" data-page="3" data-category="commercial-spaces"
+           data-id="card-28" data-title="Concept Store&#10;Curation"
+           data-category-label="Commercial Spaces" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -526,7 +544,9 @@
       </div>
 
       <!-- 29 · art-curation -->
-      <div class="portfolio-card page-card" data-page="3" data-category="art-curation">
+      <div class="portfolio-card page-card" data-page="3" data-category="art-curation"
+           data-id="card-29" data-title="Group Exhibition&#10;Curation Series"
+           data-category-label="Art Curation" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -537,7 +557,9 @@
       </div>
 
       <!-- 30 · art -->
-      <div class="portfolio-card page-card" data-page="3" data-category="art">
+      <div class="portfolio-card page-card" data-page="3" data-category="art"
+           data-id="card-30" data-title="Sculptural Space&#10;Installation"
+           data-category-label="Art" data-has-content="false">
         <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
@@ -611,13 +633,117 @@
 
 <script src="js/main.js"></script>
 <script>
-  // ── Popup ──
-  function openPopup() {
-    document.getElementById('d11Popup').classList.add('open');
-    document.body.style.overflow = 'hidden';
-  }
+  // ── Card data for real cards (tabs + media content) ──────────
+  var CARD_DATA = {
+    d11: {
+      tabs: [
+        { key: 'packaging', label: 'Packaging Design' },
+        { key: 'kv',        label: 'Key Visual (KV)'  },
+        { key: 'bts',       label: 'BTS Video'        },
+        { key: 'product',   label: 'Product Video'    }
+      ],
+      sections: {
+        packaging: '<div class="popup-img-grid"><img class="popup-img-full" src="assets/product-pack-35cl.jpg" alt="CLUB 35CL Packaging"><img class="popup-img-full" src="assets/product-packbottle-35cl.jpg" alt="CLUB 35CL Pack + Bottle"></div><p class="popup-caption">Limited edition packaging for Remy Martin CLUB 35CL — artwork by Chan13. The design integrates Chinese New Year symbolism through Chan13\'s signature line style.</p><div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px;"><img class="popup-img-full" src="assets/product-insitu-35cl.jpg" alt="Product in-situ 35CL"><img class="popup-img-full" src="assets/product-insitu-50cl.jpg" alt="Product in-situ 50CL"></div><p class="popup-caption">In-situ product photography — both 35CL and 50CL variants.</p>',
+        kv: '<img class="popup-img-full" src="assets/kv-35cl.png" alt="CLUB 35CL Key Visual" style="width:100%;margin-bottom:8px;"><img class="popup-img-full" src="assets/kv-50cl.png" alt="CLUB 50CL Key Visual" style="width:100%;margin-top:8px;"><p class="popup-caption">Campaign key visuals for both variants — designed for digital, OOH, and print placement across China.</p><div style="margin-top:32px;"><img class="popup-img-full" src="assets/artist-artwork.jpg" alt="Artist Chan13 with artwork" style="width:100%;max-width:640px;"><p class="popup-caption">Artist Chan13 with original artwork commissioned for the collaboration.</p></div>',
+        bts: '<video class="popup-video" controls muted playsinline poster="assets/artist-35cl.jpg"><source src="assets/bts-video.mp4" type="video/mp4">Your browser does not support video playback.</video><p class="popup-caption">Behind-the-scenes footage of Chan13\'s creative process and the brand collaboration shoot.</p><div style="margin-top:32px;"><img src="assets/artist-35cl.jpg" alt="Artist with product" style="width:100%;max-width:640px;"><p class="popup-caption">Chan13 with the finished CLUB 35CL limited edition.</p></div>',
+        product: '<video class="popup-video" controls muted playsinline><source src="assets/product-video-35cl.mp4" type="video/mp4">Your browser does not support video playback.</video><p class="popup-caption">16:9 product launch video for Remy Martin CLUB 35CL × Chan13. Produced and delivered by ART2GETHER for digital campaign use.</p>'
+      }
+    }
+    // Future real cards: 'card-id': { tabs: [...], sections: {...} }
+  };
 
-  // ── Portfolio: pagination + filter + counter ──
+  // ── Portfolio Popup ───────────────────────────────────────────
+  (function () {
+    var overlay      = document.getElementById('portfolioPopup');
+    var closeBtn     = document.getElementById('popupClose');
+    if (!overlay) return;
+
+    var elCategory   = document.getElementById('popup-category');
+    var elTitle      = document.getElementById('popup-title');
+    var elDesc       = document.getElementById('popup-desc');
+    var elTabs       = document.getElementById('popup-tabs');
+    var elSections   = document.getElementById('popup-sections');
+    var elComingSoon = document.getElementById('popup-coming-soon');
+    var elDetails    = document.getElementById('popup-details');
+    var elClient     = document.getElementById('popup-client');
+    var elArtist     = document.getElementById('popup-artist');
+    var elYear       = document.getElementById('popup-year');
+    var elScope      = document.getElementById('popup-scope');
+
+    function openModal(cardEl) {
+      elCategory.textContent = cardEl.dataset.categoryLabel || '';
+      elTitle.innerHTML      = (cardEl.dataset.title || '').replace(/\n/g, '<br>');
+      elDesc.textContent     = cardEl.dataset.desc || '';
+
+      var hasContent = cardEl.dataset.hasContent === 'true';
+      var id         = cardEl.dataset.id || '';
+
+      elClient.textContent = cardEl.dataset.client || '—';
+      elArtist.textContent = cardEl.dataset.artist || '—';
+      elYear.textContent   = cardEl.dataset.year   || '—';
+      elScope.textContent  = cardEl.dataset.scope  || '—';
+      elDetails.style.display = (cardEl.dataset.client || cardEl.dataset.year) ? 'grid' : 'none';
+
+      if (hasContent && CARD_DATA[id]) {
+        var cardDef = CARD_DATA[id];
+        elTabs.style.display       = '';
+        elSections.style.display   = '';
+        elComingSoon.style.display = 'none';
+
+        elTabs.innerHTML = cardDef.tabs.map(function (t, i) {
+          return '<button class="popup-tab' + (i === 0 ? ' active' : '') + '" data-tab="' + t.key + '">' + t.label + '</button>';
+        }).join('');
+
+        elSections.innerHTML = cardDef.tabs.map(function (t, i) {
+          return '<div class="popup-section' + (i === 0 ? ' active' : '') + '" id="tab-' + t.key + '">' + (cardDef.sections[t.key] || '') + '</div>';
+        }).join('');
+
+        var tabBtns     = elTabs.querySelectorAll('.popup-tab');
+        var sectionDivs = elSections.querySelectorAll('.popup-section');
+        tabBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            tabBtns.forEach(function (b) { b.classList.remove('active'); });
+            sectionDivs.forEach(function (s) { s.classList.remove('active'); });
+            btn.classList.add('active');
+            var target = document.getElementById('tab-' + btn.dataset.tab);
+            if (target) target.classList.add('active');
+          });
+        });
+      } else {
+        elTabs.style.display       = 'none';
+        elSections.style.display   = 'none';
+        elComingSoon.style.display = '';
+      }
+
+      overlay.classList.add('open');
+      overlay.scrollTop = 0;
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      overlay.classList.remove('open');
+      document.body.style.overflow = '';
+      overlay.querySelectorAll('video').forEach(function (v) { v.pause(); });
+    }
+
+    document.querySelectorAll('.portfolio-card').forEach(function (card) {
+      card.addEventListener('click', function () { openModal(card); });
+    });
+
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && overlay.classList.contains('open')) closeModal();
+    });
+
+    // Deep link: portfolio.html#d11 opens that card's popup
+    if (window.location.hash) {
+      var hashEl = document.getElementById(window.location.hash.slice(1));
+      if (hashEl && hashEl.classList.contains('portfolio-card')) openModal(hashEl);
+    }
+  })();
+
+  // ── Portfolio: pagination + filter + counter ──────────────────
   (function() {
     var TOTAL = 30;
     var currentPage = 1;

@@ -10,6 +10,13 @@
     .section-charcoal { background: #ffffff; color: var(--black); }
     .section-dark { background: #f5f5f5; color: var(--black); }
     .services-grid { background: rgba(0,0,0,0.06); }
+    /* News modal: override 2-line clamp from shared .modal-body p rule */
+    #news-modal .modal-body p:last-of-type {
+      display: block;
+      overflow: visible;
+      -webkit-line-clamp: unset;
+    }
+    .news-card { cursor: pointer; }
   </style>
 </head>
 <body>
@@ -27,6 +34,19 @@
         <a href="portfolio.html#d11" class="btn btn-red">View Full Project</a>
         <button class="btn btn-outline" id="modalCloseBtnSecondary" style="border-color:#ddd;color:#666;">Close</button>
       </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ NEWS MODAL ═══════════════════════════════════════════ -->
+<div class="modal-overlay" id="news-modal" role="dialog" aria-modal="true" aria-label="News Article">
+  <button class="modal-close-x" id="news-modal-close" aria-label="Close">&#x2715;</button>
+  <div class="modal-card" style="max-width:520px;">
+    <div class="modal-body" style="padding:40px;">
+      <p class="modal-eyebrow" id="news-modal-tag"></p>
+      <p id="news-modal-date" style="font-size:13px;color:#999;margin-bottom:12px;"></p>
+      <h2 id="news-modal-title" style="font-size:22px;line-height:1.3;margin-bottom:16px;"></h2>
+      <p id="news-modal-body"></p>
     </div>
   </div>
 </div>
@@ -288,7 +308,11 @@
       <h2 class="t-h1">News &amp; Events</h2>
     </div>
     <div class="news-grid">
-      <div class="news-card">
+      <div class="news-card"
+           data-news-tag="Exhibition"
+           data-news-date="March 2025"
+           data-news-title="ART2GETHER at Shanghai Design Week 2025"
+           data-news-body="ART2GETHER presents its latest curation programme at Shanghai Design Week — showcasing brand-art crossover works from 8 emerging artists across illustration, graffiti, and IP. The programme featured a curated group show and a series of brand × artist pairing workshops, drawing over 2,000 visitors across four days. This edition marks ART2GETHER's third consecutive year at the event, cementing its position as a leading bridge between commercial brands and China's emerging art scene.">
         <div class="news-card-img">
           <span>Exhibition Photo</span>
         </div>
@@ -298,7 +322,11 @@
           <p>ART2GETHER presents its latest curation programme at Shanghai Design Week — showcasing brand-art crossover works from 8 emerging artists.</p>
         </div>
       </div>
-      <div class="news-card">
+      <div class="news-card"
+           data-news-tag="Launch"
+           data-news-date="February 2025"
+           data-news-title="New Launch: Remy Martin × Club D11 Limited Edition"
+           data-news-body="A collaboration between artist Chan13 and Remy Martin — featuring exclusive packaging design and key visual campaign now in market. ART2GETHER managed the full project from artist brief to production handoff: concept development, packaging artwork, campaign key visuals, BTS documentation, and product launch video. The limited edition CLUB 35CL and 50CL bottles are now available across select venues in Shanghai and Beijing, with digital campaign assets running across Remy Martin's Chinese social channels.">
         <div class="news-card-img">
           <span>Product Launch Photo</span>
         </div>
@@ -308,7 +336,11 @@
           <p>A collaboration between artist Chan13 and Remy Martin — featuring exclusive packaging design and key visual campaign now in market.</p>
         </div>
       </div>
-      <div class="news-card">
+      <div class="news-card"
+           data-news-tag="Exhibition"
+           data-news-date="January 2025"
+           data-news-title="Offline Exhibition: Art as Commerce, Beijing"
+           data-news-body="An intimate group exhibition exploring the commercial potential of fine art — featuring works from 12 artists in ART2GETHER's curated network. Held at a converted warehouse space in Beijing's 798 Art District, the exhibition ran for two weeks and attracted brand partners, collectors, and press from across the industry. Each artist presented a body of work alongside a documented commercial project, demonstrating the full spectrum from fine art practice to brand application. A catalogue was produced in partnership with the exhibition's three sponsoring brands.">
         <div class="news-card-img">
           <span>Exhibition Photo</span>
         </div>
@@ -396,5 +428,46 @@
 </footer>
 
 <script src="js/main.js"></script>
+<script>
+  // ── News Modal ────────────────────────────────────────────────
+  (function () {
+    var overlay  = document.getElementById('news-modal');
+    var closeBtn = document.getElementById('news-modal-close');
+    if (!overlay) return;
+
+    var elTag   = document.getElementById('news-modal-tag');
+    var elDate  = document.getElementById('news-modal-date');
+    var elTitle = document.getElementById('news-modal-title');
+    var elBody  = document.getElementById('news-modal-body');
+
+    function openNewsModal(cardEl) {
+      elTag.textContent   = cardEl.dataset.newsTag   || '';
+      elDate.textContent  = cardEl.dataset.newsDate  || '';
+      elTitle.textContent = cardEl.dataset.newsTitle || '';
+      elBody.textContent  = cardEl.dataset.newsBody  || '';
+      overlay.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeNewsModal() {
+      overlay.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('.news-card').forEach(function (card) {
+      card.addEventListener('click', function () { openNewsModal(card); });
+    });
+
+    if (closeBtn) closeBtn.addEventListener('click', closeNewsModal);
+
+    overlay.addEventListener('click', function (e) {
+      if (e.target === overlay) closeNewsModal();
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && overlay.classList.contains('open')) closeNewsModal();
+    });
+  })();
+</script>
 </body>
 </html>
