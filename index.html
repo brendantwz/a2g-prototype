@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ART2GETHER — Where Strategy Meets Aesthetics</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="assets/a2g/a2g-logo-white.png">
   <style>
     /* Homepage section overrides — lighter palette */
     .section-charcoal { background: #ffffff; color: var(--black); }
@@ -17,6 +18,8 @@
       -webkit-line-clamp: unset;
     }
     .news-card { cursor: pointer; }
+    .logo-cell img { max-height: 100px; width: auto; max-width: 100%; object-fit: contain; filter: grayscale(1); opacity: 0.6; }
+    .logo-cell img:hover { opacity: 1; filter: none; }
   </style>
 </head>
 <body>
@@ -25,13 +28,13 @@
 <div class="modal-overlay" id="featuredModal" role="dialog" aria-modal="true" aria-label="Featured Project">
   <button class="modal-close-x" id="modalCloseX" aria-label="Close">✕</button>
   <div class="modal-card">
-    <img class="modal-img" src="assets/kv-35cl.png" alt="Club D11 x Chan13 — Remy Martin Limited Edition Key Visual">
+    <img loading="lazy" class="modal-img" src="assets/portfolio/brands/f2627/kv/club-35cl-kv.png" alt="F2627 618 × Lala Company — Remy Martin Limited Edition Key Visual">
     <div class="modal-body">
       <p class="modal-eyebrow">This Month's Feature</p>
-      <h2>Club D11 × Chan13<br>Remy Martin Limited Edition</h2>
-      <p>A brand-art crossover where artist Chan13's signature style meets Remy Martin's prestige. From concept to packaging, KV, and launch activation — end to end.</p>
+      <h2>F2627 618 × Lala Company<br>Remy Martin Limited Edition</h2>
+      <p>A brand-art collaboration between Remy Martin and Lala Company for the 618 festival. Packaging design, campaign key visuals, in-situ photography, and product video — 35CL and 50CL variants.</p>
       <div class="modal-actions">
-        <a href="portfolio.html#d11" class="btn btn-red">View Full Project</a>
+        <a href="portfolio.html#f2627" class="btn btn-red">View Full Project</a>
         <button class="btn btn-outline" id="modalCloseBtnSecondary" style="border-color:#ddd;color:#666;">Close</button>
       </div>
     </div>
@@ -47,6 +50,9 @@
       <p id="news-modal-date" style="font-size:13px;color:#999;margin-bottom:12px;"></p>
       <h2 id="news-modal-title" style="font-size:22px;line-height:1.3;margin-bottom:16px;"></h2>
       <p id="news-modal-body"></p>
+      <div id="news-modal-actions" style="margin-top:24px;display:none;">
+        <a id="news-modal-cta" href="#" class="btn btn-red">View Full Project →</a>
+      </div>
     </div>
   </div>
 </div>
@@ -55,8 +61,8 @@
 <nav class="nav" id="mainNav">
   <div class="nav-inner">
     <a class="nav-logo" href="index.html">
-      <img class="logo-white" src="assets/A2G Logo-White.png" alt="ART2GETHER">
-      <img class="logo-dark" src="assets/logo.png" alt="ART2GETHER">
+      <img class="logo-white" src="assets/a2g/a2g-logo-white.png" alt="ART2GETHER">
+      <img class="logo-dark" src="assets/a2g/a2g-logo-dark.png" alt="ART2GETHER">
     </a>
     <div class="nav-links">
       <a href="story.html">About</a>
@@ -89,10 +95,10 @@
     <path d="M220 354 C220 212 358 130 530 169 C702 208 714 344 628 473 C542 602 396 658 270 589 C144 520 220 496 220 354Z" stroke="white" stroke-width="0.5" fill="none" opacity="0.15"/>
   </svg>
 
-  <div class="container">
+  <div class="container" style="width: 100%;">
     <div class="hero-content">
       <span class="t-label hero-eyebrow">ART2GETHER — Founded 2016</span>
-      <h1 class="t-hero hero-title">Where <span class="hero-strategy">Strategy</span> Meets Aesthetics</h1>
+      <h1 class="t-hero hero-title">Where <span class="hero-strategy">Strategy</span><br>Meets Aesthetics</h1>
       <p class="hero-sub">We bridge the gap between brand intelligence and artistic mastery. Curating art that works as hard as your strategy.</p>
       <div class="hero-actions">
         <a href="portfolio.html" class="btn btn-white">View Portfolio</a>
@@ -106,15 +112,15 @@
 <div class="stat-strip">
   <div class="stat-strip-inner">
     <div class="stat-item">
-      <div class="stat-number">10+</div>
+      <div class="stat-number">16+</div>
       <div class="stat-label">Years In Service</div>
     </div>
     <div class="stat-item">
-      <div class="stat-number">30+</div>
+      <div class="stat-number">100+</div>
       <div class="stat-label">Projects Delivered</div>
     </div>
     <div class="stat-item">
-      <div class="stat-number">100+</div>
+      <div class="stat-number">1000+</div>
       <div class="stat-label">Artists in Network</div>
     </div>
     <div class="stat-item">
@@ -126,7 +132,7 @@
 
 <!-- ═══ WHAT WE DO ══════════════════════════════════════════ -->
 <section class="section section-charcoal" style="position:relative;overflow:hidden;">
-  <div style="position:absolute;inset:0;background:url('assets/bg-placeholder-1.png') center/cover no-repeat;opacity:0.06;pointer-events:none;z-index:0;"></div>
+  <div style="position:absolute;inset:0;background:url('assets/global/bg/bg-placeholder-1.png') center/cover no-repeat;opacity:0.06;pointer-events:none;z-index:0;"></div>
   <div class="container" style="position:relative;z-index:1;">
     <div class="section-header">
       <span class="t-label section-eyebrow">What We Do</span>
@@ -136,35 +142,28 @@
   </div>
   <div class="services-grid" style="position:relative;z-index:1;">
     <div class="service-card">
-      <img class="service-card-img" src="assets/kv-35cl.png" alt="Products & Brands">
+      <img loading="lazy" class="service-card-img" src="assets/portfolio/brands/f2627/kv/club-35cl-kv-tall.png" alt="Products & Brands">
       <div class="service-card-content">
         <h3>Products &amp; Brands</h3>
         <p>Limited editions, packaging design, and brand-art crossovers that move product.</p>
       </div>
     </div>
     <div class="service-card">
-      <img class="service-card-img" src="assets/product-insitu-50cl.jpg" alt="Commercial Spaces">
+      <img loading="lazy" class="service-card-img" src="assets/portfolio/cs/covestro-graffiti/thumb.jpg" alt="Commercial Spaces">
       <div class="service-card-content">
         <h3>Commercial Spaces</h3>
         <p>Retail environments and hospitality spaces transformed through curated art direction.</p>
       </div>
     </div>
     <div class="service-card">
-      <img class="service-card-img" src="assets/artist-artwork.jpg" alt="Public Spaces">
+      <img loading="lazy" class="service-card-img" src="assets/portfolio/pa/igreen-spring/thumb.jpg" alt="Public Art">
       <div class="service-card-content">
-        <h3>Public Spaces</h3>
+        <h3>Public Art</h3>
         <p>Large-scale murals and installations that build community identity and brand presence.</p>
       </div>
     </div>
     <div class="service-card">
-      <img class="service-card-img" src="assets/artist-35cl.jpg" alt="Art Collaboration">
-      <div class="service-card-content">
-        <h3>Art Collaboration</h3>
-        <p>X-genre partnerships between brands and artists across illustration, graffiti, IP and more.</p>
-      </div>
-    </div>
-    <div class="service-card">
-      <img class="service-card-img" src="assets/kv-50cl.png" alt="Art Curation">
+      <img loading="lazy" class="service-card-img" src="assets/portfolio/ac/lingang-ac/thumb.jpg" alt="Art Curation">
       <div class="service-card-content">
         <h3>Art Curation</h3>
         <p>Exhibition planning and art curation for brands seeking cultural credibility.</p>
@@ -185,56 +184,39 @@
     </div>
   </div>
   <div class="projects-grid">
-    <!-- Real card with image -->
-    <div class="project-card" onclick="window.location='portfolio.html#d11'">
-      <img class="project-card-img" src="assets/kv-35cl.png" alt="Club D11 x Chan13">
+    <div class="project-card" onclick="window.location='portfolio.html#f2627'">
+      <img loading="lazy" class="project-card-img" src="assets/portfolio/brands/f2627/kv/club-35cl-kv-tall.png" alt="Club F26 618 Limited Edition">
       <div class="project-card-overlay">
         <div class="project-card-info">
-          <h3>Club D11 × Chan13</h3>
+          <h3>Club F26 618 Limited Edition</h3>
           <span>Brands · Packaging · KV</span>
         </div>
       </div>
     </div>
-    <!-- Placeholder cards -->
-    <div class="project-card">
-      <div class="project-card-placeholder" style="background:linear-gradient(135deg,#1a1a2e,#16213e);">
-        <div class="project-card-ghost">
-          <h3>Johnnie Walker × Artist</h3>
-          <span>Brands · Limited Edition</span>
-        </div>
-      </div>
+    <div class="project-card" onclick="window.location='portfolio.html#jw-forbidden-city'">
+      <img loading="lazy" class="project-card-img" src="assets/portfolio/brands/jw-forbidden-city/thumb.png" alt="Johnnie Walker Blue Label Forbidden City">
       <div class="project-card-overlay">
         <div class="project-card-info">
-          <h3>Johnnie Walker × Artist</h3>
-          <span>Brands · Limited Edition</span>
+          <h3>Johnnie Walker Blue Label</h3>
+          <span>Brands · Limited Edition · KV</span>
         </div>
       </div>
     </div>
-    <div class="project-card">
-      <div class="project-card-placeholder" style="background:linear-gradient(135deg,#1a2a1a,#142814);">
-        <div class="project-card-ghost">
-          <h3>Tiffany &amp; Co. Gallery</h3>
-          <span>Art Curation</span>
-        </div>
-      </div>
+    <div class="project-card" onclick="window.location='portfolio.html#tiffany'">
+      <img loading="lazy" class="project-card-img" src="assets/portfolio/brands/tiffany/thumb.jpeg" alt="Tiffany &amp; Co. Art Exhibition">
       <div class="project-card-overlay">
         <div class="project-card-info">
-          <h3>Tiffany &amp; Co. Gallery</h3>
-          <span>Art Curation</span>
+          <h3>Tiffany &amp; Co. Art Exhibition</h3>
+          <span>Art Curation · Exhibition</span>
         </div>
       </div>
     </div>
-    <div class="project-card">
-      <div class="project-card-placeholder" style="background:linear-gradient(135deg,#2a1a1a,#281414);">
-        <div class="project-card-ghost">
-          <h3>Starbucks Flagship Mural</h3>
-          <span>Commercial Spaces</span>
-        </div>
-      </div>
+    <div class="project-card" onclick="window.location='portfolio.html#starbucks-sh'">
+      <img loading="lazy" class="project-card-img" src="assets/portfolio/cs/starbucks-sh/thumb.jpg" alt="Starbucks Shanghai Flagship Mural">
       <div class="project-card-overlay">
         <div class="project-card-info">
           <h3>Starbucks Flagship Mural</h3>
-          <span>Commercial Spaces</span>
+          <span>Commercial Spaces · Mural</span>
         </div>
       </div>
     </div>
@@ -243,18 +225,18 @@
 
 <!-- ═══ OUR ARTISTS ══════════════════════════════════════════ -->
 <section class="section section-charcoal" style="position:relative;overflow:hidden;">
-  <div style="position:absolute;inset:0;background:url('assets/bg-placeholder-2.png') center/cover no-repeat;opacity:0.06;pointer-events:none;z-index:0;"></div>
+  <div style="position:absolute;inset:0;background:url('assets/section/05-the-network/01-sculpture.jpeg') center/cover no-repeat;opacity:0.06;pointer-events:none;z-index:0;"></div>
   <div class="container" style="position:relative;z-index:1;">
     <div class="section-header">
       <span class="t-label section-eyebrow">Creative Disciplines</span>
       <h2 class="t-h1">Our Art</h2>
-      <p style="color:var(--grey-mid);max-width:480px;margin-top:16px;font-size:17px;">100+ creators across every visual discipline — curated for strategy, not just aesthetics.</p>
+      <p style="color:var(--grey-mid);max-width:480px;margin-top:16px;font-size:17px;">1000+ creators across every visual discipline — curated for strategy, not just aesthetics.</p>
     </div>
   </div>
   <div class="artists-grid" style="position:relative;z-index:1;">
     <div class="artist-tile">
       <div class="artist-tile-bg">
-        <img src="assets/artist-artwork.jpg" alt="Illustration" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
+        <img loading="lazy" src="assets/section/03-our-art/illustration.png" alt="Illustration" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
       </div>
       <div class="artist-tile-label">
         <h3>Illustration</h3>
@@ -262,8 +244,8 @@
       </div>
     </div>
     <div class="artist-tile">
-      <div class="artist-tile-bg" style="background:linear-gradient(160deg,#1f1a2e,#2d1f3d);">
-        <span class="artist-tile-pattern">🎨</span>
+      <div class="artist-tile-bg">
+        <img loading="lazy" src="assets/portfolio/cs/guinness-sh/thumb.jpg" alt="Graffiti & Mural" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
       </div>
       <div class="artist-tile-label">
         <h3>Graffiti &amp; Mural</h3>
@@ -271,8 +253,8 @@
       </div>
     </div>
     <div class="artist-tile">
-      <div class="artist-tile-bg" style="background:linear-gradient(160deg,#1a1f2e,#1a2a3d);">
-        <span class="artist-tile-pattern">🗿</span>
+      <div class="artist-tile-bg">
+        <img loading="lazy" src="assets/portfolio/brands/singleton/thumb.png" alt="Sculpture" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
       </div>
       <div class="artist-tile-label">
         <h3>Sculpture</h3>
@@ -280,8 +262,8 @@
       </div>
     </div>
     <div class="artist-tile">
-      <div class="artist-tile-bg" style="background:linear-gradient(160deg,#1a2a1a,#1a3a1a);">
-        <span class="artist-tile-pattern">⚡</span>
+      <div class="artist-tile-bg">
+        <img loading="lazy" src="assets/section/03-our-art/interactive-art.png" alt="Interactive Art" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
       </div>
       <div class="artist-tile-label">
         <h3>Interactive Art</h3>
@@ -289,8 +271,8 @@
       </div>
     </div>
     <div class="artist-tile">
-      <div class="artist-tile-bg" style="background:linear-gradient(160deg,#2a1a1a,#3a1a1a);">
-        <span class="artist-tile-pattern">✦</span>
+      <div class="artist-tile-bg">
+        <img loading="lazy" src="assets/section/03-our-art/trendy-ip.jpg" alt="Trendy IP" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
       </div>
       <div class="artist-tile-label">
         <h3>Trendy IP</h3>
@@ -309,45 +291,48 @@
     </div>
     <div class="news-grid">
       <div class="news-card"
-           data-news-tag="Exhibition"
-           data-news-date="March 2025"
-           data-news-title="ART2GETHER at Shanghai Design Week 2025"
-           data-news-body="ART2GETHER presents its latest curation programme at Shanghai Design Week — showcasing brand-art crossover works from 8 emerging artists across illustration, graffiti, and IP. The programme featured a curated group show and a series of brand × artist pairing workshops, drawing over 2,000 visitors across four days. This edition marks ART2GETHER's third consecutive year at the event, cementing its position as a leading bridge between commercial brands and China's emerging art scene.">
-        <div class="news-card-img">
-          <span>Exhibition Photo</span>
-        </div>
-        <div class="news-card-body">
-          <p class="news-date">March 2025</p>
-          <h3>ART2GETHER at Shanghai Design Week 2025</h3>
-          <p>ART2GETHER presents its latest curation programme at Shanghai Design Week — showcasing brand-art crossover works from 8 emerging artists.</p>
-        </div>
-      </div>
-      <div class="news-card"
            data-news-tag="Launch"
-           data-news-date="February 2025"
-           data-news-title="New Launch: Remy Martin × Club D11 Limited Edition"
-           data-news-body="A collaboration between artist Chan13 and Remy Martin — featuring exclusive packaging design and key visual campaign now in market. ART2GETHER managed the full project from artist brief to production handoff: concept development, packaging artwork, campaign key visuals, BTS documentation, and product launch video. The limited edition CLUB 35CL and 50CL bottles are now available across select venues in Shanghai and Beijing, with digital campaign assets running across Remy Martin's Chinese social channels.">
+           data-news-date="2024"
+           data-news-title="New Launch: Club D11 × Chan13 Limited Edition"
+           data-news-body="ART2GETHER's limited-edition collaboration between Club D11 and artist Chan13 — blending nightlife culture with hand-drawn illustration across packaging, key visuals, and in-venue installation. Chan13's signature style was woven into every touchpoint: from the bottle label and outer packaging to the full KV campaign and launch activation. The edition sold out within weeks of release across select Shanghai venues, and the campaign assets ran across D11's social channels throughout the launch period."
+           data-news-portfolio="portfolio.html#d11">
         <div class="news-card-img">
-          <span>Product Launch Photo</span>
+          <img loading="lazy" src="assets/portfolio/brands/d11/packaging/packaging-01.png" alt="Club D11 × Chan13" style="width:100%;height:100%;object-fit:cover;display:block;">
         </div>
         <div class="news-card-body">
-          <p class="news-date">February 2025</p>
-          <h3>New Launch: Remy Martin × Club D11 Limited Edition</h3>
-          <p>A collaboration between artist Chan13 and Remy Martin — featuring exclusive packaging design and key visual campaign now in market.</p>
+          <p class="news-date">2025</p>
+          <h3>New Launch: Club D11 × Chan13 Limited Edition</h3>
+          <p>A limited-edition collaboration blending Club D11's nightlife culture with artist Chan13's hand-drawn illustration — across packaging, KV, and activation.</p>
         </div>
       </div>
       <div class="news-card"
-           data-news-tag="Exhibition"
-           data-news-date="January 2025"
-           data-news-title="Offline Exhibition: Art as Commerce, Beijing"
-           data-news-body="An intimate group exhibition exploring the commercial potential of fine art — featuring works from 12 artists in ART2GETHER's curated network. Held at a converted warehouse space in Beijing's 798 Art District, the exhibition ran for two weeks and attracted brand partners, collectors, and press from across the industry. Each artist presented a body of work alongside a documented commercial project, demonstrating the full spectrum from fine art practice to brand application. A catalogue was produced in partnership with the exhibition's three sponsoring brands.">
+           data-news-tag="Campaign"
+           data-news-date="2024"
+           data-news-title="Brand × Artist Campaign — Starbucks"
+           data-news-body="ART2GETHER invited Yunnan farmer-artists to depict spring through their eyes — four paintings featured on Starbucks' new spring cup collection. From artist brief to KV campaign and product launch, delivered end-to-end. The collaboration brought authentic rural artistry into a global brand context, earning widespread recognition across Starbucks' Chinese social channels."
+           data-news-portfolio="portfolio.html#starbucks">
         <div class="news-card-img">
-          <span>Exhibition Photo</span>
+          <img loading="lazy" src="assets/portfolio/brands/starbucks/thumb.jpg" alt="Brand × Artist Campaign — Starbucks" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block;">
         </div>
         <div class="news-card-body">
-          <p class="news-date">January 2025</p>
-          <h3>Offline Exhibition: Art as Commerce, Beijing</h3>
-          <p>An intimate group exhibition exploring the commercial potential of fine art — featuring works from 12 artists in ART2GETHER's curated network.</p>
+          <p class="news-date">2024</p>
+          <h3>Brand × Artist Campaign — Starbucks</h3>
+          <p>ART2GETHER invited Yunnan farmer-artists to depict spring through their eyes — four paintings featured on Starbucks' spring cup collection.</p>
+        </div>
+      </div>
+      <div class="news-card"
+           data-news-tag="Installation"
+           data-news-date="2023"
+           data-news-title="Graffiti Wall Installation — Covestro"
+           data-news-body="ART2GETHER and graffiti collective Kwan Clan created a 60m-wide, 20m-tall mural at Covestro's Shanghai R&D Center — one of the largest in China, themed 'Tai Chi Carp.' The installation merges traditional Chinese symbolism with contemporary street art, anchoring Covestro's creative identity at their flagship research facility."
+           data-news-portfolio="portfolio.html#covestro-graffiti">
+        <div class="news-card-img">
+          <img loading="lazy" src="assets/portfolio/cs/covestro-graffiti/thumb.jpg" alt="Graffiti Wall Installation — Covestro" style="width:100%;height:100%;object-fit:cover;display:block;">
+        </div>
+        <div class="news-card-body">
+          <p class="news-date">2023</p>
+          <h3>Graffiti Wall Installation — Covestro</h3>
+          <p>A 60m-wide, 20m-tall mural at Covestro's Shanghai R&D Center — one of the largest in China, themed 'Tai Chi Carp.'</p>
         </div>
       </div>
     </div>
@@ -363,18 +348,18 @@
     </div>
   </div>
   <div class="logos-wall">
-    <div class="logo-cell filled"><span>Rémy Martin</span></div>
-    <div class="logo-cell filled"><span>Johnnie Walker</span></div>
-    <div class="logo-cell filled"><span>Tiffany &amp; Co.</span></div>
-    <div class="logo-cell filled"><span>Nike</span></div>
-    <div class="logo-cell filled"><span>Starbucks</span></div>
-    <div class="logo-cell filled"><span>Regalia Group</span></div>
-    <div class="logo-cell"><span>Coming Soon</span></div>
-    <div class="logo-cell"><span>Coming Soon</span></div>
-    <div class="logo-cell"><span>Coming Soon</span></div>
-    <div class="logo-cell"><span>Coming Soon</span></div>
-    <div class="logo-cell"><span>Coming Soon</span></div>
-    <div class="logo-cell"><span>Coming Soon</span></div>
+    <div class="logo-cell filled"><img loading="lazy" src="assets/logos/remy-martin.png" alt="Rémy Martin"></div>
+    <div class="logo-cell filled"><img loading="lazy" src="assets/logos/jw-logo.jpg" alt="Johnnie Walker"></div>
+    <div class="logo-cell filled"><img loading="lazy" src="assets/logos/tiffany-logo.jpeg" alt="Tiffany &amp; Co."></div>
+    <div class="logo-cell filled"><img loading="lazy" src="assets/logos/nike-logo.jpeg" alt="Nike"></div>
+    <div class="logo-cell filled"><img loading="lazy" src="assets/logos/starbucks-logo.png" alt="Starbucks"></div>
+    <div class="logo-cell filled"><img loading="lazy" src="assets/logos/taikoo.jpg" alt="Taikoo Li"></div>
+    <div class="logo-cell filled"><img loading="lazy" src="assets/logos/bruichladdich-logo.png" alt="Bruichladdich"></div>
+    <div class="logo-cell filled"><img loading="lazy" src="assets/logos/cointreau-logo.png" alt="Cointreau"></div>
+    <div class="logo-cell filled"><img loading="lazy" src="assets/logos/lindt.jpg" alt="Lindt"></div>
+    <div class="logo-cell filled"><img loading="lazy" src="assets/logos/the-singleton.jpg" alt="The Singleton"></div>
+    <div class="logo-cell filled"><img loading="lazy" src="assets/logos/timberland-logo.png" alt="Timberland"></div>
+    <div class="logo-cell filled"><img loading="lazy" src="assets/logos/covestro.png" alt="Covestro"></div>
   </div>
 </section>
 
@@ -399,7 +384,7 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <img class="footer-logo-img" src="assets/logo.png" alt="ART2GETHER">
+        <img loading="lazy" class="footer-logo-img" src="assets/a2g/a2g-logo-dark.png" alt="ART2GETHER">
         <p class="footer-tagline">Where Strategy Meets Aesthetics.<br>Art as a Solution — end to end, brand to installation.</p>
       </div>
       <div class="footer-col">
@@ -422,7 +407,6 @@
     </div>
     <div class="footer-bottom">
       <p>© 2026 ART2GETHER by THE GALLERY (Asia) PTE. LTD. All rights reserved.</p>
-      <p style="color:rgba(255,255,255,0.15);">Prototype · Not for distribution</p>
     </div>
   </div>
 </footer>
@@ -435,16 +419,25 @@
     var closeBtn = document.getElementById('news-modal-close');
     if (!overlay) return;
 
-    var elTag   = document.getElementById('news-modal-tag');
-    var elDate  = document.getElementById('news-modal-date');
-    var elTitle = document.getElementById('news-modal-title');
-    var elBody  = document.getElementById('news-modal-body');
+    var elTag     = document.getElementById('news-modal-tag');
+    var elDate    = document.getElementById('news-modal-date');
+    var elTitle   = document.getElementById('news-modal-title');
+    var elBody    = document.getElementById('news-modal-body');
+    var elActions = document.getElementById('news-modal-actions');
+    var elCta     = document.getElementById('news-modal-cta');
 
     function openNewsModal(cardEl) {
       elTag.textContent   = cardEl.dataset.newsTag   || '';
       elDate.textContent  = cardEl.dataset.newsDate  || '';
       elTitle.textContent = cardEl.dataset.newsTitle || '';
       elBody.textContent  = cardEl.dataset.newsBody  || '';
+      var portfolio = cardEl.dataset.newsPortfolio;
+      if (portfolio && elCta && elActions) {
+        elCta.href = portfolio;
+        elActions.style.display = 'block';
+      } else if (elActions) {
+        elActions.style.display = 'none';
+      }
       overlay.classList.add('open');
       document.body.style.overflow = 'hidden';
     }

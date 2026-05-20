@@ -1,10 +1,11 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfolio — ART2GETHER</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="assets/a2g/a2g-logo-white.png">
   <style>
     /* ── Portfolio section light-mode overrides ── */
     .portfolio-light .filter-pill {
@@ -105,8 +106,8 @@
 <nav class="nav" id="mainNav">
   <div class="nav-inner">
     <a class="nav-logo" href="index.html">
-      <img class="logo-white" src="assets/A2G Logo-White.png" alt="ART2GETHER">
-      <img class="logo-dark" src="assets/logo.png" alt="ART2GETHER">
+      <img class="logo-white" src="assets/a2g/a2g-logo-white.png" alt="ART2GETHER">
+      <img class="logo-dark" src="assets/a2g/a2g-logo-dark.png" alt="ART2GETHER">
     </a>
     <div class="nav-links">
       <a href="story.html">About</a>
@@ -140,14 +141,14 @@
         <span class="t-label hero-eyebrow" style="margin-bottom:0;">Selected Work</span>
       </div>
       <h1 class="t-hero hero-title">Our <em class="hero-strategy">Work</em></h1>
-      <p class="hero-sub">30+ projects across brands, spaces, public art, and cultural curation.</p>
+      <p class="hero-sub">34+ projects across brands, spaces, public art, and cultural curation.</p>
     </div>
   </div>
 </section>
 
 <!-- ═══ PORTFOLIO GRID ════════════════════════════════════════ -->
 <section class="section portfolio-light" style="background:#ffffff;position:relative;overflow:hidden;padding-top:56px;">
-  <div style="position:absolute;inset:0;background:url('assets/bg-placeholder-1.png') center/cover no-repeat;opacity:0.05;pointer-events:none;z-index:0;"></div>
+  <div style="position:absolute;inset:0;background:url('assets/section/02-featured-projects/01.jpg') center/cover no-repeat;opacity:0.05;pointer-events:none;z-index:0;"></div>
   <div class="container" style="position:relative;z-index:1;">
 
     <!-- Filter Bar -->
@@ -155,11 +156,9 @@
       <button class="filter-pill active" data-filter="all">All</button>
       <button class="filter-pill" data-filter="brands">Brands</button>
       <button class="filter-pill" data-filter="commercial-spaces">Commercial Spaces</button>
-      <button class="filter-pill" data-filter="public">Public</button>
-      <button class="filter-pill" data-filter="art">Art</button>
-      <button class="filter-pill" data-filter="hotel">Hotel</button>
+      <button class="filter-pill" data-filter="public-art">Public Art</button>
       <button class="filter-pill" data-filter="art-curation">Art Curation</button>
-      <span id="filterCounter" class="filter-counter">12 / 30</span>
+      <span id="filterCounter" class="filter-counter">12 / 34</span>
     </div>
 
     <!-- Grid -->
@@ -168,6 +167,27 @@
       <!-- ── PAGE 1 (1–12) ── -->
 
       <!-- 1 · brands · REAL card -->
+      <div class="portfolio-card page-card" data-page="1" data-category="brands"
+           id="f2627"
+           data-id="f2627"
+           data-title="F2627 618 × Lala Company&#10;Remy Martin Limited Edition"
+           data-category-label="Brands · Packaging · Key Visual · Product Video"
+           data-desc="A brand-art collaboration between Remy Martin and Lala Company for the 618 festival. ART2GETHER managed packaging design, campaign key visuals, in-situ photography, and product video — 35CL and 50CL variants."
+           data-client="Rémy Martin"
+           data-artist="Lala Company"
+           data-year="2026"
+           data-scope="End-to-end"
+           data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/brands/f2627/kv/club-35cl-kv.png" alt="F2627 618 Lala Company LE — Remy Martin">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Brands</span>
+            <h3>F2627 618 × Lala Company<br>Remy Martin</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 · brands · REAL card -->
       <div class="portfolio-card page-card" data-page="1" data-category="brands"
            id="d11"
            data-id="d11"
@@ -179,7 +199,7 @@
            data-year="2025"
            data-scope="End-to-end"
            data-has-content="true">
-        <img class="portfolio-card-img" src="assets/kv-35cl.png" alt="Club D11 x Chan13 — Remy Martin">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/brands/d11/kv/kv-01.png" alt="Club D11 x Chan13 — Remy Martin">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Brands</span>
@@ -188,145 +208,162 @@
         </div>
       </div>
 
-      <!-- 2 · brands -->
+      <!-- 3 · brands -->
       <div class="portfolio-card page-card" data-page="1" data-category="brands"
-           data-id="card-02" data-title="Johnnie Walker × [Artist]&#10;Limited Edition"
-           data-category-label="Brands" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+           id="rm-cny-horse"
+           data-id="rm-cny-horse"
+           data-title="2026 CNY Horse Year&#10;Rémy Martin Campaign"
+           data-category-label="Brands · Key Visual · Packaging"
+           data-client="Rémy Martin" data-year="2026" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/brands/rm-cny-horse/thumb.png" alt="Remy Martin 2026 CNY Horse Year">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Brands</span>
-            <h3>Johnnie Walker × [Artist]<br>Limited Edition</h3>
+            <h3>2026 CNY Horse Year<br>Rémy Martin</h3>
           </div>
         </div>
       </div>
 
-      <!-- 3 · commercial-spaces -->
-      <div class="portfolio-card page-card" data-page="1" data-category="commercial-spaces"
-           data-id="card-03" data-title="Starbucks Flagship&#10;Shanghai Mural"
-           data-category-label="Commercial Spaces" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 4 · brands -->
+      <div class="portfolio-card page-card" data-page="1" data-category="brands"
+           id="chaoshan"
+           data-id="chaoshan"
+           data-title="2025 Chaoshan&#10;Rémy Martin"
+           data-category-label="Brands · Key Visual · Packaging · Video"
+           data-client="Rémy Martin" data-year="2025" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/brands/chaoshan/thumb.png" alt="Remy Martin 2025 Chaoshan">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Commercial Spaces</span>
-            <h3>Starbucks Flagship<br>Shanghai Mural</h3>
+            <span class="tag">Brands</span>
+            <h3>2025 Chaoshan<br>Rémy Martin</h3>
           </div>
         </div>
       </div>
 
-      <!-- 4 · hotel -->
-      <div class="portfolio-card page-card" data-page="1" data-category="hotel"
-           data-id="card-04" data-title="Regalia Group&#10;Art Installation"
-           data-category-label="Hotel" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 5 · brands -->
+      <div class="portfolio-card page-card" data-page="1" data-category="brands"
+           id="jw-forbidden-city"
+           data-id="jw-forbidden-city"
+           data-title="Blue Label Forbidden City&#10;Johnnie Walker Limited Edition"
+           data-category-label="Brands · Packaging · Key Visual"
+           data-client="Johnnie Walker" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/brands/jw-forbidden-city/thumb.png" alt="Johnnie Walker Blue Label Forbidden City">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Hotel</span>
-            <h3>Regalia Group<br>Art Installation</h3>
+            <span class="tag">Brands</span>
+            <h3>Blue Label Forbidden City<br>Johnnie Walker</h3>
           </div>
         </div>
       </div>
 
-      <!-- 5 · art-curation -->
-      <div class="portfolio-card page-card" data-page="1" data-category="art-curation"
-           data-id="card-05" data-title="Tiffany &amp; Co.&#10;Group Exhibition"
-           data-category-label="Art Curation" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 6 · brands -->
+      <div class="portfolio-card page-card" data-page="1" data-category="brands"
+           id="jw-f23-cny"
+           data-id="jw-f23-cny"
+           data-title="F23 CNY Gift Pack Series&#10;Johnnie Walker Global"
+           data-category-label="Brands · Packaging · Key Visual"
+           data-client="Johnnie Walker" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/brands/jw-f23-cny/thumb.png" alt="Johnnie Walker F23 CNY Gift Pack Series">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Art Curation</span>
-            <h3>Tiffany &amp; Co.<br>Group Exhibition</h3>
-          </div>
-        </div>
-      </div>
-
-      <!-- 6 · public -->
-      <div class="portfolio-card page-card" data-page="1" data-category="public"
-           data-id="card-06" data-title="Nike Shanghai&#10;Street Mural"
-           data-category-label="Public" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
-        <div class="portfolio-card-overlay">
-          <div class="portfolio-card-info">
-            <span class="tag">Public</span>
-            <h3>Nike Shanghai<br>Street Mural</h3>
+            <span class="tag">Brands</span>
+            <h3>F23 CNY Gift Pack Series<br>Johnnie Walker</h3>
           </div>
         </div>
       </div>
 
       <!-- 7 · brands -->
       <div class="portfolio-card page-card" data-page="1" data-category="brands"
-           data-id="card-07" data-title="Luxury Brand&#10;Packaging Series"
-           data-category-label="Brands" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+           id="jw-f22-cny"
+           data-id="jw-f22-cny"
+           data-title="F22 CNY Gift Series&#10;Johnnie Walker Global"
+           data-category-label="Brands · Packaging · Key Visual"
+           data-client="Johnnie Walker" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/brands/jw-f22-cny/thumb.png" alt="Johnnie Walker F22 CNY Gift Series">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Brands</span>
-            <h3>Luxury Brand<br>Packaging Series</h3>
+            <h3>F22 CNY Gift Series<br>Johnnie Walker</h3>
           </div>
         </div>
       </div>
 
-      <!-- 8 · art -->
-      <div class="portfolio-card page-card" data-page="1" data-category="art"
-           data-id="card-08" data-title="Mixed-Media&#10;Installation Series"
-           data-category-label="Art" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 8 · brands -->
+      <div class="portfolio-card page-card" data-page="1" data-category="brands"
+           id="jw-f21-cny"
+           data-id="jw-f21-cny"
+           data-title="F21 CNY Special Gift Pack&#10;Johnnie Walker Global"
+           data-category-label="Brands · Packaging · Key Visual"
+           data-client="Johnnie Walker" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/brands/jw-f21-cny/thumb.png" alt="Johnnie Walker F21 CNY Special Gift Pack">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Art</span>
-            <h3>Mixed-Media<br>Installation Series</h3>
+            <span class="tag">Brands</span>
+            <h3>F21 CNY Special Gift Pack<br>Johnnie Walker</h3>
           </div>
         </div>
       </div>
 
-      <!-- 9 · commercial-spaces -->
-      <div class="portfolio-card page-card" data-page="1" data-category="commercial-spaces"
-           data-id="card-09" data-title="Retail Brand&#10;Space Curation"
-           data-category-label="Commercial Spaces" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 9 · brands -->
+      <div class="portfolio-card page-card" data-page="1" data-category="brands"
+           id="bruichladdich"
+           data-id="bruichladdich"
+           data-title="2026 Horse Year&#10;Bruichladdich"
+           data-category-label="Brands · Key Visual · Packaging · Animation"
+           data-client="Bruichladdich" data-year="2026" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/brands/bruichladdich/thumb.png" alt="Bruichladdich 2026 Horse Year">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Commercial Spaces</span>
-            <h3>Retail Brand<br>Space Curation</h3>
+            <span class="tag">Brands</span>
+            <h3>2026 Horse Year<br>Bruichladdich</h3>
           </div>
         </div>
       </div>
 
-      <!-- 10 · hotel -->
-      <div class="portfolio-card page-card" data-page="1" data-category="hotel"
-           data-id="card-10" data-title="Boutique Hotel&#10;Lobby Art Direction"
-           data-category-label="Hotel" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 10 · brands -->
+      <div class="portfolio-card page-card" data-page="1" data-category="brands"
+           id="lindt"
+           data-id="lindt"
+           data-title="Lindor Horse Year&#10;Lindt Campaign"
+           data-category-label="Brands · Key Visual · Packaging"
+           data-client="Lindt" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/brands/lindt/thumb.jpg" alt="Lindt Lindor Horse Year Campaign">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Hotel</span>
-            <h3>Boutique Hotel<br>Lobby Art Direction</h3>
+            <span class="tag">Brands</span>
+            <h3>Lindor Horse Year<br>Lindt</h3>
           </div>
         </div>
       </div>
 
-      <!-- 11 · public -->
-      <div class="portfolio-card page-card" data-page="1" data-category="public"
-           data-id="card-11" data-title="City Art Project&#10;Beijing District"
-           data-category-label="Public" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 11 · brands -->
+      <div class="portfolio-card page-card" data-page="1" data-category="brands"
+           id="cointreau"
+           data-id="cointreau"
+           data-title="2025 Summer IP Collaboration&#10;Cointreau"
+           data-category-label="Brands · Key Visual · GWP"
+           data-client="Cointreau" data-year="2025" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/brands/cointreau/thumb.png" alt="Cointreau 2025 Summer IP Collaboration">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Public</span>
-            <h3>City Art Project<br>Beijing District</h3>
+            <span class="tag">Brands</span>
+            <h3>2025 Summer IP<br>Cointreau</h3>
           </div>
         </div>
       </div>
 
-      <!-- 12 · art-curation -->
-      <div class="portfolio-card page-card" data-page="1" data-category="art-curation"
-           data-id="card-12" data-title="Brand × Artist&#10;Pop-up Exhibition"
-           data-category-label="Art Curation" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 12 · brands -->
+      <div class="portfolio-card page-card" data-page="1" data-category="brands"
+           id="starbucks"
+           data-id="starbucks"
+           data-title="Brand × Artist Campaign&#10;Starbucks"
+           data-category-label="Brands · Artwork · Key Visual"
+           data-client="Starbucks" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/brands/starbucks/thumb.jpg" alt="Starbucks Brand x Artist Campaign">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Art Curation</span>
-            <h3>Brand × Artist<br>Pop-up Exhibition</h3>
+            <span class="tag">Brands</span>
+            <h3>Brand × Artist Campaign<br>Starbucks</h3>
           </div>
         </div>
       </div>
@@ -335,236 +372,354 @@
 
       <!-- 13 · brands -->
       <div class="portfolio-card page-card" data-page="2" data-category="brands"
-           data-id="card-13" data-title="LVMH × Emerging Artist&#10;Collab Series"
-           data-category-label="Brands" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+           id="tiffany"
+           data-id="tiffany"
+           data-title="Art Exhibition&#10;Tiffany &amp; Co."
+           data-category-label="Brands · Art Curation · Exhibition"
+           data-client="Tiffany &amp; Co." data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/brands/tiffany/thumb.jpeg" alt="Tiffany & Co. Art Exhibition">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Brands</span>
-            <h3>LVMH × Emerging Artist<br>Collab Series</h3>
+            <h3>Art Exhibition<br>Tiffany &amp; Co.</h3>
           </div>
         </div>
       </div>
 
-      <!-- 14 · art-curation -->
-      <div class="portfolio-card page-card" data-page="2" data-category="art-curation"
-           data-id="card-14" data-title="Contemporary Art Fair&#10;Shanghai Edition"
-           data-category-label="Art Curation" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 14 · brands -->
+      <div class="portfolio-card page-card" data-page="2" data-category="brands"
+           id="nike"
+           data-id="nike"
+           data-title="Shanghai Art Project&#10;Nike"
+           data-category-label="Brands · Public Art · Activation"
+           data-client="Nike" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/brands/nike/thumb.jpeg" alt="Nike Shanghai Art Project">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Art Curation</span>
-            <h3>Contemporary Art Fair<br>Shanghai Edition</h3>
+            <span class="tag">Brands</span>
+            <h3>Shanghai Art Project<br>Nike</h3>
           </div>
         </div>
       </div>
 
-      <!-- 15 · public -->
-      <div class="portfolio-card page-card" data-page="2" data-category="public"
-           data-id="card-15" data-title="Airport Terminal&#10;Public Art Commission"
-           data-category-label="Public" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 15 · brands -->
+      <div class="portfolio-card page-card" data-page="2" data-category="brands"
+           id="singleton"
+           data-id="singleton"
+           data-title="Art Collaboration&#10;The Singleton"
+           data-category-label="Brands · Sculpture · Event"
+           data-client="The Singleton" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/brands/singleton/thumb.png" alt="The Singleton Art Collaboration">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Public</span>
-            <h3>Airport Terminal<br>Public Art Commission</h3>
+            <span class="tag">Brands</span>
+            <h3>Art Collaboration<br>The Singleton</h3>
           </div>
         </div>
       </div>
 
-      <!-- 16 · hotel -->
-      <div class="portfolio-card page-card" data-page="2" data-category="hotel"
-           data-id="card-16" data-title="Luxury Residential&#10;Art Programme"
-           data-category-label="Hotel" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 16 · brands -->
+      <div class="portfolio-card page-card" data-page="2" data-category="brands"
+           id="timberland"
+           data-id="timberland"
+           data-title="Brand × Artist&#10;Timberland"
+           data-category-label="Brands · Artwork · Packaging"
+           data-client="Timberland" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/brands/timberland/thumb.jpg" alt="Timberland Brand x Artist">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Hotel</span>
-            <h3>Luxury Residential<br>Art Programme</h3>
+            <span class="tag">Brands</span>
+            <h3>Brand × Artist<br>Timberland</h3>
           </div>
         </div>
       </div>
 
       <!-- 17 · commercial-spaces -->
       <div class="portfolio-card page-card" data-page="2" data-category="commercial-spaces"
-           data-id="card-17" data-title="Café Brand&#10;Space Refresh"
-           data-category-label="Commercial Spaces" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+           id="covestro-graffiti"
+           data-id="covestro-graffiti"
+           data-title="Graffiti Wall Installation&#10;Covestro"
+           data-category-label="Commercial Spaces · Graffiti · Mural"
+           data-client="Covestro" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/cs/covestro-graffiti/thumb.jpg" alt="Covestro Graffiti Wall Installation">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Commercial Spaces</span>
-            <h3>Café Brand<br>Space Refresh</h3>
+            <h3>Graffiti Wall Installation<br>Covestro</h3>
           </div>
         </div>
       </div>
 
-      <!-- 18 · art -->
-      <div class="portfolio-card page-card" data-page="2" data-category="art"
-           data-id="card-18" data-title="Sculpture Garden&#10;Installation Series"
-           data-category-label="Art" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 18 · commercial-spaces -->
+      <div class="portfolio-card page-card" data-page="2" data-category="commercial-spaces"
+           id="covestro-kinetic"
+           data-id="covestro-kinetic"
+           data-title="Kinetic Art Installation&#10;Covestro"
+           data-category-label="Commercial Spaces · Interactive · Kinetic"
+           data-client="Covestro" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/cs/covestro-kinetic/thumb.jpg" alt="Covestro Kinetic Art Installation">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Art</span>
-            <h3>Sculpture Garden<br>Installation Series</h3>
+            <span class="tag">Commercial Spaces</span>
+            <h3>Kinetic Art Installation<br>Covestro</h3>
           </div>
         </div>
       </div>
 
-      <!-- 19 · brands -->
-      <div class="portfolio-card page-card" data-page="2" data-category="brands"
-           data-id="card-19" data-title="Tech Brand&#10;× Street Artist"
-           data-category-label="Brands" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 19 · commercial-spaces -->
+      <div class="portfolio-card page-card" data-page="2" data-category="commercial-spaces"
+           id="taikoo-cd"
+           data-id="taikoo-cd"
+           data-title="Commercial Art Direction&#10;Taikoo CD"
+           data-category-label="Commercial Spaces · Art Direction"
+           data-client="Taikoo" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/cs/taikoo-cd/thumb.jpg" alt="Taikoo CD Commercial Art Direction">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Brands</span>
-            <h3>Tech Brand<br>× Street Artist</h3>
+            <span class="tag">Commercial Spaces</span>
+            <h3>Commercial Art Direction<br>Taikoo CD</h3>
           </div>
         </div>
       </div>
 
-      <!-- 20 · art-curation -->
-      <div class="portfolio-card page-card" data-page="2" data-category="art-curation"
-           data-id="card-20" data-title="Museum Corporate&#10;Collection Curation"
-           data-category-label="Art Curation" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 20 · commercial-spaces -->
+      <div class="portfolio-card page-card" data-page="2" data-category="commercial-spaces"
+           id="ogilvy"
+           data-id="ogilvy"
+           data-title="Creative Space&#10;Ogilvy"
+           data-category-label="Commercial Spaces · Mural · Art Direction"
+           data-client="Ogilvy" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/cs/ogilvy/thumb.jpg" alt="Ogilvy Creative Space">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Art Curation</span>
-            <h3>Museum Corporate<br>Collection Curation</h3>
+            <span class="tag">Commercial Spaces</span>
+            <h3>Creative Space<br>Ogilvy</h3>
           </div>
         </div>
       </div>
 
-      <!-- 21 · public -->
-      <div class="portfolio-card page-card" data-page="2" data-category="public"
-           data-id="card-21" data-title="Urban Mural&#10;Initiative Beijing"
-           data-category-label="Public" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 21 · commercial-spaces -->
+      <div class="portfolio-card page-card" data-page="2" data-category="commercial-spaces"
+           id="theplace-cs"
+           data-id="theplace-cs"
+           data-title="Space Curation&#10;The Place"
+           data-category-label="Commercial Spaces · Art Curation"
+           data-client="The Place" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/cs/theplace-cs/thumb.jpg" alt="The Place Space Curation">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Public</span>
-            <h3>Urban Mural<br>Initiative Beijing</h3>
+            <span class="tag">Commercial Spaces</span>
+            <h3>Space Curation<br>The Place</h3>
           </div>
         </div>
       </div>
 
-      <!-- 22 · hotel -->
-      <div class="portfolio-card page-card" data-page="2" data-category="hotel"
-           data-id="card-22" data-title="Heritage Hotel&#10;Art Direction"
-           data-category-label="Hotel" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 22 · commercial-spaces -->
+      <div class="portfolio-card page-card" data-page="2" data-category="commercial-spaces"
+           id="starbucks-sh"
+           data-id="starbucks-sh"
+           data-title="Flagship Mural&#10;Starbucks Shanghai"
+           data-category-label="Commercial Spaces · Mural · Large Scale"
+           data-client="Starbucks" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/cs/starbucks-sh/thumb.jpg" alt="Starbucks Shanghai Flagship Mural">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Hotel</span>
-            <h3>Heritage Hotel<br>Art Direction</h3>
+            <span class="tag">Commercial Spaces</span>
+            <h3>Flagship Mural<br>Starbucks Shanghai</h3>
           </div>
         </div>
       </div>
 
       <!-- 23 · commercial-spaces -->
       <div class="portfolio-card page-card" data-page="2" data-category="commercial-spaces"
-           data-id="card-23" data-title="Flagship Experience&#10;Design"
-           data-category-label="Commercial Spaces" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+           id="guinness-sh"
+           data-id="guinness-sh"
+           data-title="Commercial Space&#10;Guinness Shanghai"
+           data-category-label="Commercial Spaces · Art Direction"
+           data-client="Guinness" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/cs/guinness-sh/thumb.jpg" alt="Guinness Shanghai Commercial Space">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Commercial Spaces</span>
-            <h3>Flagship Experience<br>Design</h3>
+            <h3>Commercial Space<br>Guinness Shanghai</h3>
           </div>
         </div>
       </div>
 
-      <!-- 24 · art -->
-      <div class="portfolio-card page-card" data-page="2" data-category="art"
-           data-id="card-24" data-title="Limited Print&#10;Edition Series"
-           data-category-label="Art" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 24 · commercial-spaces -->
+      <div class="portfolio-card page-card" data-page="2" data-category="commercial-spaces"
+           id="nanhu-laowang"
+           data-id="nanhu-laowang"
+           data-title="Branded Space&#10;Nanhu Laowang"
+           data-category-label="Commercial Spaces · Art Direction"
+           data-client="Nanhu Laowang" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/cs/nanhu-laowang/thumb.jpg" alt="Nanhu Laowang Branded Space">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Art</span>
-            <h3>Limited Print<br>Edition Series</h3>
+            <span class="tag">Commercial Spaces</span>
+            <h3>Branded Space<br>Nanhu Laowang</h3>
           </div>
         </div>
       </div>
 
       <!-- ── PAGE 3 (25–30) ── -->
 
-      <!-- 25 · brands -->
-      <div class="portfolio-card page-card" data-page="3" data-category="brands"
-           data-id="card-25" data-title="Premium Spirit Brand&#10;Artist Collab"
-           data-category-label="Brands" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 25 · public-art -->
+      <div class="portfolio-card page-card" data-page="3" data-category="public-art"
+           id="igreen-spring"
+           data-id="igreen-spring"
+           data-title="2018 Spring Campaign&#10;iGreen Public Art"
+           data-category-label="Public Art · Installation · Outdoor"
+           data-client="iGreen" data-year="2018" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/pa/igreen-spring/thumb.jpg" alt="iGreen 2018 Spring Public Art">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Brands</span>
-            <h3>Premium Spirit Brand<br>Artist Collab</h3>
+            <span class="tag">Public Art</span>
+            <h3>2018 Spring Campaign<br>iGreen</h3>
           </div>
         </div>
       </div>
 
-      <!-- 26 · public -->
-      <div class="portfolio-card page-card" data-page="3" data-category="public"
-           data-id="card-26" data-title="City Landmark&#10;Mural Project"
-           data-category-label="Public" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 26 · public-art -->
+      <div class="portfolio-card page-card" data-page="3" data-category="public-art"
+           id="igreen-fall18"
+           data-id="igreen-fall18"
+           data-title="2018 Fall Campaign&#10;iGreen Public Art"
+           data-category-label="Public Art · Installation · Outdoor"
+           data-client="iGreen" data-year="2018" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/pa/igreen-fall18/thumb.jpg" alt="iGreen 2018 Fall Public Art">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Public</span>
-            <h3>City Landmark<br>Mural Project</h3>
+            <span class="tag">Public Art</span>
+            <h3>2018 Fall Campaign<br>iGreen</h3>
           </div>
         </div>
       </div>
 
-      <!-- 27 · hotel -->
-      <div class="portfolio-card page-card" data-page="3" data-category="hotel"
-           data-id="card-27" data-title="Hospitality&#10;Art Programme"
-           data-category-label="Hotel" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 27 · public-art -->
+      <div class="portfolio-card page-card" data-page="3" data-category="public-art"
+           id="igreen-fall19"
+           data-id="igreen-fall19"
+           data-title="2019 Fall Campaign&#10;iGreen Public Art"
+           data-category-label="Public Art · Installation · Outdoor"
+           data-client="iGreen" data-year="2019" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/pa/igreen-fall19/thumb.jpg" alt="iGreen 2019 Fall Public Art">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Hotel</span>
-            <h3>Hospitality<br>Art Programme</h3>
+            <span class="tag">Public Art</span>
+            <h3>2019 Fall Campaign<br>iGreen</h3>
           </div>
         </div>
       </div>
 
-      <!-- 28 · commercial-spaces -->
-      <div class="portfolio-card page-card" data-page="3" data-category="commercial-spaces"
-           data-id="card-28" data-title="Concept Store&#10;Curation"
-           data-category-label="Commercial Spaces" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 28 · public-art -->
+      <div class="portfolio-card page-card" data-page="3" data-category="public-art"
+           id="xinchang-train"
+           data-id="xinchang-train"
+           data-title="Public Art Commission&#10;Xinchang Train Station"
+           data-category-label="Public Art · Mural · Large Scale"
+           data-client="Xinchang Train Station" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/pa/xinchang-train/thumb.jpg" alt="Xinchang Train Station Public Art">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Commercial Spaces</span>
-            <h3>Concept Store<br>Curation</h3>
+            <span class="tag">Public Art</span>
+            <h3>Public Art Commission<br>Xinchang Train</h3>
           </div>
         </div>
       </div>
 
       <!-- 29 · art-curation -->
       <div class="portfolio-card page-card" data-page="3" data-category="art-curation"
-           data-id="card-29" data-title="Group Exhibition&#10;Curation Series"
-           data-category-label="Art Curation" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+           id="lingang-ac"
+           data-id="lingang-ac"
+           data-title="Art Curation&#10;Lingang Dishui Huguang"
+           data-category-label="Art Curation · Exhibition · Installation"
+           data-client="Lingang" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/ac/lingang-ac/thumb.jpg" alt="Lingang Dishui Huguang Art Curation">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
             <span class="tag">Art Curation</span>
-            <h3>Group Exhibition<br>Curation Series</h3>
+            <h3>Art Curation<br>Lingang Dishui Huguang</h3>
           </div>
         </div>
       </div>
 
-      <!-- 30 · art -->
-      <div class="portfolio-card page-card" data-page="3" data-category="art"
-           data-id="card-30" data-title="Sculptural Space&#10;Installation"
-           data-category-label="Art" data-has-content="false">
-        <img class="portfolio-card-img" src="assets/bg-placeholder-1.png" alt="">
+      <!-- 30 · art-curation -->
+      <div class="portfolio-card page-card" data-page="3" data-category="art-curation"
+           id="andaman-ac"
+           data-id="andaman-ac"
+           data-title="Art Curation&#10;Andaman"
+           data-category-label="Art Curation · Exhibition"
+           data-client="Andaman" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/ac/andaman-ac/thumb.jpg" alt="Andaman Art Curation">
         <div class="portfolio-card-overlay">
           <div class="portfolio-card-info">
-            <span class="tag">Art</span>
-            <h3>Sculptural Space<br>Installation</h3>
+            <span class="tag">Art Curation</span>
+            <h3>Art Curation<br>Andaman</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 31 · art-curation -->
+      <div class="portfolio-card page-card" data-page="3" data-category="art-curation"
+           id="lakeville-ac"
+           data-id="lakeville-ac"
+           data-title="Art Curation&#10;Lakeville Gallery"
+           data-category-label="Art Curation · Exhibition · Installation"
+           data-client="Lakeville Gallery" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/ac/lakeville-ac/thumb.jpg" alt="Lakeville Gallery Art Curation">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Art Curation</span>
+            <h3>Art Curation<br>Lakeville Gallery</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 32 · art-curation -->
+      <div class="portfolio-card page-card" data-page="3" data-category="art-curation"
+           id="theplace-ac"
+           data-id="theplace-ac"
+           data-title="Art Curation&#10;The Place"
+           data-category-label="Art Curation · Exhibition"
+           data-client="The Place" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/ac/theplace-ac/thumb.jpg" alt="The Place Art Curation">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Art Curation</span>
+            <h3>Art Curation<br>The Place</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 33 · art-curation -->
+      <div class="portfolio-card page-card" data-page="3" data-category="art-curation"
+           id="hanlulu-ac"
+           data-id="hanlulu-ac"
+           data-title="Art Curation&#10;Han Lulu"
+           data-category-label="Art Curation · Exhibition"
+           data-client="Han Lulu" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/ac/hanlulu-ac/thumb.jpg" alt="Han Lulu Art Curation">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Art Curation</span>
+            <h3>Art Curation<br>Han Lulu</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- 34 · art-curation -->
+      <div class="portfolio-card page-card" data-page="3" data-category="art-curation"
+           id="sepheart-ac"
+           data-id="sepheart-ac"
+           data-title="Sepheart 2017&#10;Art Curation"
+           data-category-label="Art Curation · Exhibition"
+           data-client="Sepheart" data-year="2017" data-has-content="true">
+        <img loading="lazy" class="portfolio-card-img" src="assets/portfolio/ac/sepheart-ac/thumb.jpg" alt="Sepheart 2017 Art Curation">
+        <div class="portfolio-card-overlay">
+          <div class="portfolio-card-info">
+            <span class="tag">Art Curation</span>
+            <h3>Sepheart 2017<br>Art Curation</h3>
           </div>
         </div>
       </div>
@@ -603,7 +758,7 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <img class="footer-logo-img" src="assets/logo.png" alt="ART2GETHER">
+        <img loading="lazy" class="footer-logo-img" src="assets/a2g/a2g-logo-dark.png" alt="ART2GETHER">
         <p class="footer-tagline">Where Strategy Meets Aesthetics.<br>Art as a Solution — end to end, brand to installation.</p>
       </div>
       <div class="footer-col">
@@ -626,7 +781,6 @@
     </div>
     <div class="footer-bottom">
       <p>© 2026 ART2GETHER by THE GALLERY (Asia) PTE. LTD. All rights reserved.</p>
-      <p style="color:rgba(255,255,255,0.15);">Prototype · Not for distribution</p>
     </div>
   </div>
 </footer>
@@ -643,13 +797,376 @@
         { key: 'product',   label: 'Product Video'    }
       ],
       sections: {
-        packaging: '<div class="popup-img-grid"><img class="popup-img-full" src="assets/product-pack-35cl.jpg" alt="CLUB 35CL Packaging"><img class="popup-img-full" src="assets/product-packbottle-35cl.jpg" alt="CLUB 35CL Pack + Bottle"></div><p class="popup-caption">Limited edition packaging for Remy Martin CLUB 35CL — artwork by Chan13. The design integrates Chinese New Year symbolism through Chan13\'s signature line style.</p><div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px;"><img class="popup-img-full" src="assets/product-insitu-35cl.jpg" alt="Product in-situ 35CL"><img class="popup-img-full" src="assets/product-insitu-50cl.jpg" alt="Product in-situ 50CL"></div><p class="popup-caption">In-situ product photography — both 35CL and 50CL variants.</p>',
-        kv: '<img class="popup-img-full" src="assets/kv-35cl.png" alt="CLUB 35CL Key Visual" style="width:100%;margin-bottom:8px;"><img class="popup-img-full" src="assets/kv-50cl.png" alt="CLUB 50CL Key Visual" style="width:100%;margin-top:8px;"><p class="popup-caption">Campaign key visuals for both variants — designed for digital, OOH, and print placement across China.</p><div style="margin-top:32px;"><img class="popup-img-full" src="assets/artist-artwork.jpg" alt="Artist Chan13 with artwork" style="width:100%;max-width:640px;"><p class="popup-caption">Artist Chan13 with original artwork commissioned for the collaboration.</p></div>',
-        bts: '<video class="popup-video" controls muted playsinline poster="assets/artist-35cl.jpg"><source src="assets/bts-video.mp4" type="video/mp4">Your browser does not support video playback.</video><p class="popup-caption">Behind-the-scenes footage of Chan13\'s creative process and the brand collaboration shoot.</p><div style="margin-top:32px;"><img src="assets/artist-35cl.jpg" alt="Artist with product" style="width:100%;max-width:640px;"><p class="popup-caption">Chan13 with the finished CLUB 35CL limited edition.</p></div>',
-        product: '<video class="popup-video" controls muted playsinline><source src="assets/product-video-35cl.mp4" type="video/mp4">Your browser does not support video playback.</video><p class="popup-caption">16:9 product launch video for Remy Martin CLUB 35CL × Chan13. Produced and delivered by ART2GETHER for digital campaign use.</p>'
+        packaging: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/d11/packaging/packaging-01.png" alt="CLUB D11 Packaging Design"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/d11/packaging/packaging-02.png" alt="CLUB D11 Packaging Detail"></div><p class="popup-caption">Limited edition packaging for Remy Martin CLUB 35CL — artwork by Chan13. The design integrates Chinese New Year symbolism through Chan13\'s signature line style.</p>',
+        kv: '<img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/d11/kv/kv-01.png" alt="CLUB D11 Key Visual" style="width:100%;margin-bottom:8px;"><div style="margin-top:32px;"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/d11/bts/artist-01.png" alt="Artist Chan13" style="width:100%;max-width:640px;"><p class="popup-caption">Artist Chan13 with original artwork commissioned for the collaboration.</p></div><p class="popup-caption">Campaign key visual — designed for digital, OOH, and print placement across China.</p>',
+        bts: '<video preload="none" class="popup-video" controls muted playsinline poster="assets/portfolio/brands/d11/bts/artist-01.png"><source src="assets/portfolio/brands/d11/bts/bts-video.mp4" type="video/mp4">Your browser does not support video playback.</video><p class="popup-caption">Behind-the-scenes footage of Chan13\'s creative process and the brand collaboration shoot.</p><div style="margin-top:32px;"><img loading="lazy" src="assets/portfolio/brands/d11/bts/artist-01.png" alt="Artist with product" style="width:100%;max-width:640px;"><p class="popup-caption">Chan13 with the finished CLUB D11 limited edition.</p></div>',
+        product: '<video preload="none" class="popup-video" controls muted playsinline><source src="assets/portfolio/brands/d11/product/video-01.mp4" type="video/mp4">Your browser does not support video playback.</video><p class="popup-caption">Product launch video for Remy Martin CLUB D11 × Chan13. Produced and delivered by ART2GETHER for digital campaign use.</p>'
+      }
+    },
+    f2627: {
+      tabs: [
+        { key: 'packaging',      label: 'Packaging Design'  },
+        { key: 'kv',             label: 'Key Visual (KV)'   },
+        { key: 'product-insitu', label: 'In-Situ'           },
+        { key: 'product',        label: 'Product Video'     }
+      ],
+      sections: {
+        packaging: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/f2627/packaging/club-35cl-pack.jpg" alt="35CL Pack Design"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/f2627/packaging/club-35cl-pack-bottle.jpg" alt="35CL Pack + Bottle"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/f2627/packaging/club-50cl-pack.jpg" alt="50CL Pack Design"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/f2627/packaging/club-50cl-pack-bottle.jpg" alt="50CL Pack + Bottle"></div><p class="popup-caption">Limited edition packaging for Remy Martin CLUB 35CL &amp; 50CL — F2627 618 Lala Company collaboration.</p>',
+        kv: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/f2627/kv/club-35cl-kv.png" alt="35CL Key Visual"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/f2627/kv/club-50cl-kv.png" alt="50CL Key Visual"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/f2627/kv/club-35cl-kv-tall.png" alt="35CL Portrait KV"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/f2627/kv/club-50cl-kv-tall.png" alt="50CL Portrait KV"></div><p class="popup-caption">Campaign key visuals — 35CL and 50CL variants in landscape and portrait formats.</p>',
+        'product-insitu': '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/f2627/product-insitu/club-35cl-beauty.jpg" alt="35CL Beauty Shot"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/f2627/product-insitu/club-50cl-beauty.jpg" alt="50CL Beauty Shot"></div><p class="popup-caption">In-situ beauty photography — CLUB 35CL and 50CL lifestyle presentation.</p>',
+        product: '<video preload="none" class="popup-video" controls muted playsinline><source src="assets/portfolio/brands/f2627/product-video/club-35cl.mp4" type="video/mp4">Your browser does not support video playback.</video><p class="popup-caption">Product launch video for Remy Martin CLUB 35CL × Lala Company. F2627 618 campaign, produced and delivered by ART2GETHER.</p>'
+      }
+    },
+
+    'rm-cny-horse': {
+      tabs: [
+        { key: 'kv',        label: 'Key Visual (KV)'  },
+        { key: 'packaging', label: 'Packaging Design'  },
+        { key: 'video',     label: 'Campaign Video'    }
+      ],
+      sections: {
+        kv: '<img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/rm-cny-horse/kv/kv-01.png" alt="Rémy Martin 2026 CNY Horse Year Key Visual"><p class="popup-caption">Art2gether invited Chinese artist Xue Song to collaborate with Rémy Martin on the “Leading the Way” Year of the Horse New Year Artist Collaboration Collection.</p>',
+        packaging: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/rm-cny-horse/packaging/packaging-01.png" alt="Packaging 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/rm-cny-horse/packaging/packaging-02.png" alt="Packaging 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/rm-cny-horse/packaging/packaging-03.png" alt="Packaging 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/rm-cny-horse/packaging/packaging-04.png" alt="Packaging 4"></div><p class="popup-caption">Limited edition packaging — Xue Song\'s galloping horse motif across the full Rémy Martin range.</p>',
+        video: '<video preload="none" class="popup-video" controls muted playsinline><source src="assets/portfolio/brands/rm-cny-horse/video/video-01.mp4" type="video/mp4">Your browser does not support video playback.</video><p class="popup-caption">Campaign launch video for the Rémy Martin 2026 CNY Year of the Horse global collection.</p>'
+      }
+    },
+
+    chaoshan: {
+      tabs: [
+        { key: 'kv',        label: 'Key Visual (KV)'  },
+        { key: 'packaging', label: 'Packaging Design'  },
+        { key: 'video',     label: 'Campaign Video'    }
+      ],
+      sections: {
+        kv: '<img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/chaoshan/kv/kv-01.png" alt="Rémy Martin Chaoshan Key Visual"><p class="popup-caption">To mark the 40th anniversary of Rémy Martin CLUB, Art2gether presented the “Rising Tides” &amp; “Gathering Tides” limited editions dedicated to the Chao-Shan region.</p>',
+        packaging: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/chaoshan/packaging/packaging-01.png" alt="Packaging 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/chaoshan/packaging/packaging-02.png" alt="Packaging 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/chaoshan/packaging/packaging-03.png" alt="Packaging 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/chaoshan/packaging/packaging-04.png" alt="Packaging 4"></div><p class="popup-caption">Limited edition packaging by artist Mr. Alex — drawing from Chaoshan maritime heritage and the pioneering spirit of the region.</p>',
+        video: '<video preload="none" class="popup-video" controls muted playsinline><source src="assets/portfolio/brands/chaoshan/video/video-01.mp4" type="video/mp4">Your browser does not support video playback.</video><p class="popup-caption">Launch campaign video for the Rémy Martin CLUB F25 Chaoshan Limited Edition.</p>'
+      }
+    },
+
+    'jw-forbidden-city': {
+      tabs: [
+        { key: 'kv',        label: 'Key Visual (KV)'  },
+        { key: 'packaging', label: 'Packaging Design'  }
+      ],
+      sections: {
+        kv: '<img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-forbidden-city/kv/kv-01.jpeg" alt="Johnnie Walker Blue Label Forbidden City Key Visual"><p class="popup-caption">Art2gether invited illustrator Ofen Hu to create artwork for Johnnie Walker Blue Label in celebration of the 600th anniversary of the Forbidden City.</p>',
+        packaging: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-forbidden-city/packaging/packaging-01.png" alt="Packaging 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-forbidden-city/packaging/packaging-02.png" alt="Packaging 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-forbidden-city/packaging/packaging-03.png" alt="Packaging 3"></div><p class="popup-caption">Johnnie Walker Blue Label Forbidden City Limited Edition — commemorating 600 years of the Palace Museum, presented by ART2GETHER.</p>'
+      }
+    },
+
+    'jw-f23-cny': {
+      tabs: [
+        { key: 'kv',        label: 'Key Visual (KV)'  },
+        { key: 'packaging', label: 'Packaging Design'  },
+        { key: 'video',     label: 'Campaign Video'    }
+      ],
+      sections: {
+        kv: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f23-cny/kv/kv-01.png" alt="KV 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f23-cny/kv/kv-02.png" alt="KV 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f23-cny/kv/kv-03.png" alt="KV 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f23-cny/kv/kv-04.png" alt="KV 4"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f23-cny/kv/kv-05.png" alt="KV 5"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f23-cny/kv/kv-06.png" alt="KV 6"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f23-cny/kv/kv-07.png" alt="KV 7"></div><p class="popup-caption">Art2gether invited fashion designer Angel Chen under the theme “Gift of Vitality” — campaign key visuals across KGV, Blue Label, and XR21.</p>',
+        packaging: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f23-cny/packaging/packaging-01.png" alt="Packaging 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f23-cny/packaging/packaging-02.png" alt="Packaging 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f23-cny/packaging/packaging-03.png" alt="Packaging 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f23-cny/packaging/packaging-04.png" alt="Packaging 4"></div><p class="popup-caption">Johnnie Walker F23 CNY Global Limited Edition — packaging across KGV, Blue Label, and XR21 products.</p>',
+        video: '<video preload="none" class="popup-video" controls muted playsinline><source src="assets/portfolio/brands/jw-f23-cny/video/video-01.mp4" type="video/mp4">Your browser does not support video playback.</video><p class="popup-caption">Campaign video for the Johnnie Walker F23 Chinese New Year Global Limited Edition.</p>'
+      }
+    },
+
+    'jw-f22-cny': {
+      tabs: [
+        { key: 'artist',    label: 'Artist'           },
+        { key: 'kv',        label: 'Key Visual (KV)'  },
+        { key: 'packaging', label: 'Packaging Design'  },
+        { key: 'video',     label: 'Campaign Video'    }
+      ],
+      sections: {
+        artist: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f22-cny/artist-pr/artist-pr-01.png" alt="Artist 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f22-cny/artist-pr/artist-pr-02.png" alt="Artist 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f22-cny/artist-pr/artist-pr-03.png" alt="Artist 3"></div><p class="popup-caption">Art2gether invited internationally renowned illustrator Jiang Shan under the theme “Honoring Mountains and Seas Together.”</p>',
+        kv: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f22-cny/kv/kv-01.png" alt="KV 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f22-cny/kv/kv-02.png" alt="KV 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f22-cny/kv/kv-03.png" alt="KV 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f22-cny/kv/kv-04.png" alt="KV 4"></div><p class="popup-caption">Johnnie Walker F22 CNY key visuals — mythical beasts bestowing auspicious blessings, featured on KGV, Blue Label, and XR21.</p>',
+        packaging: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f22-cny/packaging/packaging-01.png" alt="Packaging 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f22-cny/packaging/packaging-02.png" alt="Packaging 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f22-cny/packaging/packaging-03.png" alt="Packaging 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f22-cny/packaging/packaging-04.png" alt="Packaging 4"></div><p class="popup-caption">Global Limited Edition packaging for the Johnnie Walker F22 Chinese New Year Special Gift Pack series.</p>',
+        video: '<video preload="none" class="popup-video" controls muted playsinline><source src="assets/portfolio/brands/jw-f22-cny/video/video-01.mp4" type="video/mp4">Your browser does not support video playback.</video><p class="popup-caption">Campaign launch video for the Johnnie Walker F22 CNY Global Limited Edition.</p>'
+      }
+    },
+
+    'jw-f21-cny': {
+      tabs: [
+        { key: 'artwork',   label: 'Artwork'          },
+        { key: 'kv',        label: 'Key Visual (KV)'  },
+        { key: 'packaging', label: 'Packaging Design'  }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f21-cny/artwork/artwork-01.png" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f21-cny/artwork/artwork-02.png" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f21-cny/artwork/artwork-03.png" alt="Artwork 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f21-cny/artwork/artwork-04.png" alt="Artwork 4"></div><p class="popup-caption">Art2gether invited designer Xing Yu — a dragon-themed design celebrating the Chinese New Year, paired with red envelopes.</p>',
+        kv: '<img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f21-cny/kv/kv-01.png" alt="Johnnie Walker F21 CNY Key Visual"><p class="popup-caption">Campaign key visual for the Johnnie Walker KGV 2021 Chinese New Year Special Edition.</p>',
+        packaging: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f21-cny/packaging/packaging-01.png" alt="Packaging 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f21-cny/packaging/packaging-02.png" alt="Packaging 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f21-cny/packaging/packaging-03.png" alt="Packaging 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/jw-f21-cny/packaging/packaging-04.png" alt="Packaging 4"></div><p class="popup-caption">Johnnie Walker F21 CNY Special Gift Pack — Global Limited Edition packaging design.</p>'
+      }
+    },
+
+    bruichladdich: {
+      tabs: [
+        { key: 'artist',    label: 'Artist'           },
+        { key: 'kv',        label: 'Key Visual (KV)'  },
+        { key: 'packaging', label: 'Packaging Design'  },
+        { key: 'video',     label: 'Campaign Video'    }
+      ],
+      sections: {
+        artist: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/bruichladdich/artist-pr/artist-pr-01.png" alt="Artist 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/bruichladdich/artist-pr/artist-pr-02.png" alt="Artist 2"></div><p class="popup-caption">Art2gether invited Malaysian illustrator Mr. Zen to collaborate with Bruichladdich on the 2026 Lunar New Year collection.</p>',
+        kv: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/bruichladdich/kv/kv-01.png" alt="KV 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/bruichladdich/kv/kv-02.png" alt="KV 2"></div><p class="popup-caption">Key visuals for the Bruichladdich 12Yo &amp; 15Yo F26 CNY Year of Horse — “Galloping Without Borders, Gathering Colors for a Brilliant Year.”</p>',
+        packaging: '<img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/bruichladdich/packaging/packaging-01.png" alt="Bruichladdich Packaging"><p class="popup-caption">Bruichladdich\'s deep blue decanter meets the auspicious spirit of the Chinese Year of the Horse — limited edition packaging design.</p>',
+        video: '<video preload="none" class="popup-video" controls muted playsinline><source src="assets/portfolio/brands/bruichladdich/video/video-01.mp4" type="video/mp4">Your browser does not support video playback.</video><p class="popup-caption">Campaign video for the Bruichladdich 2026 Chinese New Year Horse Year Limited Edition.</p>'
+      }
+    },
+
+    lindt: {
+      tabs: [
+        { key: 'artwork',   label: 'Artwork'          },
+        { key: 'kv',        label: 'Key Visual (KV)'  },
+        { key: 'packaging', label: 'Packaging Design'  }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/lindt/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/lindt/artwork/artwork-02.jpg" alt="Artwork 2"></div><p class="popup-caption">Art2gether collaborated with illustrator Ofen Hu — blending the Tang Dynasty Baoxianghua motif with the zodiac horse for Lindt Lindor Chocolates.</p>',
+        kv: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/lindt/kv/kv-01.jpg" alt="KV 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/lindt/kv/kv-02.jpg" alt="KV 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/lindt/kv/kv-03.jpg" alt="KV 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/lindt/kv/kv-04.jpg" alt="KV 4"></div><p class="popup-caption">Campaign key visuals for the Lindt Lindor F26 CNY Year of Horse Artist Collaboration.</p>',
+        packaging: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/lindt/packaging/packaging-01.jpg" alt="Packaging 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/lindt/packaging/packaging-02.jpg" alt="Packaging 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/lindt/packaging/packaging-03.jpg" alt="Packaging 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/lindt/packaging/packaging-04.png" alt="Packaging 4"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/lindt/packaging/packaging-05.png" alt="Packaging 5"></div><p class="popup-caption">Limited edition Lindt Lindor packaging — the zodiac horse merges with auspicious Chinese New Year symbols celebrating opulence and abundance.</p>'
+      }
+    },
+
+    cointreau: {
+      tabs: [
+        { key: 'artwork', label: 'Artwork'          },
+        { key: 'kv',      label: 'Key Visual (KV)'  }
+      ],
+      sections: {
+        artwork: '<img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/cointreau/artwork/artwork-01.jpg" alt="Cointreau x Tireless Girl Artwork"><p class="popup-caption">Cointreau teamed up with Chinese art IP “Tireless Girl” under the theme “Have a Glass of Cointreau—We\'ve Got Your Back.” Three limited-edition keychain blind boxes distributed as GWPs, presented by Art2gether.</p>',
+        kv: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/cointreau/kv/kv-01.png" alt="KV 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/cointreau/kv/kv-02.png" alt="KV 2"></div><p class="popup-caption">Key visuals for the Cointreau F25 Summer × Tireless Girl collaboration campaign.</p>'
+      }
+    },
+
+    starbucks: {
+      tabs: [
+        { key: 'artwork', label: 'Artwork'          },
+        { key: 'kv',      label: 'Key Visual (KV)'  },
+        { key: 'video',   label: 'Campaign Video'   }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/starbucks/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/starbucks/artwork/artwork-02.jpg" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/starbucks/artwork/artwork-03.jpg" alt="Artwork 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/starbucks/artwork/artwork-04.jpg" alt="Artwork 4"></div><p class="popup-caption">Art2gether and Starbucks invited local farmer-artists from Yunnan to depict spring through their eyes — four paintings featured on Starbucks\' new spring cup collection.</p>',
+        kv: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/starbucks/kv/kv-01.jpg" alt="KV 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/starbucks/kv/kv-02.jpg" alt="KV 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/starbucks/kv/kv-03.jpg" alt="KV 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/starbucks/kv/kv-04.jpg" alt="KV 4"></div><p class="popup-caption">Campaign key visuals for the Starbucks F24 Spring Cup Collaboration.</p>',
+        video: '<iframe class="popup-video popup-video--portrait" src="https://www.youtube-nocookie.com/embed/CZtPEFU1t_0?rel=0&modestbranding=1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><p class="popup-caption">Campaign video for the Starbucks F24 Spring Cup collaboration with Yunnan farmer-artists.</p>'
+      }
+    },
+
+    tiffany: {
+      tabs: [
+        { key: 'artwork', label: 'Artwork'          },
+        { key: 'kv',      label: 'Key Visual (KV)'  }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/tiffany/artwork/artwork-01.jpeg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/tiffany/artwork/artwork-02.jpeg" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/tiffany/artwork/artwork-03.jpeg" alt="Artwork 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/tiffany/artwork/artwork-04.jpeg" alt="Artwork 4"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/tiffany/artwork/artwork-05.jpeg" alt="Artwork 5"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/tiffany/artwork/artwork-06.jpeg" alt="Artwork 6"></div><p class="popup-caption">Art curation and exhibition presented in collaboration with Tiffany &amp; Co., presented by ART2GETHER.</p>',
+        kv: '<img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/tiffany/kv/kv-01.jpg" alt="Tiffany Exhibition Key Visual"><p class="popup-caption">Key visual for the Tiffany &amp; Co. art exhibition, presented by ART2GETHER.</p>'
+      }
+    },
+
+    singleton: {
+      tabs: [
+        { key: 'artist',  label: 'Artist'         },
+        { key: 'artwork', label: 'Artwork'         },
+        { key: 'video',   label: 'Campaign Video'  }
+      ],
+      sections: {
+        artist: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/singleton/artist-pr/artist-pr-01.png" alt="Artist 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/singleton/artist-pr/artist-pr-02.png" alt="Artist 2"></div><p class="popup-caption">Sculptor Cai Zhisong, hailed as the “Sculptor of Time,” collaborated with The Singleton across two editions — “Blossom” (2019) and “Perch” (2021).</p>',
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/singleton/artwork/artwork-01.png" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/singleton/artwork/artwork-02.png" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/singleton/artwork/artwork-03.png" alt="Artwork 3"></div><p class="popup-caption">The Singleton 53YO “Blossom” and 54YO “Perch” — sculptures interpreting time through the winter plum blossom, presented by ART2GETHER.</p>',
+        video: '<iframe class="popup-video" src="https://www.youtube-nocookie.com/embed/TCOIyZZPL0o?rel=0&modestbranding=1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><p class="popup-caption">Campaign video for The Singleton 53YO &amp; 54YO Artist Collaboration with Cai Zhisong.</p>'
+      }
+    },
+
+    nike: {
+      tabs: [
+        { key: 'artwork', label: 'Artwork' }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/nike/artwork/artwork-01.jpeg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/nike/artwork/artwork-02.png" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/nike/artwork/artwork-03.png" alt="Artwork 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/nike/artwork/artwork-04.png" alt="Artwork 4"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/nike/artwork/artwork-05.jpeg" alt="Artwork 5"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/nike/artwork/artwork-06.png" alt="Artwork 6"><img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/nike/artwork/artwork-07.png" alt="Artwork 7"></div><p class="popup-caption">Filipino artist Jayson Atienza created a unique façade design for the Nike Kicks Lounge in Shanghai, showcasing his signature artistic style, presented by Art2gether.</p>'
+      }
+    },
+
+    timberland: {
+      tabs: [
+        { key: 'artwork',   label: 'Artwork'          },
+        { key: 'packaging', label: 'Packaging Design'  }
+      ],
+      sections: {
+        artwork: '<img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/timberland/artwork/artwork-01.jpg" alt="Timberland x Felix Shaozi Artwork"><p class="popup-caption">Timberland teamed up with street artist Felix_Shaozi to launch the GreenStride™ Eco-Friendly Sugarcane Shoe Artist Collaboration — blending pop-art with sustainability, presented by ART2GETHER.</p>',
+        packaging: '<img loading="lazy" class="popup-img-full" src="assets/portfolio/brands/timberland/packaging/packaging-01.jpg" alt="Timberland Limited Edition Gift Set Packaging"><p class="popup-caption">Limited Edition Gift Set packaging — available exclusively on Tmall, presented by ART2GETHER.</p>'
+      }
+    },
+
+    'covestro-graffiti': {
+      tabs: [
+        { key: 'artwork', label: 'Artwork' }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/covestro-graffiti/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/covestro-graffiti/artwork/artwork-02.jpg" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/covestro-graffiti/artwork/artwork-03.jpg" alt="Artwork 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/covestro-graffiti/artwork/artwork-04.jpg" alt="Artwork 4"></div><p class="popup-caption">ART2GETHER and graffiti collective Kwan Clan created a 60m-wide, 20m-tall mural at Covestro\'s Shanghai R&amp;D Center — one of the largest in China, themed “Tai Chi Carp.”</p>'
+      }
+    },
+
+    'covestro-kinetic': {
+      tabs: [
+        { key: 'artwork', label: 'Artwork'             },
+        { key: 'video',   label: 'Installation Video'  }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/covestro-kinetic/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/covestro-kinetic/artwork/artwork-02.jpg" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/covestro-kinetic/artwork/artwork-03.jpg" alt="Artwork 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/covestro-kinetic/artwork/artwork-04.jpg" alt="Artwork 4"></div><p class="popup-caption">ART2GETHER invited artist Tang Jie to create the kinetic installation “One” — a highlight at Covestro\'s booth at the China International Import Expo.</p>',
+        video: '<video preload="none" class="popup-video" controls muted playsinline><source src="assets/portfolio/cs/covestro-kinetic/video/video-01.mp4" type="video/mp4">Your browser does not support video playback.</video><p class="popup-caption">Documentation of the “One” kinetic installation by Tang Jie — combining artistic value with sustainability themes.</p>'
+      }
+    },
+
+    'taikoo-cd': {
+      tabs: [
+        { key: 'artwork', label: 'Artwork' }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/taikoo-cd/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/taikoo-cd/artwork/artwork-02.jpg" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/taikoo-cd/artwork/artwork-03.jpg" alt="Artwork 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/taikoo-cd/artwork/artwork-04.jpg" alt="Artwork 4"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/taikoo-cd/artwork/artwork-05.jpg" alt="Artwork 5"></div><p class="popup-caption">ART2GETHER created the grand opening key visual for Chengdu Taikoo Li by combining the copyrights of two artists\' works, and produced the key visual for its second anniversary.</p>'
+      }
+    },
+
+    ogilvy: {
+      tabs: [
+        { key: 'artwork', label: 'Artwork' }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/ogilvy/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/ogilvy/artwork/artwork-02.jpg" alt="Artwork 2"></div><p class="popup-caption">Jayson Atienza and Graham Fink collaborated on “The World of David Ogilvy” — a mural for Ogilvy China\'s new Shanghai office, presented by ART2GETHER.</p>'
+      }
+    },
+
+    'theplace-cs': {
+      tabs: [
+        { key: 'artwork', label: 'Artwork' }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/theplace-cs/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/theplace-cs/artwork/artwork-02.jpg" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/theplace-cs/artwork/artwork-03.jpg" alt="Artwork 3"></div><p class="popup-caption">Landmark sculpture from artist Xie Aige\'s “Xiaoyao Tree” series installed at Shanghai The Place, accompanied by an exhibition of the same name, presented by ART2GETHER.</p>'
+      }
+    },
+
+    'starbucks-sh': {
+      tabs: [
+        { key: 'artwork', label: 'Artwork' }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/starbucks-sh/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/starbucks-sh/artwork/artwork-02.jpg" alt="Artwork 2"></div><p class="popup-caption">Large-scale mural commissioned for the Starbucks Shanghai flagship store, presented by ART2GETHER.</p>'
+      }
+    },
+
+    'guinness-sh': {
+      tabs: [
+        { key: 'artwork', label: 'Artwork' }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/guinness-sh/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/guinness-sh/artwork/artwork-02.jpg" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/guinness-sh/artwork/artwork-03.jpg" alt="Artwork 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/guinness-sh/artwork/artwork-04.jpg" alt="Artwork 4"></div><p class="popup-caption">ART2GETHER invited Malaysian artist Ken Wong to create a custom artwork for the world\'s first Guinness Gatehouse — installed as wall art in the VIP room.</p>'
+      }
+    },
+
+    'nanhu-laowang': {
+      tabs: [
+        { key: 'artwork', label: 'Artwork' }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/nanhu-laowang/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/cs/nanhu-laowang/artwork/artwork-02.jpg" alt="Artwork 2"></div><p class="popup-caption">Curated by ART2GETHER for the opening exhibition at Jiaxing Nanhu Tiandi Mall — Malaysian artist Ken Wong presented a series of sculptures featuring his personal IP.</p>'
+      }
+    },
+
+    'igreen-spring': {
+      tabs: [
+        { key: 'artwork', label: 'Artwork'          },
+        { key: 'kv',      label: 'Key Visual (KV)'  }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-spring/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-spring/artwork/artwork-02.jpg" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-spring/artwork/artwork-03.jpg" alt="Artwork 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-spring/artwork/artwork-04.jpg" alt="Artwork 4"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-spring/artwork/artwork-05.jpg" alt="Artwork 5"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-spring/artwork/artwork-06.jpg" alt="Artwork 6"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-spring/artwork/artwork-07.png" alt="Artwork 7"></div><p class="popup-caption">Curated by ART2GETHER for the spring opening of Shanghai Miracle Garden — an outdoor sculpture and indoor crossover exhibition harmonizing art with nature.</p>',
+        kv: '<img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-spring/kv/kv-01.jpg" alt="iGreen 2018 Spring Campaign Key Visual"><p class="popup-caption">Campaign key visual for the iGreen Shanghai Miracle Garden 2018 Spring Launch Exhibition.</p>'
+      }
+    },
+
+    'igreen-fall18': {
+      tabs: [
+        { key: 'artwork', label: 'Artwork'          },
+        { key: 'kv',      label: 'Key Visual (KV)'  }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-fall18/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-fall18/artwork/artwork-02.jpg" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-fall18/artwork/artwork-03.jpg" alt="Artwork 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-fall18/artwork/artwork-04.jpg" alt="Artwork 4"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-fall18/artwork/artwork-05.jpg" alt="Artwork 5"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-fall18/artwork/artwork-06.jpg" alt="Artwork 6"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-fall18/artwork/artwork-07.jpg" alt="Artwork 7"></div><p class="popup-caption">2018 Fall public art exhibition at iGreen Shanghai Miracle Garden — curated by ART2GETHER.</p>',
+        kv: '<img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-fall18/kv/kv-01.jpg" alt="iGreen 2018 Fall Campaign Key Visual"><p class="popup-caption">Campaign key visual for the iGreen Shanghai Miracle Garden 2018 Fall Exhibition.</p>'
+      }
+    },
+
+    'igreen-fall19': {
+      tabs: [
+        { key: 'artwork', label: 'Artwork'          },
+        { key: 'kv',      label: 'Key Visual (KV)'  }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-fall19/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-fall19/artwork/artwork-02.jpg" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-fall19/artwork/artwork-03.jpg" alt="Artwork 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-fall19/artwork/artwork-04.jpg" alt="Artwork 4"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-fall19/artwork/artwork-05.jpg" alt="Artwork 5"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-fall19/artwork/artwork-06.jpg" alt="Artwork 6"></div><p class="popup-caption">2019 Fall public art exhibition at iGreen Shanghai Miracle Garden — curated by ART2GETHER.</p>',
+        kv: '<img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/igreen-fall19/kv/kv-01.jpg" alt="iGreen 2019 Fall Campaign Key Visual"><p class="popup-caption">Campaign key visual for the iGreen Shanghai Miracle Garden 2019 Fall Exhibition.</p>'
+      }
+    },
+
+    'xinchang-train': {
+      tabs: [
+        { key: 'artwork', label: 'Artwork' }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/xinchang-train/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/xinchang-train/artwork/artwork-02.jpg" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/xinchang-train/artwork/artwork-03.jpg" alt="Artwork 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/xinchang-train/artwork/artwork-04.jpg" alt="Artwork 4"><img loading="lazy" class="popup-img-full" src="assets/portfolio/pa/xinchang-train/artwork/artwork-05.jpg" alt="Artwork 5"></div><p class="popup-caption">Art2gether partnered with IP “Lele The Clown” and illustrator Sumi — the “Daydream” train car features a full pink theme for Xinchang Shijiufeng Tourism Area.</p>'
+      }
+    },
+
+    'lingang-ac': {
+      tabs: [
+        { key: 'artwork', label: 'Artwork' }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/lingang-ac/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/lingang-ac/artwork/artwork-02.jpg" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/lingang-ac/artwork/artwork-03.jpg" alt="Artwork 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/lingang-ac/artwork/artwork-04.jpg" alt="Artwork 4"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/lingang-ac/artwork/artwork-05.jpg" alt="Artwork 5"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/lingang-ac/artwork/artwork-06.jpg" alt="Artwork 6"></div><p class="popup-caption">Inaugural exhibition at Lingshui·Huguang Space, Lingang — LALA COMPANY and illustrator Radio Woon in a black-and-white line drawing exhibition overlooking the lake, presented by ART2GETHER.</p>'
+      }
+    },
+
+    'andaman-ac': {
+      tabs: [
+        { key: 'artwork', label: 'Artwork' }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/andaman-ac/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/andaman-ac/artwork/artwork-02.jpg" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/andaman-ac/artwork/artwork-03.jpg" alt="Artwork 3"></div><p class="popup-caption">ART2GETHER invited artist Xie Aige to present a sculpture exhibition at Andaman Moganshan Resort — her works blend harmoniously with the natural surroundings.</p>'
+      }
+    },
+
+    'lakeville-ac': {
+      tabs: [
+        { key: 'artwork', label: 'Artwork'          },
+        { key: 'kv',      label: 'Key Visual (KV)'  }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/lakeville-ac/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/lakeville-ac/artwork/artwork-02.jpg" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/lakeville-ac/artwork/artwork-03.jpg" alt="Artwork 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/lakeville-ac/artwork/artwork-04.jpg" alt="Artwork 4"></div><p class="popup-caption">ART2GETHER presented “Re-composition” and the crossover show “The Most Wonderful Part” at Lakeville Gallery in 2016 — conveying the warmth of art to children with autism.</p>',
+        kv: '<img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/lakeville-ac/kv/kv-01.jpg" alt="Lakeville Gallery Exhibition Key Visual"><p class="popup-caption">Key visual for the Lakeville Gallery art exhibition curation by ART2GETHER.</p>'
+      }
+    },
+
+    'theplace-ac': {
+      tabs: [
+        { key: 'artwork', label: 'Artwork' }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/theplace-ac/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/theplace-ac/artwork/artwork-02.jpg" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/theplace-ac/artwork/artwork-03.jpg" alt="Artwork 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/theplace-ac/artwork/artwork-04.jpg" alt="Artwork 4"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/theplace-ac/artwork/artwork-05.jpg" alt="Artwork 5"></div><p class="popup-caption">Art curation and landmark installation at The Place, presented by ART2GETHER.</p>'
+      }
+    },
+
+    'hanlulu-ac': {
+      tabs: [
+        { key: 'artwork', label: 'Artwork'          },
+        { key: 'kv',      label: 'Key Visual (KV)'  }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/hanlulu-ac/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/hanlulu-ac/artwork/artwork-02.jpg" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/hanlulu-ac/artwork/artwork-03.jpg" alt="Artwork 3"></div><p class="popup-caption">Fashion designer Lulu Han and contemporary artist Jiang Yu presented “The Most Wonderful Part” at Shanghai Fashion Week — a crossover exhibition blending fashion and art, presented by ART2GETHER.</p>',
+        kv: '<img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/hanlulu-ac/kv/kv-01.jpg" alt="Han Lulu Exhibition Key Visual"><p class="popup-caption">Key visual for the Han Lulu × Jiang Yu crossover fashion-art exhibition.</p>'
+      }
+    },
+
+    'sepheart-ac': {
+      tabs: [
+        { key: 'artwork', label: 'Artwork'          },
+        { key: 'kv',      label: 'Key Visual (KV)'  }
+      ],
+      sections: {
+        artwork: '<div class="popup-img-grid"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/sepheart-ac/artwork/artwork-01.jpg" alt="Artwork 1"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/sepheart-ac/artwork/artwork-02.jpg" alt="Artwork 2"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/sepheart-ac/artwork/artwork-03.jpg" alt="Artwork 3"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/sepheart-ac/artwork/artwork-04.jpg" alt="Artwork 4"><img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/sepheart-ac/artwork/artwork-05.jpg" alt="Artwork 5"></div><p class="popup-caption">Curated by ART2GETHER for the Kuala Langat District Government — 11 artists, 23 designs, 30 art trash bins, and graffiti murals breathe new life into 100-year-old Tanjung Sepat fishing village.</p>',
+        kv: '<img loading="lazy" class="popup-img-full" src="assets/portfolio/ac/sepheart-ac/kv/kv-01.jpg" alt="Sepheart 2017 Key Visual"><p class="popup-caption">Key visual for the SEPHEART 2017 “Love in Tanjung Sepat” community art project.</p>'
       }
     }
-    // Future real cards: 'card-id': { tabs: [...], sections: {...} }
   };
 
   // ── Portfolio Popup ───────────────────────────────────────────
@@ -745,7 +1262,7 @@
 
   // ── Portfolio: pagination + filter + counter ──────────────────
   (function() {
-    var TOTAL = 30;
+    var CARDS_PER_PAGE = 12;
     var currentPage = 1;
     var currentFilter = 'all';
 
@@ -753,18 +1270,26 @@
     var counter = document.getElementById('filterCounter');
 
     function update() {
+      var filtered = cards.filter(function(c) {
+        return currentFilter === 'all' || c.dataset.category === currentFilter;
+      });
+      var totalPages = Math.max(1, Math.ceil(filtered.length / CARDS_PER_PAGE));
+      if (currentPage > totalPages) currentPage = totalPages;
+
+      var start = (currentPage - 1) * CARDS_PER_PAGE;
+      var pageSet = filtered.slice(start, start + CARDS_PER_PAGE);
+
       cards.forEach(function(c) {
-        var onPage = parseInt(c.dataset.page) === currentPage;
-        var matchesFilter = currentFilter === 'all' || c.dataset.category === currentFilter;
-        c.classList.toggle('hidden', !(onPage && matchesFilter));
+        c.classList.toggle('hidden', pageSet.indexOf(c) === -1);
       });
 
       document.querySelectorAll('.pag-btn').forEach(function(btn) {
-        btn.classList.toggle('active', parseInt(btn.dataset.page) === currentPage);
+        var pg = parseInt(btn.dataset.page);
+        btn.classList.toggle('active', pg === currentPage);
+        btn.style.display = pg <= totalPages ? '' : 'none';
       });
 
-      var visible = cards.filter(function(c) { return !c.classList.contains('hidden'); }).length;
-      counter.textContent = visible + ' / ' + TOTAL;
+      counter.textContent = pageSet.length + ' / ' + filtered.length;
     }
 
     document.querySelectorAll('.filter-pill').forEach(function(pill) {

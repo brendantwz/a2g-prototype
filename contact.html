@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Work With Us — ART2GETHER</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="assets/a2g/a2g-logo-white.png">
 </head>
 <body>
 
@@ -12,8 +13,8 @@
 <nav class="nav" id="mainNav">
   <div class="nav-inner">
     <a class="nav-logo" href="index.html">
-      <img class="logo-white" src="assets/A2G Logo-White.png" alt="ART2GETHER">
-      <img class="logo-dark" src="assets/logo.png" alt="ART2GETHER">
+      <img class="logo-white" src="assets/a2g/a2g-logo-white.png" alt="ART2GETHER">
+      <img class="logo-dark" src="assets/a2g/a2g-logo-dark.png" alt="ART2GETHER">
     </a>
     <div class="nav-links">
       <a href="story.html">About</a>
@@ -48,7 +49,7 @@
       <div class="hero-eyebrow-row">
         <span class="t-label hero-eyebrow" style="margin-bottom:0;">Let's Talk</span>
       </div>
-      <h1 class="t-hero hero-title">Work With Us</h1>
+      <h1 class="t-hero hero-title">Work <span class="hero-strategy">With</span> Us</h1>
       <p class="hero-sub">Tell us about your project. We'll respond within 48 hours.</p>
     </div>
   </div>
@@ -68,30 +69,12 @@
             <label class="form-label">Area of Interest <span style="color:var(--red);">*</span></label>
             <p style="font-size:13px;color:var(--grey-mid);margin-bottom:16px;">Select all that apply</p>
             <div class="interest-pills">
-              <label class="interest-pill">
-                <input type="checkbox" class="pill-cb" name="interest" value="brand-art-crossover">
-                Brand-art crossover
-              </label>
-              <label class="interest-pill">
-                <input type="checkbox" class="pill-cb" name="interest" value="commercial-space-curation">
-                Commercial space curation
-              </label>
-              <label class="interest-pill">
-                <input type="checkbox" class="pill-cb" name="interest" value="public-space-planning">
-                Public space planning
-              </label>
-              <label class="interest-pill">
-                <input type="checkbox" class="pill-cb" name="interest" value="hospitality">
-                Hospitality
-              </label>
-              <label class="interest-pill">
-                <input type="checkbox" class="pill-cb" name="interest" value="art-consulting">
-                Art consulting
-              </label>
-              <label class="interest-pill">
-                <input type="checkbox" class="pill-cb" name="interest" value="other">
-                Other
-              </label>
+              <div class="interest-pill" data-value="brand-art-crossover">Brand-art crossover</div>
+              <div class="interest-pill" data-value="commercial-space-curation">Commercial space curation</div>
+              <div class="interest-pill" data-value="public-space-planning">Public space planning</div>
+              <div class="interest-pill" data-value="hospitality">Hospitality</div>
+              <div class="interest-pill" data-value="art-consulting">Art consulting</div>
+              <div class="interest-pill" data-value="other">Other</div>
             </div>
           </div>
 
@@ -145,12 +128,12 @@
 
           <div class="contact-detail">
             <p class="contact-detail-label">WeChat</p>
-            <p class="contact-detail-value" style="color:#bbb;">[TBC — to be added]</p>
+            <p class="contact-detail-value">+86 021 5436 1893</p>
           </div>
 
           <div class="contact-detail">
             <p class="contact-detail-label">Also Active On</p>
-            <p class="contact-detail-value">小红书 Xiaohongshu (RedNote)</p>
+            <p class="contact-detail-value">小红书 Xiaohongshu (RedNote) — follow us <a href="https://www.xiaohongshu.com/user/profile/5fcede210000000001002941?xsec_token=YBzZWBO5InEy4NVPug8VtRovBcFWJ1qUd0KQ8stkP6cKs=&xsec_source=app_share&xhsshare=CopyLink&shareRedId=ODk0NUU1SD02NzUyOTgwNjg2OTpFNkxN&apptime=1775527713&share_id=11ac1f22d55a492fa2ee18ef47da5681" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">here</a></p>
           </div>
         </div>
 
@@ -168,7 +151,7 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <img class="footer-logo-img" src="assets/logo.png" alt="ART2GETHER">
+        <img loading="lazy" class="footer-logo-img" src="assets/a2g/a2g-logo-dark.png" alt="ART2GETHER">
         <p class="footer-tagline">Where Strategy Meets Aesthetics.<br>Art as a Solution — end to end, brand to installation.</p>
       </div>
       <div class="footer-col">
@@ -191,7 +174,6 @@
     </div>
     <div class="footer-bottom">
       <p>© 2026 ART2GETHER by THE GALLERY (Asia) PTE. LTD. All rights reserved.</p>
-      <p style="color:rgba(255,255,255,0.15);">Prototype · Not for distribution</p>
     </div>
   </div>
 </footer>
@@ -200,6 +182,18 @@
 <script>
   function handleSubmit(e) {
     e.preventDefault();
+    var interests = Array.from(document.querySelectorAll('.interest-pill.selected')).map(function(p) { return p.dataset.value; }).join(', ');
+    var location  = document.getElementById('location').value;
+    var email     = document.getElementById('email').value;
+    var message   = document.getElementById('message').value;
+    var subject   = encodeURIComponent('ART2GETHER Enquiry — ' + email);
+    var body      = encodeURIComponent(
+      'Area of Interest: ' + (interests || 'Not specified') + '\n' +
+      'Location: ' + location + '\n' +
+      'Email: ' + email + '\n\n' +
+      'Message:\n' + (message || 'No message provided.')
+    );
+    window.location.href = 'mailto:info@art2gether.cn?subject=' + subject + '&body=' + body;
     document.getElementById('contactForm').style.display = 'none';
     document.getElementById('formSuccess').style.display = 'block';
     window.scrollTo({ top: document.getElementById('formSuccess').offsetTop - 120, behavior: 'smooth' });

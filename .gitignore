@@ -1,2 +1,6 @@
 assets/showcase/
 *.psd
+
+# Migrated to YouTube — do not re-track
+assets/portfolio/brands/starbucks/video/video-01.mov
+assets/portfolio/brands/singleton/video/video-01.mp4
